@@ -174,7 +174,6 @@ Glitch is allowed since Pedro's Phase 4 review, **only** as horizontal slice off
 Each one is an item in `backlog/`, which holds its state. This list holds the detail.
 
 - Compromisso copy is a Phase 3 draft for Pedro's review.
-- "Ultra Level" in the Corta Vento description is probably "Ultra Leve".
 - Martim Sá's and Santiago Gonçalves's Instagram handles are missing; André Aguiar's handle differs between the old site (`_aguiar05._`) and the rebuild brief (`aguiar05.`); Guilherme Gonçalves's row is not in the page yet (photo + achievements pending; the Phase 3 skeleton is in `archive/phase-3/index.html`).
 - Santiago's national results were supplied without a federation; `FNK-P` was added for consistency with Leonor and André and must be confirmed (`<!-- TODO -->` in the row).
 

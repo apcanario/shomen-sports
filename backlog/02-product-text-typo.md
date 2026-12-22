@@ -2,14 +2,15 @@
 id: 02-product-text-typo
 type: text
 size: S
-state: waiting
-blocked_by:
+state: done
+blocked_by: []
 touches: index.html
 needs_pedro: The Corta Vento text says "Ultra Level". Is it "Ultra Leve"?
 place: C-cloud
 model: sonnet
 done_when: the description and the TODO comment in index.html agree with your answer
 claim:
+closed: 2026-12-22
 ---
 
 # Corta Vento text: Level or Leve

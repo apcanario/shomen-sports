@@ -18,21 +18,6 @@ Compromisso text: approved. (Or write the changes.)
 You see: a pull request on GitHub with the change
 Minutes: 5
 
-### 02-product-text-typo · Corta Vento text: Level or Leve (S · needs Pedro)
-
-Old-site copy is kept word for word unless you say so.
-
-#### For Pedro
-Device: phone
-App: Claude, a new session on shomen-sports
-Button: Send
-Paste:
-```
-Corta Vento: change "Ultra Level" to "Ultra Leve". (Or: keep it.)
-```
-You see: a pull request on GitHub with the change
-Minutes: 2
-
 ### 03-athlete-handles · Athlete Instagram handles (S · needs Pedro)
 
 Two are missing and one differs between two sources. The detail is in AGENTS.md, Open TODOs.
@@ -74,6 +59,23 @@ Button: Send
 Paste:
 ```
 The national results in that row are FNK-P: yes. (Or name the federation.)
+```
+You see: a pull request on GitHub with the change
+Minutes: 2
+
+## Done
+
+### 02-product-text-typo · Corta Vento text: Level or Leve (S · closed 2026-12-22)
+
+Old-site copy is kept word for word unless you say so.
+
+#### For Pedro
+Device: phone
+App: Claude, a new session on shomen-sports
+Button: Send
+Paste:
+```
+Corta Vento: change "Ultra Level" to "Ultra Leve". (Or: keep it.)
 ```
 You see: a pull request on GitHub with the change
 Minutes: 2
