@@ -1,6 +1,6 @@
 # Shomen Sports website
 
-Static, self-contained site for [Shōmen Sports](https://www.shomen-sports.com/), a Portuguese karate brand. Since Phase 3 the whole site is **one file**, `index.html` (markup, CSS, JS, fonts and grain texture embedded); only the photos live in `assets/img/`. To ship a new version, swap `index.html` at the repo root. No build step, no external requests at runtime. It replaces the previous Squarespace site and drops the online store: since Phase 4 the whole site is one continuous page, products open inline under their tiles, without prices, and the only purchase path is contact by email or Instagram. Maintenance notes, tokens and rules live in [CLAUDE.md](CLAUDE.md); each finished phase is frozen under `archive/`.
+Static, self-contained site for [Shōmen Sports](https://www.shomen-sports.com/), a Portuguese karate brand. Since Phase 3 the whole site is **one file**, `index.html` (markup, CSS, JS, fonts and grain texture embedded); only the photos live in `assets/img/`. To ship a new version, swap `index.html` at the repo root. No build step, no external requests at runtime. It replaces the previous Squarespace site and drops the online store: since Phase 4 the whole site is one continuous page, products open inline under their tiles, without prices, and the only purchase path is contact by email or Instagram. Maintenance notes, tokens and rules live in [AGENTS.md](AGENTS.md); each finished phase is frozen under `archive/`.
 
 ## Preview locally
 
@@ -33,4 +33,4 @@ GitHub's current list of IPs is at <https://docs.github.com/en/pages/configuring
 
 ## Repository layout
 
-See the file map in [CLAUDE.md](CLAUDE.md). Raw data from the old site is in `docs/scrape/` (JSON) and `docs/squarespace-tokens.md` (colours and fonts).
+See the file map in [AGENTS.md](AGENTS.md). Raw data from the old site is in `docs/scrape/` (JSON) and `docs/squarespace-tokens.md` (colours and fonts).
