@@ -2,6 +2,10 @@
 
 Newest first. One entry for each session or change: what was done and why.
 
+## 2026-12-22 · Corta Vento: "Ultra Leve"
+
+- "Ultra Level" was a typing error of the old site; Pedro confirmed "Ultra Leve" on 22 Dec 2026. One word in `index.html`, and its TODO comment is gone.
+
 ## 2026-12-22 · the shared pipeline (restructure step P12)
 
 - The shared pipeline of `apcanario/toolkit` v0.26.1, by `template/adopt.py`: template answers, guard (`scripts/guard/`, `gate.yml`, `guard.yml`), gate, board, profile. It replaces the SessionStart hook of step D4.
