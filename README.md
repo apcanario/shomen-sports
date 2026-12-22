@@ -16,7 +16,7 @@ Then open <http://localhost:8000/>.
 
 The site is served straight from the `main` branch root; there is nothing to build.
 
-1. Push to `https://github.com/apcanario/shomen-sports`.
+1. Merge a pull request into `main` of `https://github.com/apcanario/shomen-sports`.
 2. In the repository, go to **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`. Save.
 4. Under **Custom domain**, enter `shomen-sports.com` and save. The `CNAME` file in the repo already contains this value, so it will survive future pushes. Tick **Enforce HTTPS** once the certificate has been issued.

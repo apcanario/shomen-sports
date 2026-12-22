@@ -1,0 +1,2 @@
+# For tools/check.py, the check of the gate. The site itself needs nothing.
+playwright==1.63.0
