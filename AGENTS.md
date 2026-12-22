@@ -14,6 +14,13 @@ The process is defined in `apcanario/personal-assistant-vault`, `system/pipeline
 
 Static site, **one file**: `index.html` at the repo root contains all markup, CSS, JS, the fonts (base64) and the grain texture (base64). Only the photos are external (`assets/img/`). Served by GitHub Pages from the `main` branch root. Portuguese (pt-PT) only.
 
+## Branch, board and check
+
+- Work on a branch and open a pull request: the checks `gate` and `guard` run there. A merge to `main` publishes the site: GitHub Pages serves the whole repo root, so never commit anything private.
+- `backlog/` is the queue, one file per item; `docs/BACKLOG.md` is made from it, never edited. `python3 .agent/board.py next` shows what waits for Pedro; `next --agent` gives the item an agent works. `add "<title>" --size S --done-when "<line>"`, `claim <id>`, `done <id>`, then `view`.
+- `python3 tools/check.py` is the check (needs `pip install -r requirements.txt` and `playwright install chromium`). `python3 .agent/gate.py run --base origin/main` runs it only when a changed file can break the site (`.agent/gate.toml`). `sh scripts/guard/verify.sh` is what `gate` runs on a pull request: changelog, guard files, board, secrets, workflows, gate.
+- Each change of source gets a `docs/CHANGELOG.md` entry in the same pull request.
+
 ## Phases and the archive rule
 
 - **Phase 1** (content + basic dark layout) → `archive/phase-1/`
@@ -63,8 +70,10 @@ docs/scrape/*.json         Raw JSON of the old Squarespace site
 docs/PR-phase-4.md         PR description (variants, heights, motion inventory, veto list, tone-down candidates)
 tools/inline-assets.py     Embeds fonts + grain into index.html
 tools/optimise-images.py   WebP renditions
+tools/check.py             The check of the gate: parse, links, clean load, then motion-test.py
 tools/screenshots.py       Full-page screenshots + overflow/console check (Playwright)
 tools/motion-test.py       Headless behaviour test: reveals, parallax, keyboard open/close, scroll-spy, menu, reduced motion
+backlog/                   The board, one file per item (docs/BACKLOG.md is made from it)
 archive/                   Frozen phases
 CNAME, .nojekyll, robots.txt, sitemap.xml, favicon.ico, apple-touch-icon.png
 ```
@@ -162,6 +171,8 @@ Glitch is allowed since Pedro's Phase 4 review, **only** as horizontal slice off
 
 ## Open TODOs (search `index.html` for `TODO`)
 
+Each one is an item in `backlog/`, which holds its state. This list holds the detail.
+
 - Compromisso copy is a Phase 3 draft for Pedro's review.
 - "Ultra Level" in the Corta Vento description is probably "Ultra Leve".
 - Martim Sá's and Santiago Gonçalves's Instagram handles are missing; André Aguiar's handle differs between the old site (`_aguiar05._`) and the rebuild brief (`aguiar05.`); Guilherme Gonçalves's row is not in the page yet (photo + achievements pending; the Phase 3 skeleton is in `archive/phase-3/index.html`).
@@ -170,6 +181,7 @@ Glitch is allowed since Pedro's Phase 4 review, **only** as horizontal slice off
 ## Checks before pushing
 
 ```bash
+python3 tools/check.py                                                             # the gate's check: parse, links, clean load, behaviour
 python -m http.server 8000
 python tools/screenshots.py http://localhost:8000 docs/screenshots/phase-5 index   # 0 px overflow, 0 console errors
 python tools/motion-test.py http://localhost:8000                                   # 0 failures, prints page heights (expects the settle values 04,04,2025,04 and 20 palmarés cells)
