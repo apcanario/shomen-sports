@@ -1,0 +1,21 @@
+# Repo profile for shomen-sports. Format: apcanario/personal-assistant-vault system/pipeline/profile.md. Restructure step D4, 2026-12-22.
+type = "code"                    # AGENTS.md: static site, one file
+skills = []                      # no doc of this repo names a skill
+modules = []                     # no doc of this repo lists one
+
+[commands]
+# AGENTS.md, "Checks before pushing". Needs `python -m http.server 8000` running first. screenshots.py rewrites docs/screenshots/phase-5.
+# The greps, the Nu validator and Lighthouse listed there are not in this line.
+check = "python tools/screenshots.py http://localhost:8000 docs/screenshots/phase-5 index && python tools/motion-test.py http://localhost:8000"
+gate = ""                        # no gate tool in this repo
+full = ""                        # no full run exists
+
+[paths]
+spec = ""                        # empty: no spec file
+backlog = ""                     # empty: no backlog file; AGENTS.md has "Open TODOs"
+changelog = ""                   # empty: no changelog file
+next = "docs/NEXT.md"
+
+[budget]
+full_minutes = 0                 # empty: no source; there is no full run
+code_lines = 0                   # empty: no source; 0 = no budget
