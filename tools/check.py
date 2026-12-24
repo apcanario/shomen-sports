@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""The check of the gate: files parse, links of the page resolve, the page loads clean, behaviour holds.
+"""The check of the gate: files parse, links of the page resolve, the page loads clean, behaviour holds,
+and the page is what its record says (tools/front.py).
 
     python3 tools/check.py        # starts its own server on a free port and stops it; writes no file
 
@@ -131,6 +132,7 @@ def main():
             print(f"FAIL {line}")
         sys.stdout.flush()
         behaviour = subprocess.run([sys.executable, str(ROOT / "tools/motion-test.py"), base]).returncode
+        behaviour += subprocess.run([sys.executable, str(ROOT / "tools/front.py")]).returncode  # the page against its record
     finally:
         server.shutdown()
     print(f"check: {'FAIL' if bad or behaviour else 'OK'}")

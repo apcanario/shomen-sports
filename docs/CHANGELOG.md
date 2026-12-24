@@ -2,6 +2,13 @@
 
 Newest first. One entry for each session or change: what was done and why.
 
+## 2026-12-24 · the products and the pictures on shared parts (restructure run, row SPORT-1)
+
+A worker session of the restructure run. No row of the backlog: the run's direct instruction.
+
+- **The proof first**, before any change: `tools/front.py`, in Python because the repo has no npm. 139 states of the page at 360, 390, 768 and 1440 px (picture, words, the names for a screen reader, 465 computed values of each element) and 67 cases of what a visitor does (products, pictures, gallery, "Ler mais", menu, keys, Back, links to a product, less motion, no script; each file, font and link counted; no request to another host). Time stands still in it, so two runs are equal. The record is of `0722cd5`. 42 planted faults, all found. It takes 155 s and runs in `tools/check.py`.
+- It found eleven faults of today's page. They are named in `docs/plans/sport-1/faults.md` and not repaired. The large one: on a phone the menu opens behind the page.
+
 ## 2026-12-23 · the shared pipeline kept in line: toolkit v0.27.0, v0.28.0 and v0.28.1
 
 - Guard of `apcanario/toolkit` v0.27.0, v0.28.0 and v0.28.1, by `guard/update-all.sh`: only the files that the toolkit owns. v0.28.0 lets the check `gate` run on several machines; v0.28.1 gives each download a time limit and a second server.
