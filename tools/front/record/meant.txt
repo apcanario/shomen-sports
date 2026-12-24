@@ -14401,21 +14401,9 @@ said 1440 touch: the empty space beside a link is no link | +- #andre-aguiar/1/2
 said 390 address: Back, forward, again | -    bar at: -1525
 said 390 address: Back, forward, again | +    bar at: 0
 said 390 address: Back, forward, again | -    bar at: -1525 -> -1725
-said 390 address: Back, forward, again | -    bar at: -1725
-said 390 address: Back, forward, again | +    bar at: 0
-said 390 address: Back, forward, again | -    bar at: -1725
-said 390 address: Back, forward, again | +    bar at: 0
-said 390 address: Back, forward, again | -    bar at: -1725 -> -1226
-said 390 address: Back, forward, again | -    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.249745, 0, 0, 1, 0, 0)
-said 390 address: Back, forward, again | +    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.24843, 0, 0, 1, 0, 0)
 said 1440 address: Back, forward, again | -    bar at: -1078
 said 1440 address: Back, forward, again | +    bar at: 0
 said 1440 address: Back, forward, again | +    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.233434, 0, 0, 1, 0, 0)
-said 1440 address: Back, forward, again | -    bar at: -1078
-said 1440 address: Back, forward, again | +    bar at: 0
-said 1440 address: Back, forward, again | -    bar at: -1078
-said 1440 address: Back, forward, again | +    bar at: 0
-said 1440 address: Back, forward, again | -    bar at: -1078 -> -1092
 said 390 address: a link inside the page, then Back | -    bar at: -1525
 said 390 address: a link inside the page, then Back | +    bar at: 0
 said 390 address: a link inside the page, then Back | -    bar at: -1525 -> -4491

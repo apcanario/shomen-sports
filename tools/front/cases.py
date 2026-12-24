@@ -418,10 +418,13 @@ async def _(p):
 @case("address: Back, forward, again", BOTH, before="/robots.txt")
 async def _(p):
     # what came into view on the way of a real glide, or before the browser had put the old place back, is chance; "start: ..." tells it
-    chance = ("numbers", "still to come")
+    # the browser puts the page back some pixels off, and each version at another moment: so the place is told as kept or not, by the open product
+    chance = ("numbers", "still to come", "page at", "product at", "bar at", "progress")
+    where = "document.querySelector('article:not([hidden])')?.getBoundingClientRect().top ?? 1e6"
     await ready(p, tile(2))
     p.lines.append(f"- the address is {p.page.url}")
     await act(p, "the next product", p.tap(tile(3)), motion=False)
+    was = await p.do(where)
     for what, go in (("Back", p.page.go_back), ("Forward", p.page.go_forward), ("Reload", p.page.reload)):
         await go(wait_until="load")
         there = await p.do("document.contentType")
@@ -430,6 +433,8 @@ async def _(p):
             await p.settle()
             p.was = None
             await p.tell("the page is", motion=False, less=chance)
+            off = await p.do(where) - was
+            p.lines.append(f"- its place: {'kept' if abs(off) <= 12 else f'{round(off)} px away'}")
     await act(p, "close the product", p.tap(close("corta-vento")), motion=False, less=chance)
     p.lines.append(f"- the address is {p.page.url}")
 
