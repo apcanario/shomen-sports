@@ -6702,11 +6702,14 @@
 - after 900 ms
 - Tab, 8 times
     body/0
+- Tab, 2 times
+    #top/0/0
+    #top/0/1
 - after Tab
     page at: 1500 -> 0
     bar at: -1500 -> 0
     section: Produtos -> Início
-    focus: nothing -> body/0 (ring)
+    focus: nothing -> #top/0/1 (ring)
 - after 900 ms
     progress: matrix(0.303951, 0, 0, 1, 0, 0) -> matrix(0, 0, 0, 1, 0, 0)
 - Escape
@@ -7017,8 +7020,6 @@
     section: Produtos
     dot: none
     progress: matrix(0, 0, 0, 1, 0, 0)
-    numbers: 01 + 74 + 5206 + 04
-    still to come: 19
     lit panels: #produtos/0/1/2 + #prod-corta-vento
     focus: nothing
 - Reload: text/html /index.html#p-corta-vento
@@ -7040,8 +7041,6 @@
     section: Produtos
     dot: none
     progress: matrix(0, 0, 0, 1, 0, 0)
-    numbers: 01 + 74 + 5206 + 04
-    still to come: 19
     lit panels: #produtos/0/1/2 + #prod-corta-vento
     focus: nothing
 - close the product
@@ -7055,13 +7054,10 @@
     open tiles: Corta Vento Colapsável -> -
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    numbers: 01 + 74 + 5206 + 04 -> 01 + 74 + 5206 + 69
     lit panels: #produtos/0/1/2 + #prod-corta-vento -> -
     focus: nothing -> #produtos/0/1/2/0
 - after 900 ms
     progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.249745, 0, 0, 1, 0, 0)
-    numbers: 01 + 74 + 5206 + 69 -> 04 + 04 + 2025 + 04
-    still to come: 19 -> 8
 - the address is /index.html
 
 ## 1440 address: Back, forward, again
@@ -7118,8 +7114,6 @@
     section: Produtos
     dot: matrix(1, 0, 0, 1, 14, 0)
     progress: matrix(0, 0, 0, 1, 0, 0)
-    numbers: 04 + 04 + 2025 + 04
-    still to come: 19
     lit panels: #produtos/0/1/2 + #prod-corta-vento
     focus: nothing
 - Reload: text/html /index.html#p-corta-vento
@@ -7141,8 +7135,6 @@
     section: Produtos
     dot: matrix(1, 0, 0, 1, 14, 0)
     progress: matrix(0, 0, 0, 1, 0, 0)
-    numbers: 04 + 04 + 2025 + 04
-    still to come: 19
     lit panels: #produtos/0/1/2 + #prod-corta-vento
     focus: nothing
 - close the product
@@ -7161,7 +7153,6 @@
 - after 900 ms
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
     progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.276386, 0, 0, 1, 0, 0)
-    still to come: 19 -> 14
 - the address is /index.html
 
 ## 390 address: a link inside the page, then Back
