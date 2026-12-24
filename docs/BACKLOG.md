@@ -80,6 +80,10 @@ Minutes: 5
 
 ## Done
 
+### 11-the-results-of-leonor-and-santiago-as-pedro-gave · The results of Leonor and Santiago as Pedro gave them (S · closed 2026-12-24)
+
+
+
 ### 10-first-screen-laptop · The first screen of a laptop: title or buttons (S · closed 2026-12-24)
 
 The title is so large that the buttons come after a scroll on most laptops. Before 24 December they were cut off and nobody could reach them; that is repaired.
