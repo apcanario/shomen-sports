@@ -520,7 +520,7 @@ async def main(args):
                     got = {kind(line) for line in lines}
                     lines = [line for line in lines if kind(line) not in may]
                     # a repair that is lost again: a line that is meant for this case, and not there
-                    lines += [f"lost: {m}" for m in meant() if m not in got and any(m.startswith(f"said {i} |") for i in see)]
+                    lines += [f"lost: {m}" for m in meant() if m not in got and any(m.startswith(f"said {i} |") or m.startswith("look ") and i in m.split(" states: ")[-1][:-1].split("; ") for i in see)]
                 except RuntimeError as e:
                     lines = [str(e)]
                 site.close()

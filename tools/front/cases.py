@@ -352,9 +352,11 @@ async def _(p):
         await p.size(390, 844)
         await p.do("s => __still.to(scrollY + document.querySelector(s).getBoundingClientRect().top - 100)", f".roster > li:nth-child({n})")
         await p.settle()
+        await p.wait(100)  # the page notes in its next frame what is read
         line = f"- at {await p.do(where)}"
         for size in ((844, 390), (390, 844)):
             await p.size(*size)
+            await p.wait(100)
             line += f", turned: {await p.do(where)}"
         p.lines.append(line)
 
@@ -368,6 +370,7 @@ async def _(p):
     await p.tell("at 1500", motion=False)
     await act(p, "tap Menu", p.tap(await p.here(MENU)), motion=False)
     await tabs(p, 8)
+    await tabs(p, 2)  # and round again: not to what is behind the menu
     await act(p, "after Tab", p.settle(), motion=False)
     await p.do("s => document.querySelector(s).focus()", ".nav__list li:nth-child(2) a")
     await act(p, "Escape", p.key("Escape"), motion=False)
