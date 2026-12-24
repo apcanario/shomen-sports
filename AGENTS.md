@@ -12,13 +12,14 @@ The process is defined in `apcanario/personal-assistant-vault`, `system/pipeline
 
 # CLAUDE.md — maintenance guide for the Shomen Sports site
 
-Static site, **one file**: `index.html` at the repo root contains all markup, CSS, JS, the fonts (base64) and the grain texture (base64). Only the photos are external (`assets/img/`). Served by GitHub Pages from the `main` branch root. Portuguese (pt-PT) only.
+Static site, **one file**: `index.html` at the repo root contains all markup, CSS, JS, the shared parts of `lib/`, the fonts (base64) and the grain texture (base64). Only the photos are external (`assets/img/`). Served by GitHub Pages from the `main` branch root. Portuguese (pt-PT) only.
 
 ## Branch, board and check
 
 - Work on a branch and open a pull request: the checks `gate` and `guard` run there. A merge to `main` publishes the site: GitHub Pages serves the whole repo root, so never commit anything private.
 - `backlog/` is the queue, one file per item; `docs/BACKLOG.md` is made from it, never edited. `python3 .agent/board.py next` shows what waits for Pedro; `next --agent` gives the item an agent works. `add "<title>" --size S --done-when "<line>"`, `claim <id>`, `done <id>`, then `view`.
 - `python3 tools/check.py` is the check (needs `pip install -r requirements.txt` and `playwright install chromium`). `python3 .agent/gate.py run --base origin/main` runs it only when a changed file can break the site (`.agent/gate.toml`). `sh scripts/guard/verify.sh` is what `gate` runs on a pull request: changelog, guard files, board, secrets, workflows, gate.
+- **The page is held by a record** (`tools/front.py`, a part of the check, about three minutes): picture, words, names for a screen reader, styles and behaviour of `main` at the commit of the record. A change that a visitor sees is red until its lines are in `tools/front/record/meant.txt`: `python3 tools/front.py meant` writes them, and you read each one. After the merge, `python3 tools/front.py write origin/main` makes the record new. Never write it to make a red check green.
 - Each change of source gets a `docs/CHANGELOG.md` entry in the same pull request.
 
 ## Phases and the archive rule
@@ -47,7 +48,7 @@ Edit `index.html` and swap it at the repo root; nothing else has to change unles
 
 ```bash
 python tools/optimise-images.py      # new photos in assets/img/originals/ → 1600w/800w WebP
-python tools/inline-assets.py        # re-embed fonts/grain if you edited index.html with url("assets/...") references
+python tools/inline-assets.py        # the shared parts from lib/ go into the page again; re-embed fonts/grain if you edited index.html with url("assets/...") references
 ```
 
 `inline-assets.py` is idempotent: it only touches `url("assets/fonts/…")` / `url("assets/img/grain.png")` references, so you can author with file paths and inline before committing. The committed `index.html` must have zero `url("assets/` references (check with a grep).
@@ -58,19 +59,23 @@ python tools/inline-assets.py        # re-embed fonts/grain if you edited index.
 
 ```
 index.html                 The site. Sections in order: nav, hero, ticker, Produtos (tiles → inline .sheet with the four .product panels), Compromisso (panel, "Ler mais"), statement strip, Atletas (roster), footer band with Contacto, then the gallery <dialog>, then the <script>.
+lib/                       Shared parts of apcanario/toolkit (choice, sheet), by its ui/take.py, with lock.json. Never edited here
 assets/fonts/              Tomorrow-Light/Regular/Black.woff2, GeistMono-Regular/Bold.woff2 (+ OFL licences). Source for inline-assets.py.
 assets/img/grain.png       200×200 greyscale noise. Source for inline-assets.py.
 assets/img/originals/      Full-resolution photos and logo PNGs (never edit, never mirror)
 assets/img/*-1600.webp, *-800.webp   Generated renditions
 assets/img/SOURCES.md      Where every original came from
+docs/plans/sport-1/        The site's own parts for the toolkit (lib/: tiles, gallery), the faults of the page of today, the plan for archive/
 docs/explorations/phase-4/ The three skeleton variants (_build.py + _base.css/_base.js → variant-a/b/c.html) and README with verdicts
 docs/screenshots/phase-4/  Phase 4 review screenshots (390 + 1280, closed and with the sheet / reveals open) + explorations/
 docs/screenshots/phase-5/  Phase 5 screenshots (390 + 1280)
 docs/scrape/*.json         Raw JSON of the old Squarespace site
 docs/PR-phase-4.md         PR description (variants, heights, motion inventory, veto list, tone-down candidates)
-tools/inline-assets.py     Embeds fonts + grain into index.html
+tools/inline-assets.py     Puts the shared parts (lib/, docs/plans/sport-1/lib/), fonts + grain into index.html; --check finds a difference
 tools/optimise-images.py   WebP renditions
-tools/check.py             The check of the gate: parse, links, clean load, then motion-test.py
+tools/check.py             The check of the gate: parse, links, the shared parts, clean load, then motion-test.py, parts-test.py and front.py
+tools/front.py, front/     The proof: the page against its record; `plant` puts faults in and looks if each is found
+tools/parts-test.py        The site's own parts on their bare markup
 tools/screenshots.py       Full-page screenshots + overflow/console check (Playwright)
 tools/motion-test.py       Headless behaviour test: reveals, parallax, keyboard open/close, scroll-spy, menu, reduced motion
 backlog/                   The board, one file per item (docs/BACKLOG.md is made from it)
@@ -136,7 +141,7 @@ Everything lives in the "motion" CSS block and the `<script>`. `html.js` gates t
 | Reticle arms | ambient | 24 s linear | off |
 | Hero key-colour **glow** (`.hero__glow`, radial) | ambient | 8 s ease-in-out, opacity .12→.22 | static .12 |
 | Tile hover: photo zoom 1.05, ticks + name key colour, `ABRIR →` slides in | hover / focus | .8 s / .25–.4 s / .3 s | off |
-| Active tile grows (`.tile.is-active`) | sheet open | scale 1.02, .5 s ease-out | off |
+| Active tile grows (`.tile:has([aria-expanded="true"])`) | sheet open | scale 1.02, .5 s ease-out | off |
 | Sheet open/close (`.sheet` grid rows 0fr↔1fr) | tile click, Enter/Space, Fechar, Esc | .55 s ease-out | instant |
 | "Ler mais" / "+ n" (`.more`) | click | .5 s grid rows + .4 s opacity, `+` rotates 45° | instant |
 | Thumbnail crossfade | click | 200 ms out, swap, .3 s in | instant |
@@ -149,8 +154,8 @@ Glitch is allowed since Pedro's Phase 4 review, **only** as horizontal slice off
 ## How to add or edit a product
 
 1. Photos into `assets/img/originals/`, run `python tools/optimise-images.py`.
-2. Copy a `<li class="panel panel--flush panel--hover tile">` in `#produtos`. Inside it a `<button class="tile__btn" data-product="<id>" aria-expanded="false" aria-controls="prod-<id>">` with the photo, `REF.`, name and one-line excerpt as **spans** (a button only takes phrasing content).
-3. Copy an `<article class="panel product" id="prod-<id>" data-id="<id>" hidden>` block inside `.sheet__inner`: header (`PRODUTO // NN`, `REF.`, `Fechar` with `data-close-product`), main photo (`data-main`, link `data-main-link` to the original) + `ul.thumbs.thumbs--short` buttons (`data-src` 1600w, `data-full` original, `data-alt`; the first six show, the rest are reached through `Ver galeria completa` with `data-gallery`, so only add that button when there are more than six), name, description (verbatim), `.spec` readouts (`MATERIAL`, `APROVAÇÃO`, `TECIDO` only when the copy has that line), `TAMANHOS` chips, mailto button with the product in the subject.
+2. Copy a `<li class="panel panel--flush panel--hover tile">` in `#produtos`. Inside it a `<button class="tile__btn" data-el="tile" value="<id>" aria-expanded="false" aria-controls="prod-<id>">` with the photo, `REF.`, name and one-line excerpt as **spans** (a button only takes phrasing content).
+3. Copy an `<article class="panel product" id="prod-<id>" data-el="panel" hidden>` block inside `.sheet__inner`: header (`PRODUTO // NN`, `REF.`, `Fechar` with `data-el="close"`), `.product__gallery` with `data-part="gallery"`: main photo (`img data-el="picture"`, link `data-el="full"` to the original) + `ul.thumbs.thumbs--short` (`data-part="choice"`, `aria-labelledby` the title) with `button data-el="item" role="radio"` (`value` 1600w, `data-full` original, `data-alt`; the first six show, the rest are reached through `Ver galeria completa` with `data-opens="galeria"`, so only add that button when there are more than six), name, description (verbatim), `.spec` readouts (`MATERIAL`, `APROVAÇÃO`, `TECIDO` only when the copy has that line), `TAMANHOS` chips, mailto button with the product in the subject.
 4. Update `04 // KU01 · …` in the section head. `#p-<id>` deep-links open the sheet on load. No prices, no cart, ever.
 
 ## How to add or edit an athlete

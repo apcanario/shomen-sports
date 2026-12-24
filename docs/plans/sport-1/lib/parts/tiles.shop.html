@@ -1,0 +1,24 @@
+<link rel="stylesheet" href="./lib/lib.css">
+<style>
+.row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.row button { min-height: 96px; font: inherit; }
+.row [aria-expanded="true"] { outline: 3px solid; }
+.place { grid-column: 1 / -1; }
+.place [data-el="close"] { min-height: 44px; min-width: 44px; }
+</style>
+
+<div class="row" data-part="tiles" data-el="tiles">
+<button type="button" data-el="tile" value="tent" aria-controls="shop-tent" aria-expanded="false">Tent</button>
+<button type="button" data-el="tile" value="stove" aria-controls="shop-stove" aria-expanded="false">Stove</button>
+<div class="place" data-el="place">
+<article data-el="panel" id="shop-tent" hidden><button type="button" data-el="close">Close</button><h3 data-el="title">Tent</h3><p data-el="text">For two, 1.4 kg.</p></article>
+<article data-el="panel" id="shop-stove" hidden><button type="button" data-el="close">Close</button><h3 data-el="title">Stove</h3><p data-el="text">Boils a litre in four minutes.</p></article>
+</div>
+</div>
+
+<script type="module">
+import './lib/tiles.js';
+import { mount } from './lib/core.js';
+
+mount(document);
+</script>

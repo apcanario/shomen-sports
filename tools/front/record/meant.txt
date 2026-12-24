@@ -131,6 +131,22 @@ said 1440 Tab: with a product open | +    #contacto/0/1/1/0/2/0
 said 1440 Tab: with a product open | +    #contacto/0/1/1/0/1/0
 said 1440 Tab: with a product open | +    #contacto/0/1/1/0/0/0
 said 1440 Tab: with a product open | +    #contacto/0/1/0
+said 390 pictures: how one goes and the next comes | -    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.14, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50%
+said 390 pictures: how one goes and the next comes | -    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
+said 390 pictures: how one goes and the next comes | +    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.14, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50%
+said 390 pictures: how one goes and the next comes | +    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+said 390 pictures: how one goes and the next comes | -    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+said 390 pictures: how one goes and the next comes | +    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+said 390 pictures: how one goes and the next comes | -    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50%
+said 390 pictures: how one goes and the next comes | +    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50%
+said 1440 pictures: how one goes and the next comes | -    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.14, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50%
+said 1440 pictures: how one goes and the next comes | -    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
+said 1440 pictures: how one goes and the next comes | +    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.14, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50%
+said 1440 pictures: how one goes and the next comes | +    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+said 1440 pictures: how one goes and the next comes | -    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+said 1440 pictures: how one goes and the next comes | +    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+said 1440 pictures: how one goes and the next comes | -    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50%
+said 1440 pictures: how one goes and the next comes | +    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50%
 said 390 pictures: keys | -    focus: #produtos/0/1/0/0 -> #prod-kit/1/0/1/0/0 (ring)
 said 390 pictures: keys | +    chosen small picture: 1 -> 2
 said 390 pictures: keys | +    focus: #produtos/0/1/0/0 -> #prod-kit/1/0/1/1/0 (ring)
@@ -356,9 +372,9 @@ said 1440 pictures: keys | -    moves body/3/3 fxGlitch 12000ms after 7000ms lin
 said 1440 pictures: keys | -    moves body/3/4 fxGlitch 10000ms after 4000ms linear for ever
 said 1440 pictures: keys | -    moves body/3/5 fxGlitch 14000ms after 9000ms linear for ever
 said 1440 gallery: a mouse goes down inside and up beside it | -    gallery: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), 18 pictures, at 0 -> -
-said 1440 gallery: a mouse goes down inside and up beside it | -    page scrolls: hidden -> visible
 said 1440 gallery: a mouse goes down inside and up beside it | -    focus: #galeria/0/0/1 -> #prod-kit/1/0/2
 said 1440 gallery: a mouse goes down inside and up beside it | +    focus: #galeria/0/0/1 -> #galeria
+said 1440 gallery: a mouse goes down inside and up beside it | -    page scrolls: hidden -> visible
 said 390 gallery: keys | -    body (no ring)
 said 390 gallery: keys | +    #galeria/0/0/1
 said 390 gallery: keys | +    #galeria/0/1/0/0

@@ -7,6 +7,7 @@ Idempotent: url("...") references that are already data: URIs are left alone, an
 Photos stay as files under assets/img/ (they are content, not chrome).
 
 The parts: lib/ is a copy from apcanario/toolkit (ui/take.py there, with lib/lock.json). Nobody edits them in the page or in lib/.
+docs/plans/sport-1/lib/ has the two parts of this site, tiles and gallery. When the toolkit has them, take them into lib/ and delete OWN here.
 In the page each file is as it is, less its import line and the word `export`, in a block of its own: one script, no request.
 """
 import base64
@@ -19,6 +20,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 HTML = ROOT / "index.html"
 LIB = ROOT / "lib"
+OWN = ROOT / "docs/plans/sport-1/lib"  # the parts of this site, in the form of the library, until the toolkit has them
 MIME = {".woff2": "font/woff2", ".png": "image/png", ".svg": "image/svg+xml"}
 SCRIPT = re.compile(r'<script data-made-from="lib">.*?</script>', re.S)
 STYLE = re.compile(r"/\* made from lib/lib\.css \*/.*?/\* end of lib/lib\.css \*/", re.S)
@@ -31,24 +33,20 @@ def read(path: pathlib.Path) -> str:
 def parts() -> tuple[str, str]:
     """The script and the style that the page holds."""
     core = read(LIB / "core.js")
-    names = re.findall(r"^export (?:const|function) (\w+)", core, re.M)
-    out = [re.sub(r"^export ", "", core, flags=re.M).rstrip()]
-    for path in sorted(LIB.glob("*.js")):
-        if path.name == "core.js":
-            continue
-        text = read(path)
-        body, n = re.subn(r"^import \{[^}]*\} from '\./core\.js';\n", "", text, flags=re.M)
+    calls, out = ["mount", "sync"], [re.sub(r"^export ", "", core, flags=re.M).rstrip()]
+    for path in [*sorted(p for p in LIB.glob("*.js") if p.name != "core.js"), *sorted(OWN.glob("*.js"))]:
+        body, n = re.subn(r"^import \{[^}]*\} from '\./core\.js';\n", "", read(path), flags=re.M)
         if n != 1:
             raise SystemExit(f"{path.name}: one import line of core.js was expected")
-        names += re.findall(r"^export (?:const|function) (\w+)", body, re.M)
-        if re.search(r"^export ", body, re.M):
-            raise SystemExit(f"{path.name}: it exports, and no part of the page can take that")
-        out.append(f"{{ // {path.relative_to(ROOT).as_posix()}\n{body.rstrip()}\n}}")
+        own = re.findall(r"^export function (\w+)", body, re.M)  # a call that the page makes: it goes out of the block
+        body, name = re.sub(r"^export function ", "function ", body, flags=re.M).rstrip(), path.relative_to(ROOT).as_posix()
+        out.append(f"const {{ {', '.join(own)} }} = (() => {{ // {name}\n{body}\nreturn {{ {', '.join(own)} }};\n}})();" if own else f"{{ // {name}\n{body}\n}}")
+        calls += own
     left = [line for line in "\n".join(out).split("\n") if re.match(r"(import|export)\b", line)]
     if left or "</script" in "\n".join(out):
         raise SystemExit(f"a part has what the page cannot hold: {left}")
-    script = ('<script data-made-from="lib">\n/* The shared parts of apcanario/toolkit. Made by tools/inline-assets.py from lib/: change nothing here. */\n'
-              "var parts = (function () {\n'use strict';\n" + "\n".join(out) + "\nreturn { mount: mount, sync: sync };\n})();\n</script>")
+    script = ('<script data-made-from="lib">\n/* The shared parts of apcanario/toolkit. Made by tools/inline-assets.py from its files: change nothing here. */\n'
+              "var parts = (function () {\n'use strict';\n" + "\n".join(out) + f"\nreturn {{ {', '.join(calls)} }};\n}})();\n</script>")
     return script, "/* made from lib/lib.css */\n" + read(LIB / "lib.css").rstrip() + "\n/* end of lib/lib.css */"
 
 

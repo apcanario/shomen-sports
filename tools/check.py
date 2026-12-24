@@ -137,6 +137,7 @@ def main():
             print(f"FAIL {line}")
         sys.stdout.flush()
         behaviour = subprocess.run([sys.executable, str(ROOT / "tools/motion-test.py"), base]).returncode
+        behaviour += subprocess.run([sys.executable, str(ROOT / "tools/parts-test.py")]).returncode
         behaviour += subprocess.run([sys.executable, str(ROOT / "tools/front.py")]).returncode  # the page against its record
     finally:
         server.shutdown()

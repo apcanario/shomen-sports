@@ -167,6 +167,7 @@ button { font: inherit; }
 .panel__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 24px; margin-bottom: 20px; }
 .panel--hover:hover, .panel.is-flash, .panel.is-active { --tick: var(--key); }
 .panel--hover:hover, .panel.is-active { border-color: rgba(245, 246, 248, .28); }
+.product:not([hidden]), .tile:has([aria-expanded="true"]) { --tick: var(--key); border-color: rgba(245, 246, 248, .28); }
 
 /* ---------- photo + parallax ---------- */
 .photo { position: relative; overflow: hidden; background: var(--panel-solid); }
@@ -273,24 +274,21 @@ img.pos-20 { object-position: 50% 20%; }
 .tile__btn:hover .tile__name, .tile__btn[aria-expanded="true"] .tile__name { color: var(--key); }
 .tile__btn[aria-expanded="true"] .open::before { content: "FECHAR"; }
 .tile__btn[aria-expanded="true"] .open span { display: none; }
-.tile.is-active { transform: scale(1.02); z-index: 2; }
+.tile:has([aria-expanded="true"]) { transform: scale(1.02); z-index: 2; }
 .tile { transition: transform .5s var(--ease-out); }
 .tile__excerpt { font-size: 13px; color: var(--grey); margin: 0; display: none; }
 @media (min-width: 720px) { .tile__excerpt { display: block; } }
 
 /* ---------- product sheet (expanding panel under the tiles) ---------- */
 .sheet { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .55s var(--ease-out); }
-.sheet.is-open { grid-template-rows: 1fr; }
+.sheet[data-open] { grid-template-rows: 1fr; }
 .sheet__clip { overflow: hidden; min-height: 0; }
 .sheet__inner { margin-top: var(--gap); }
-.product { display: none; }
-.product.is-active { display: block; }
-.sheet .product[hidden] { display: none; }
 .product__body { display: grid; gap: 24px; }
 .product__gallery { display: grid; gap: 10px; }
 .product__main { aspect-ratio: 4 / 5; }
 .product__main img { transition: opacity .3s var(--ease); }
-.product__main.is-swapping img { opacity: 0; }
+[data-changing] .product__main img { opacity: 0; }
 .product__info { display: grid; gap: 16px; align-content: start; }
 .product__name { font-size: var(--fs-h3); }
 .product__ref { font-family: var(--font-mono); font-size: 14px; color: var(--grey); }
@@ -436,7 +434,7 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
   .photo .glitch { display: none; }
   .btn, .thumbs button, .chip, .zoom img, .panel, .panel::before, .tile, .tile__name, .tile__ref .open, .nav__dot, .sheet, .more, .link-btn::after { transition: none; }
   .parallax img, .hero__photo img { transform: scale(1.02); }
-  .tile.is-active { transform: none; }
+  .tile:has([aria-expanded="true"]) { transform: none; }
   .hero__glow { opacity: .12; }
   html { scroll-behavior: auto; }
 }
@@ -526,7 +524,7 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
       <div class="ticker__track"><span class="micro micro--white"><span>SHOMEN</span><i>//</i><span>KARATE</span><i>//</i><span>PORTUGAL</span><i>//</i><span>KUMITE</span><i>//</i><span>FNK-P</span><i>//</i><span>WKF</span><i>//</i><span class="mono">EST. 2025</span><i>//</i><span>TEAM SHOMEN</span><i>//</i><span>AKA</span><i>//</i><span>AO</span><i>//</i></span><span class="micro micro--white"><span>SHOMEN</span><i>//</i><span>KARATE</span><i>//</i><span>PORTUGAL</span><i>//</i><span>KUMITE</span><i>//</i><span>FNK-P</span><i>//</i><span>WKF</span><i>//</i><span class="mono">EST. 2025</span><i>//</i><span>TEAM SHOMEN</span><i>//</i><span>AKA</span><i>//</i><span>AO</span><i>//</i></span></div>
     </div>
     <section class="section" id="produtos" aria-labelledby="produtos-title" data-key="blue">
-      <div class="wrap">
+      <div class="wrap" data-part="tiles">
         <div class="section__head" data-reveal="left">
           <ul class="microbar">
             <li><p class="micro micro--dot" data-type>Equipamento</p></li>
@@ -538,7 +536,7 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
         </div>
         <ul class="tiles">
           <li class="panel panel--flush panel--hover tile" data-reveal style="--i: 0">
-            <button class="tile__btn" type="button" data-product="kit" aria-expanded="false" aria-controls="prod-kit">
+            <button class="tile__btn" type="button" data-el="tile" value="kit" aria-expanded="false" aria-controls="prod-kit">
               <span class="photo zoom" data-glitch><img src="assets/img/img_5415-800.webp" srcset="assets/img/img_5415-800.webp 800w, assets/img/img_5415-1600.webp 1600w" sizes="(min-width: 1280px) 290px, (min-width: 720px) 24vw, 45vw" width="800" height="1200" loading="lazy" alt="Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente"></span>
               <span class="tile__body">
                 <span class="tile__ref"><span>REF. KU01</span><span class="open"><span>ABRIR</span> →</span></span>
@@ -548,7 +546,7 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
             </button>
           </li>
           <li class="panel panel--flush panel--hover tile" data-reveal style="--i: 1">
-            <button class="tile__btn" type="button" data-product="cintos" aria-expanded="false" aria-controls="prod-cintos">
+            <button class="tile__btn" type="button" data-el="tile" value="cintos" aria-expanded="false" aria-controls="prod-cintos">
               <span class="photo zoom" data-glitch><img src="assets/img/img_5771-800.webp" srcset="assets/img/img_5771-800.webp 800w, assets/img/img_5771-1600.webp 1600w" sizes="(min-width: 1280px) 290px, (min-width: 720px) 24vw, 45vw" width="800" height="1200" loading="lazy" alt="Cintos de kumite azul e vermelho Shomen sobre um kimono branco"></span>
               <span class="tile__body">
                 <span class="tile__ref"><span>REF. BE01</span><span class="open"><span>ABRIR</span> →</span></span>
@@ -558,7 +556,7 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
             </button>
           </li>
           <li class="panel panel--flush panel--hover tile" data-reveal style="--i: 2">
-            <button class="tile__btn" type="button" data-product="corta-vento" aria-expanded="false" aria-controls="prod-corta-vento">
+            <button class="tile__btn" type="button" data-el="tile" value="corta-vento" aria-expanded="false" aria-controls="prod-corta-vento">
               <span class="photo zoom"><img class="pos-top" src="assets/img/img_5352-800.webp" srcset="assets/img/img_5352-800.webp 800w, assets/img/img_5352-1600.webp 1600w" sizes="(min-width: 1280px) 290px, (min-width: 720px) 24vw, 45vw" width="800" height="1200" loading="lazy" alt="Atleta com o corta-vento preto Shomen com capuz, visto de frente"></span>
               <span class="tile__body">
                 <span class="tile__ref"><span>REF. CV01</span><span class="open"><span>ABRIR</span> →</span></span>
@@ -568,7 +566,7 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
             </button>
           </li>
           <li class="panel panel--flush panel--hover tile" data-reveal style="--i: 3">
-            <button class="tile__btn" type="button" data-product="tshirt" aria-expanded="false" aria-controls="prod-tshirt">
+            <button class="tile__btn" type="button" data-el="tile" value="tshirt" aria-expanded="false" aria-controls="prod-tshirt">
               <span class="photo zoom"><img class="pos-top" src="assets/img/img_5312-800.webp" srcset="assets/img/img_5312-800.webp 800w, assets/img/img_5312-1600.webp 1600w" sizes="(min-width: 1280px) 290px, (min-width: 720px) 24vw, 45vw" width="800" height="1200" loading="lazy" alt="Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito"></span>
               <span class="tile__body">
                 <span class="tile__ref"><span>REF. TS02</span><span class="open"><span>ABRIR</span> →</span></span>
@@ -578,23 +576,23 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
             </button>
           </li>
         </ul>
-        <div class="sheet" data-mode="accordion" aria-hidden="true">
+        <div class="sheet" data-el="place">
           <div class="sheet__clip">
             <div class="sheet__inner">
-        <article class="panel product" id="prod-kit" data-id="kit" aria-labelledby="prod-kit-title" hidden>
+        <article class="panel product" id="prod-kit" data-el="panel" aria-labelledby="prod-kit-title" hidden>
           <div class="panel__head">
             <ul class="microbar microbar--start">
               <li><p class="micro micro--dot">Produto // <span class="mono">01</span></p></li>
               <li><p class="micro"><span class="mono">REF. KU01</span></p></li>
             </ul>
-            <button class="btn btn--ghost btn--sm" type="button" data-close-product>Fechar</button>
+            <button class="btn btn--ghost btn--sm" type="button" data-el="close">Fechar</button>
           </div>
           <div class="product__body">
-            <div class="product__gallery">
-              <a class="product__main-link" href="assets/img/originals/img_5415.jpg" data-main-link>
-                <figure class="photo product__main" data-main><img src="assets/img/img_5415-1600.webp" width="800" height="1200" loading="lazy" alt="Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente"></figure>
+            <div class="product__gallery" data-part="gallery">
+              <a class="product__main-link" href="assets/img/originals/img_5415.jpg" data-el="full">
+                <figure class="photo product__main"><img data-el="picture" src="assets/img/img_5415-1600.webp" width="800" height="1200" loading="lazy" alt="Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente"></figure>
               </a>
-              <ul class="thumbs thumbs--short" data-part="choice" role="radiogroup" aria-labelledby="prod-kit-title">
+              <ul class="thumbs thumbs--short" data-part="choice" data-el="choice" role="radiogroup" aria-labelledby="prod-kit-title">
               <li role="none"><button type="button" data-el="item" role="radio" aria-checked="true" value="assets/img/img_5415-1600.webp" data-full="assets/img/originals/img_5415.jpg" data-alt="Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente"><span class="photo"><img src="assets/img/img_5415-800.webp" width="800" height="1200" loading="lazy" alt=""></span></button></li>
               <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp" data-full="assets/img/originals/processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg" data-alt="Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas"><span class="photo"><img src="assets/img/processed_dc9eaefadaf14dd7a26b86563fd0d076-800.webp" width="800" height="1161" loading="lazy" alt="Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas"></span></button></li>
               <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5612-1600.webp" data-full="assets/img/originals/img_5612.jpg" data-alt="Atleta de costas com o kimono de kumite Shomen e cinto vermelho"><span class="photo"><img src="assets/img/img_5612-800.webp" width="800" height="1200" loading="lazy" alt="Atleta de costas com o kimono de kumite Shomen e cinto vermelho"></span></button></li>
@@ -630,20 +628,20 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
             </div>
           </div>
         </article>
-        <article class="panel product" id="prod-cintos" data-id="cintos" aria-labelledby="prod-cintos-title" hidden>
+        <article class="panel product" id="prod-cintos" data-el="panel" aria-labelledby="prod-cintos-title" hidden>
           <div class="panel__head">
             <ul class="microbar microbar--start">
               <li><p class="micro micro--dot">Produto // <span class="mono">02</span></p></li>
               <li><p class="micro"><span class="mono">REF. BE01</span></p></li>
             </ul>
-            <button class="btn btn--ghost btn--sm" type="button" data-close-product>Fechar</button>
+            <button class="btn btn--ghost btn--sm" type="button" data-el="close">Fechar</button>
           </div>
           <div class="product__body">
-            <div class="product__gallery">
-              <a class="product__main-link" href="assets/img/originals/img_5771.jpg" data-main-link>
-                <figure class="photo product__main" data-main><img src="assets/img/img_5771-1600.webp" width="800" height="1200" loading="lazy" alt="Cintos de kumite azul e vermelho Shomen sobre um kimono branco"></figure>
+            <div class="product__gallery" data-part="gallery">
+              <a class="product__main-link" href="assets/img/originals/img_5771.jpg" data-el="full">
+                <figure class="photo product__main"><img data-el="picture" src="assets/img/img_5771-1600.webp" width="800" height="1200" loading="lazy" alt="Cintos de kumite azul e vermelho Shomen sobre um kimono branco"></figure>
               </a>
-              <ul class="thumbs thumbs--short" data-part="choice" role="radiogroup" aria-labelledby="prod-cintos-title">
+              <ul class="thumbs thumbs--short" data-part="choice" data-el="choice" role="radiogroup" aria-labelledby="prod-cintos-title">
               <li role="none"><button type="button" data-el="item" role="radio" aria-checked="true" value="assets/img/img_5771-1600.webp" data-full="assets/img/originals/img_5771.jpg" data-alt="Cintos de kumite azul e vermelho Shomen sobre um kimono branco"><span class="photo"><img src="assets/img/img_5771-800.webp" width="800" height="1200" loading="lazy" alt=""></span></button></li>
               <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/20250913_1801521-1600.webp" data-full="assets/img/originals/20250913_1801521.jpg" data-alt="Cinto vermelho Shomen com etiqueta bordada"><span class="photo"><img src="assets/img/20250913_1801521-800.webp" width="765" height="765" loading="lazy" alt="Cinto vermelho Shomen com etiqueta bordada"></span></button></li>
               <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/20250913_1801181-min-1600.webp" data-full="assets/img/originals/20250913_1801181-min.jpg" data-alt="Cinto azul Shomen com etiqueta bordada"><span class="photo"><img src="assets/img/20250913_1801181-min-800.webp" width="800" height="800" loading="lazy" alt="Cinto azul Shomen com etiqueta bordada"></span></button></li>
@@ -666,20 +664,20 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
             </div>
           </div>
         </article>
-        <article class="panel product" id="prod-corta-vento" data-id="corta-vento" aria-labelledby="prod-corta-vento-title" hidden>
+        <article class="panel product" id="prod-corta-vento" data-el="panel" aria-labelledby="prod-corta-vento-title" hidden>
           <div class="panel__head">
             <ul class="microbar microbar--start">
               <li><p class="micro micro--dot">Produto // <span class="mono">03</span></p></li>
               <li><p class="micro"><span class="mono">REF. CV01</span></p></li>
             </ul>
-            <button class="btn btn--ghost btn--sm" type="button" data-close-product>Fechar</button>
+            <button class="btn btn--ghost btn--sm" type="button" data-el="close">Fechar</button>
           </div>
           <div class="product__body">
-            <div class="product__gallery">
-              <a class="product__main-link" href="assets/img/originals/img_5352.jpg" data-main-link>
-                <figure class="photo product__main" data-main><img class="pos-top" src="assets/img/img_5352-1600.webp" width="800" height="1200" loading="lazy" alt="Atleta com o corta-vento preto Shomen com capuz, visto de frente"></figure>
+            <div class="product__gallery" data-part="gallery">
+              <a class="product__main-link" href="assets/img/originals/img_5352.jpg" data-el="full">
+                <figure class="photo product__main"><img data-el="picture" class="pos-top" src="assets/img/img_5352-1600.webp" width="800" height="1200" loading="lazy" alt="Atleta com o corta-vento preto Shomen com capuz, visto de frente"></figure>
               </a>
-              <ul class="thumbs thumbs--short" data-part="choice" role="radiogroup" aria-labelledby="prod-corta-vento-title">
+              <ul class="thumbs thumbs--short" data-part="choice" data-el="choice" role="radiogroup" aria-labelledby="prod-corta-vento-title">
               <li role="none"><button type="button" data-el="item" role="radio" aria-checked="true" value="assets/img/img_5352-1600.webp" data-full="assets/img/originals/img_5352.jpg" data-alt="Atleta com o corta-vento preto Shomen com capuz, visto de frente"><span class="photo"><img class="pos-top" src="assets/img/img_5352-800.webp" width="800" height="1200" loading="lazy" alt=""></span></button></li>
               <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5363-1600.webp" data-full="assets/img/originals/img_5363.jpg" data-alt="Pormenor do logótipo Shomen a vermelho no peito do corta-vento"><span class="photo"><img src="assets/img/img_5363-800.webp" width="800" height="533" loading="lazy" alt="Pormenor do logótipo Shomen a vermelho no peito do corta-vento"></span></button></li>
               <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5377-1600.webp" data-full="assets/img/originals/img_5377.jpg" data-alt="Atleta a executar um pontapé com o corta-vento Shomen e luvas vermelhas"><span class="photo"><img src="assets/img/img_5377-800.webp" width="800" height="1200" loading="lazy" alt="Atleta a executar um pontapé com o corta-vento Shomen e luvas vermelhas"></span></button></li>
@@ -702,20 +700,20 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
             </div>
           </div>
         </article>
-        <article class="panel product" id="prod-tshirt" data-id="tshirt" aria-labelledby="prod-tshirt-title" hidden>
+        <article class="panel product" id="prod-tshirt" data-el="panel" aria-labelledby="prod-tshirt-title" hidden>
           <div class="panel__head">
             <ul class="microbar microbar--start">
               <li><p class="micro micro--dot">Produto // <span class="mono">04</span></p></li>
               <li><p class="micro"><span class="mono">REF. TS02</span></p></li>
             </ul>
-            <button class="btn btn--ghost btn--sm" type="button" data-close-product>Fechar</button>
+            <button class="btn btn--ghost btn--sm" type="button" data-el="close">Fechar</button>
           </div>
           <div class="product__body">
-            <div class="product__gallery">
-              <a class="product__main-link" href="assets/img/originals/img_5312.jpg" data-main-link>
-                <figure class="photo product__main" data-main><img class="pos-top" src="assets/img/img_5312-1600.webp" width="800" height="1200" loading="lazy" alt="Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito"></figure>
+            <div class="product__gallery" data-part="gallery">
+              <a class="product__main-link" href="assets/img/originals/img_5312.jpg" data-el="full">
+                <figure class="photo product__main"><img data-el="picture" class="pos-top" src="assets/img/img_5312-1600.webp" width="800" height="1200" loading="lazy" alt="Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito"></figure>
               </a>
-              <ul class="thumbs thumbs--short" data-part="choice" role="radiogroup" aria-labelledby="prod-tshirt-title">
+              <ul class="thumbs thumbs--short" data-part="choice" data-el="choice" role="radiogroup" aria-labelledby="prod-tshirt-title">
               <li role="none"><button type="button" data-el="item" role="radio" aria-checked="true" value="assets/img/img_5312-1600.webp" data-full="assets/img/originals/img_5312.jpg" data-alt="Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito"><span class="photo"><img class="pos-top" src="assets/img/img_5312-800.webp" width="800" height="1200" loading="lazy" alt=""></span></button></li>
               <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5300-1600.webp" data-full="assets/img/originals/img_5300.jpg" data-alt="Atleta de frente com a t-shirt técnica preta Shomen"><span class="photo"><img src="assets/img/img_5300-800.webp" width="800" height="1200" loading="lazy" alt="Atleta de frente com a t-shirt técnica preta Shomen"></span></button></li>
               <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5321-1600.webp" data-full="assets/img/originals/img_5321.jpg" data-alt="Atleta de costas com a t-shirt técnica preta Shomen"><span class="photo"><img src="assets/img/img_5321-800.webp" width="800" height="1200" loading="lazy" alt="Atleta de costas com a t-shirt técnica preta Shomen"></span></button></li>
@@ -894,7 +892,7 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
     </div>
   </dialog>
   <script data-made-from="lib">
-/* The shared parts of apcanario/toolkit. Made by tools/inline-assets.py from lib/: change nothing here. */
+/* The shared parts of apcanario/toolkit. Made by tools/inline-assets.py from its files: change nothing here. */
 var parts = (function () {
 'use strict';
 // toolkit parts, core 1: finds parts by data-part, elements by data-el, and puts the listeners of each part on one root.
@@ -1096,14 +1094,98 @@ define('sheet', {
   },
 });
 }
-return { mount: mount, sync: sync };
+const { show } = (() => { // docs/plans/sport-1/lib/gallery.js
+// Gallery: one large picture, and a choice of small ones. A small one that is chosen gives the large one its file, its words and its link.
+// The old picture can go first: the listener sets e.detail.until to a promise, and the new one comes when it ends, well or not.
+
+const LATE = 600; // ms. A new picture that has not come by then shows as far as it has: better than an empty place
+const last = new WeakMap(); // the picture that a gallery goes to: of two fast taps the second one counts
+
+/** Bring the picture of one item into the large place, also one that is chosen already. */
+function show(el, item) {
+  const detail = { value: item.value, item }, picture = named(el, 'picture');
+  if (!picture || !send(el, detail)) return;
+  last.set(el, detail);
+  set(el, 'data-changing', '');
+  const mine = () => last.get(el) === detail, come = () => {
+    if (!mine()) return;
+    const full = named(el, 'full'), done = () => { if (mine()) el.removeAttribute('data-changing'); };
+    picture.addEventListener('load', done, { once: true });
+    setTimeout(done, LATE);
+    picture.src = detail.value;
+    picture.alt = item.dataset.alt ?? item.querySelector('img')?.alt ?? '';
+    if (full) full.href = item.dataset.full ?? detail.value;
+  };
+  Promise.resolve(detail.until).then(come, come);
+}
+
+define('gallery', {
+  on: {
+    // sent by the choice before its change. Another choice in the gallery (a size, a colour) is not this one
+    partchange(e) {
+      const el = partOf(e, 'gallery');
+      if (el && el !== e.target && named(el, 'choice') === e.target && !e.defaultPrevented) show(el, e.detail.item);
+    },
+  },
+});
+return { show };
+})();
+{ // docs/plans/sport-1/lib/tiles.js
+// Tiles: buttons, each opens its panel in one place of the page that all of them share. One is open at a time, or none.
+// The row of tiles stays whole: the panel comes after all of them, and not under its own button as in an accordion.
+
+const TILE = '[data-el="tile"]';
+const isOpen = tile => tile.getAttribute('aria-expanded') === 'true';
+const valueOf = tile => tile.getAttribute('value') || tile.getAttribute('aria-controls');
+const panelOf = (tile, root) => root.getElementById(tile?.getAttribute('aria-controls'));
+
+// by: 'tile', 'close' or 'key'. A panel that closes gives the focus to its tile
+function turn(el, tile, root, by) {
+  const value = valueOf(tile), open = !isOpen(tile), id = el.id, focused = !open || tile === root.activeElement;
+  const go = send(el, { value, open, item: tile, by });
+  if (redrawn(el, tile, id, root, focused, now => all(now, TILE).find(t => valueOf(t) === value))) return;
+  if (go) {
+    for (const other of all(el, TILE)) set(other, 'aria-expanded', open && other === tile);
+    sync(el);
+  }
+  if (!open && (go || isControlled(el))) tile.focus();
+}
+
+define('tiles', {
+  sync(el, root) {
+    const tiles = all(el, TILE), open = tiles.find(isOpen), shown = panelOf(open, root);
+    for (const tile of tiles) {
+      set(tile, 'aria-expanded', tile === open);
+      const panel = panelOf(tile, root);
+      if (panel && panel.hidden !== (panel !== shown)) panel.hidden = panel !== shown;
+    }
+    named(el, 'place')?.toggleAttribute('data-open', !!open);
+  },
+  on: {
+    click(e, root) {
+      const el = partOf(e, 'tiles'), tile = el && e.target.closest(TILE);
+      if (tile) return isOff(tile) ? undefined : turn(el, tile, root, 'tile');
+      // a sheet or a toast in the panel has a close button of its own
+      const close = el && e.target.closest('[data-el="close"]'), open = close && all(el, TILE).find(isOpen);
+      if (open && close.closest('[data-part="sheet"], [data-part="toast"], [data-part="tiles"]') === el) turn(el, open, root, 'close');
+    },
+    // Escape closes from anywhere on the page: the panel can be long, and the focus can be on none of it. First the one that has the focus
+    keydown(e, root) {
+      if (e.key !== 'Escape' || e.defaultPrevented || root.querySelector('dialog[open]')) return;
+      const parts = all(root, '[data-part="tiles"]').filter(el => all(el, TILE).some(isOpen)), el = parts.find(p => p.contains(root.activeElement)) ?? parts[0];
+      if (el) turn(el, all(el, TILE).find(isOpen), root, 'key');
+    },
+  },
+});
+}
+return { mount, sync, show };
 })();
 </script><script>
 /* SHOMEN — Phase 4 script.
    nav overlay + scroll spy with a sliding dot + progress bar, reveal (IntersectionObserver) with
    type-on micro-labels, readout settle and tick flash, parallax fallback when scroll-driven
-   animations are unsupported, inline product sheet (accordion or tabs), "ler mais" toggles.
-   The small pictures and the gallery are shared parts (the script above). prefers-reduced-motion turns the motion off; everything still works. */
+   animations are unsupported, "ler mais" toggles.
+   The products, the pictures and the gallery are shared parts (the script above); what is of this page is here. prefers-reduced-motion turns the motion off; everything still works. */
 (function () {
   'use strict';
   var root = document.documentElement;
@@ -1359,102 +1441,54 @@ return { mount: mount, sync: sync };
     });
   });
 
-  /* ---------- inline sheets (products: accordion or tabs; also reused for athlete tabs) ---------- */
-  function initSheet(sheet) {
-    var mode = sheet.getAttribute('data-mode') || 'accordion';
-    var products = Array.prototype.slice.call(sheet.querySelectorAll('.product'));
-    var ids = products.map(function (p) { return p.getAttribute('data-id'); });
-    var btns = Array.prototype.slice.call(document.querySelectorAll('[data-product]')).filter(function (b) { return ids.indexOf(b.getAttribute('data-product')) !== -1; });
-    var current = null;
-    function scrollToSheet(btn) {
-      var navH = parseFloat(getComputedStyle(root).getPropertyValue('--nav-h')) || 60;
-      var top = sheet.getBoundingClientRect().top + window.scrollY - navH - 12;
-      var tileTop = btn.getBoundingClientRect().top + window.scrollY - navH - 12;
-      if (window.innerWidth < 720) { window.scrollTo({ top: Math.min(top, tileTop + window.innerHeight * 0.4), behavior: reduce ? 'auto' : 'smooth' }); }
-    }
-    function set(id, btn, viaUser) {
-      btns.forEach(function (b) {
-        var on = b.getAttribute('data-product') === id;
-        b.setAttribute('aria-expanded', String(on));
-        var holder = b.closest('.tile, .panel');
-        if (holder) { holder.classList.toggle('is-active', on); }
-      });
-      products.forEach(function (p) {
-        var on = p.getAttribute('data-id') === id;
-        p.classList.toggle('is-active', on);
-        if (on) { p.removeAttribute('hidden'); } else { p.setAttribute('hidden', ''); }
-      });
-      current = id;
-      sheet.classList.toggle('is-open', !!id);
-      sheet.setAttribute('aria-hidden', id ? 'false' : 'true');
-      if (id && viaUser) {
-        var p = sheet.querySelector('.product.is-active');
-        flash(p); settle(p);
-        if (btn) { scrollToSheet(btn); }
-        if (sheet.getAttribute('data-group') !== 'athletes' && history.replaceState) { history.replaceState(null, '', '#p-' + id); }
-      } else if (!id && history.replaceState && /^#p-/.test(window.location.hash)) { history.replaceState(null, '', window.location.pathname + window.location.search); }
-    }
-    function focusBtn(id) {
-      var t = btns.filter(function (x) { return x.getAttribute('data-product') === id; })[0];
-      if (t) { t.focus(); }
-      return t;
-    }
-    btns.forEach(function (b) {
-      b.addEventListener('click', function () {
-        var id = b.getAttribute('data-product');
-        if (mode === 'accordion' && current === id) { set(null, b, true); b.focus(); return; }
-        set(id, b, true);
-      });
-    });
-    sheet.querySelectorAll('[data-close-product]').forEach(function (b) {
-      b.addEventListener('click', function () {
-        if (mode === 'tabs') { return; }
-        var id = current;
-        set(null, null, true);
-        var t = focusBtn(id);
-        if (t) { t.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' }); }
-      });
-    });
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && mode === 'accordion' && current && !document.querySelector('dialog[open]') && !root.classList.contains('menu-open')) {
-        var id = current;
-        set(null, null, true);
-        focusBtn(id);
-      }
-    });
-    /* the small pictures are a `choice`: a tap or an arrow key picks one, and the main image crossfades to it */
-    products.forEach(function (p) {
-      var main = p.querySelector('[data-main] img');
-      var link = p.querySelector('[data-main-link]');
-      var thumbs = p.querySelector('.thumbs');
-      /* only the first six show (.thumbs--short). The others are for the gallery: an arrow key must not reach them */
-      thumbs.querySelectorAll('li:nth-child(n+7) button').forEach(function (b) { b.hidden = true; });
-      function swap(b) {
-        var fig = main.parentNode;
-        fig.classList.add('is-swapping');
-        window.setTimeout(function () {
-          main.src = b.value;
-          main.alt = b.getAttribute('data-alt') || '';
-          main.classList.toggle('pos-top', b.querySelector('img').classList.contains('pos-top'));
-          if (link) { link.href = b.getAttribute('data-full'); }
-          main.addEventListener('load', function done() { fig.classList.remove('is-swapping'); main.removeEventListener('load', done); });
-          window.setTimeout(function () { fig.classList.remove('is-swapping'); }, 600);
-        }, reduce ? 0 : 200);
-      }
-      thumbs.addEventListener('partchange', function (e) { swap(e.detail.item); });
-      /* a tap on the chosen one is no change for the part; here the picture fades and comes again */
-      thumbs.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b && b.getAttribute('aria-checked') === 'true') { swap(b); } });
-    });
-    /* initial state: deep link #p-kit, else tabs open the first item, accordion stays closed */
-    var deep = /^#p-(.+)$/.exec(window.location.hash);
-    var initial = null;
-    if (deep && ids.indexOf(deep[1]) !== -1) { initial = deep[1]; }
-    else if (mode === 'tabs' && ids.length) { initial = ids[0]; }
-    sheet.style.transition = 'none';
-    set(initial, null, false);
-    window.setTimeout(function () { sheet.style.transition = ''; }, 50);
+  /* ---------- products: the part `tiles` opens one under the tiles. Of this page: the way to it, the address and the flash ---------- */
+  var shop = document.querySelector('[data-part="tiles"]');
+  var sheet = shop.querySelector('[data-el="place"]');
+  function scrollToSheet(btn) {
+    var navH = parseFloat(getComputedStyle(root).getPropertyValue('--nav-h')) || 60;
+    var top = sheet.getBoundingClientRect().top + window.scrollY - navH - 12;
+    var tileTop = btn.getBoundingClientRect().top + window.scrollY - navH - 12;
+    if (window.innerWidth < 720) { window.scrollTo({ top: Math.min(top, tileTop + window.innerHeight * 0.4), behavior: reduce ? 'auto' : 'smooth' }); }
   }
-  document.querySelectorAll('.sheet').forEach(initSheet);
+  shop.addEventListener('partchange', function (e) {
+    if (e.target !== shop) { return; }
+    var d = e.detail;
+    queueMicrotask(function () { /* the product is there now, or gone */
+      if (d.open) {
+        flash(document.getElementById(d.item.getAttribute('aria-controls')));
+        scrollToSheet(d.item);
+        history.replaceState(null, '', '#p-' + d.value);
+      } else {
+        if (/^#p-/.test(window.location.hash)) { history.replaceState(null, '', window.location.pathname + window.location.search); }
+        if (d.by === 'close') { d.item.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' }); }
+      }
+    });
+  });
+  /* a link to a product (#p-kit) opens it at once, before the parts start */
+  var deep = /^#p-(.+)$/.exec(window.location.hash);
+  shop.querySelectorAll('[data-el="tile"]').forEach(function (b) { if (deep && b.value === deep[1]) { b.setAttribute('aria-expanded', 'true'); } });
+  if (deep && !shop.querySelector('[data-el="tile"][aria-expanded="true"]') && history.replaceState) { history.replaceState(null, '', window.location.pathname + window.location.search); }
+  sheet.style.transition = 'none';
+  window.setTimeout(function () { sheet.style.transition = ''; }, 50);
+
+  /* ---------- pictures: the part `gallery` brings a small one into the large place. Of this page: the fade and the crop ---------- */
+  shop.querySelectorAll('[data-part="gallery"]').forEach(function (g) {
+    var main = g.querySelector('[data-el="picture"]');
+    /* only the first six show (.thumbs--short). The others are for the whole gallery: an arrow key must not reach them */
+    g.querySelectorAll('.thumbs li:nth-child(n+7) button').forEach(function (b) { b.hidden = true; });
+    g.addEventListener('partchange', function (e) {
+      if (e.target !== g) { return; }
+      var crop = e.detail.item.querySelector('img').classList.contains('pos-top');
+      e.detail.until = new Promise(function (gone) {
+        window.setTimeout(function () { main.classList.toggle('pos-top', crop); gone(); }, reduce ? 0 : 200);
+      });
+    });
+    /* a tap on the chosen one is no change for the part; here the picture fades and comes again */
+    g.addEventListener('click', function (e) {
+      var b = e.target.closest('.thumbs button');
+      if (b && b.getAttribute('aria-checked') === 'true' && window.parts) { window.parts.show(g, b); }
+    });
+  });
 
   /* ---------- gallery: the part `sheet` opens and closes it. Before that, the product's whole set of pictures goes in ---------- */
   document.querySelectorAll('[data-opens="galeria"]').forEach(function (b) {
