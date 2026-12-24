@@ -40,7 +40,7 @@ Also repaired, each with a case that was red before and a planted fault. 13, 14 
 
 | | Fault | Now |
 |---|---|---|
-| 12 | **The hero cut off its own buttons and numbers**, and nobody could scroll to them. On a laptop (1366 by 657, 1440 by 789, 1920 by 950) "Ver produtos" was not there; at 360 by 640 "Conhecer os atletas" was not. | The hero is as high as its words need. Where they fitted before it is as before (10 px higher at 1440 by 900) |
+| 12 | **The hero cut off its own buttons and numbers**, and nobody could scroll to them. On a laptop (1366 by 657, 1440 by 789, 1920 by 950) "Ver produtos" was not there; at 360 by 640 "Conhecer os atletas" was not. | The hero is as high as its words need. Where they fitted before it is as before |
 | 13 | A phone that is turned lost its place when the bar stayed at the top: Chrome holds on to what is at the top of the screen. | The page keeps the place: `note()` |
 | 14 | Tab went out of the open menu to "Saltar para o conteúdo", and the page behind went to its top. Escape moved the page. | Both stay |
 | 15 | On a phone that is turned a product opened under the screen, and a tap seemed to do nothing. | The page goes to the product |
