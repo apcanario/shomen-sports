@@ -28,7 +28,8 @@
   const go = window.scrollTo.bind(window), into = Element.prototype.scrollIntoView;
   window.scrollTo = (...a) => { say('scroll', typeof a[0] === 'object' ? `to ${Math.round(a[0].top)}, ${a[0].behavior}` : a.join()); go(...a); };
   Element.prototype.scrollIntoView = function (how) { say('scroll', `${name(this)} into view ${JSON.stringify(how ?? '')}`); into.call(this, how); };
-  const show = el => { const r = el.getBoundingClientRect(); if (r.top < 70 || r.bottom > innerHeight - 10) into.call(el, { block: 'center', behavior: 'instant' }); };
+  // The top bar is where it is: a visitor taps it there.
+  const show = el => { const r = el.getBoundingClientRect(); if (el.closest('.nav') && r.top >= 0 && r.bottom <= innerHeight) return; if (r.top < 70 || r.bottom > innerHeight - 10) into.call(el, { block: 'center', behavior: 'instant' }); };
 
   // ---- motion: each transition and animation stands at the time that run() gives it ----
   const seen = new Map();
@@ -96,6 +97,7 @@
     const a = document.activeElement, dialog = $('dialog'), product = $$('article').find(shows), out = {};
     out.address = `${history.length} ${location.pathname.split('/').pop()}${location.hash}`; out['page at'] = String(Math.round(scrollY));
     out.product = product ? `${product.querySelector('h2').textContent}, ${product.id}` : '-'; out['product box'] = tall('.sheet');
+    out['product at'] = product ? String(Math.round(product.getBoundingClientRect().top)) : '-'; out['bar at'] = String(Math.round($('.nav').getBoundingClientRect().top));
     out['open tiles'] = few($$('.tile button').filter(b => b.getAttribute('aria-expanded') === 'true').map(b => b.querySelector('.tile__name').textContent));
     out['tile words'] = few($$('.tile .open').map(o => o.checkVisibility({ opacityProperty: true }) ? `${getComputedStyle(o, '::before').content.replace(/none|"/g, '')}${o.innerText}` : 'none'));
     if (product) { const i = product.querySelector('figure img'), now = [...product.querySelectorAll('.thumbs button')]; out.picture = `${file(i.getAttribute('src'))} "${i.alt}" to ${file(product.querySelector('figure').closest('a').getAttribute('href'))}, opacity ${(+getComputedStyle(i).opacity).toFixed(2)}, at ${getComputedStyle(i).objectPosition}`; out['chosen small picture'] = few(now.map((b, n) => on(b) ? n + 1 : 0).filter(Boolean)); }
