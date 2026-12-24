@@ -2,6 +2,12 @@
 
 Newest first. One entry for each session or change: what was done and why.
 
+## 2026-12-24 · the record of the page is new, and the hero case waits (row SPORT-3)
+
+- `tools/front.py write` from `3534e09`, which is `main` after pull request 16: the new results and the new order of the athletes. `meant.txt` is empty.
+- `tools/front/cases.py`: the case "hero: the picture follows the page and the mouse" waits for the event of its scroll to 0. Before, 13 of 60 runs on a busy machine told something else, and one such result in the list of pull request 15 made its first check red. Now 0 of 60.
+- No change to the page.
+
 ## 2026-12-24 · the results of Leonor and Santiago, and the order of the athletes (row SPORT-3)
 
 Board items 11 and 12. Pedro approved both lists word for word, and asked for the order, on 24 December 2026.

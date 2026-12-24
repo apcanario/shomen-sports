@@ -556,6 +556,7 @@ async def _(p):
         await p.wait(100)
         p.lines.append(f"- at {y}: {await p.do(where)}")
     await p.do("__still.to(0)")
+    await p.settle()  # the page hears of a scroll on real time
     await p.wait(1000)
     p.away = 0
     for x in (100, 1300):
