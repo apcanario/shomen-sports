@@ -14,6 +14,7 @@ Written on the way of apcanario/rdr tests/front/ (its clock and its idea of a re
 """
 import asyncio
 import base64
+import collections
 import difflib
 import gzip
 import hashlib
@@ -545,6 +546,9 @@ async def main(args):
                 kinds = {kind(x) for x in may}  # with --only the list of the states is a shorter one
                 new, gone = [x for x in lines if x not in may and not (only and kind(x) in kinds)], [x for x in may if x not in lines] if not only else []
                 bad = len(new) + len(gone)
+                if len(new) + len(gone) > 60:  # what the list below does not show
+                    kinds = collections.Counter(re.sub(r"[\d.]+", "0", " | ".join(x.split(" | ")[:2]))[:120] for x in new + gone)
+                    print("\n".join(f"KIND, {n} times: {k}" for k, n in kinds.most_common(40)))
                 print("\n".join([f"DIFFERENT {x[:600]}" for x in new[:int(os.environ.get("FRONT_LINES", 60))]] + [f"MEANT, AND NOT THERE {x[:300]}" for x in gone[:20]]))
                 print(f"front: {'DIFFERENT, ' + str(bad) + ' lines' if bad else 'EQUAL'}: {len(some_states)} states with picture, words, names and styles, {len(some_cases)} cases of behaviour; "
                       f"{again[0]} states and {again[1]} cases drawn again from the commit of the record; {len(may)} differences are meant; {took()}; Chromium {browser.version}")

@@ -89,14 +89,16 @@
   function look() {
     const values = new Map(), styles = new Map(), at = (map, v) => { if (!map.has(v)) map.set(v, map.size); return map.get(v); };
     list ??= [...getComputedStyle(document.body)].filter(p => !SKIP.test(p)).sort();
-    const all = s => at(styles, list.map(p => at(values, s.getPropertyValue(p))).join()), out = {};
+    // A layer (::before, ::after) in an element that stands in a text line: each version of the browser measures it in its own way. Its size is not told; the picture has it
+    const SIZE = /^(width|height|inline-size|block-size|perspective-origin|transform-origin)$/;
+    const all = (s, inline) => at(styles, list.map(p => at(values, inline && SIZE.test(p) ? 'in a line' : s.getPropertyValue(p))).join()), out = {};
     for (const el of [document.documentElement, document.body, ...document.body.querySelectorAll('*:not(script, script *)')]) {
       const s = getComputedStyle(el), r = el.getBoundingClientRect(), key = name(el);
       out[key] = [el.localName, [r.x, r.y, r.width, r.height, el.scrollTop, el.scrollHeight].map(v => +v.toFixed(2)).join(' '), [...el.childNodes].filter(n => n.nodeType === 3).map(n => n.data.trim()).join('|') + lead(el), all(s)];
       for (const p of ['::before', '::after', '::backdrop', '::marker']) {
         if (p === '::backdrop' && !el.matches(':modal') || p === '::marker' && s.display !== 'list-item') continue;
         const q = getComputedStyle(el, p); if (/before|after/.test(p) && q.content === 'none') continue;
-        out[key + p] = [p, '', q.content, all(q)];
+        out[key + p] = [p, '', q.content, all(q, s.display === 'inline' && q.position === 'absolute')];
       }
     }
     out.html[2] = [...document.head.querySelectorAll('title, meta, link')].map(m => m.outerHTML).join(' ');
