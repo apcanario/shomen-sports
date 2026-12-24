@@ -250,7 +250,12 @@ class Page:
         if whole:
             size = (await self.cdp.send("Page.getLayoutMetrics"))["cssContentSize"]
             how |= {"captureBeyondViewport": True, "clip": {"x": 0, "y": 0, "width": size["width"], "height": size["height"], "scale": 1}}
-        return base64.b64decode((await self.cdp.send("Page.captureScreenshot", how))["data"])
+        if self.script:
+            await self.do("__still.photo(true)")
+        png = base64.b64decode((await self.cdp.send("Page.captureScreenshot", how))["data"])
+        if self.script:
+            await self.do("async () => { await __still.frames(); __still.photo(false); }")
+        return png
 
 
 TIMES, TURN = [], None

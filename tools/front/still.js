@@ -17,6 +17,10 @@
   performance.now = () => t;
   Math.random = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 
+  // To take a picture the browser can make the window 1 by 1 px for a moment. No visitor does that: the page does not hear of it
+  let photo = false;
+  window.addEventListener('resize', e => { if (photo) e.stopImmediatePropagation(); }, true);
+
   // ---- names: the id, or the place under the nearest id ----
   function name(el) {
     if (!el || el === document.documentElement || el === document.body) return el?.localName ?? 'nothing';
@@ -113,6 +117,6 @@
     out.focus = a && a !== document.body ? `${name(a)}${a.matches(':focus-visible') ? ' (ring)' : ''}` : 'nothing';
     return out;
   }
-  window.__still = { show, to: y => go({ top: y, behavior: 'instant' }), run, rest, pictures, frames, look, state, name, log: () => log.splice(0) };
+  window.__still = { show, to: y => go({ top: y, behavior: 'instant' }), run, rest, pictures, frames, look, state, name, photo: on => { photo = on; }, log: () => log.splice(0) };
   addEventListener('error', e => say('error', e.message)); addEventListener('unhandledrejection', e => say('error', String(e.reason)));
 })();
