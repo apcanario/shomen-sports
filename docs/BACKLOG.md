@@ -78,25 +78,9 @@ archive/: yes. Do docs/plans/sport-1/archive.md, part 4.
 You see: a pull request on GitHub, and a branch archive-2026-12-24
 Minutes: 5
 
-### 09-square-pictures · Small pictures: equal squares, or as they are (S · needs Pedro)
+## Done
 
-Today they have different heights, and the whole gallery has holes. The CSS asks for squares, and one missing word stops it. The large picture stays whole.
-- A (recommended): squares, in both places. Two lines of CSS.
-- B: squares in the product only. The gallery shows each picture whole, as now.
-- C: all as now.
-
-#### For Pedro
-Device: phone
-App: Claude, a new session on shomen-sports
-Button: Send
-Paste:
-```
-Board item 09, square pictures: A. (Or B, or C.)
-```
-You see: a pull request on GitHub with pictures before and after
-Minutes: 2
-
-### 10-first-screen-laptop · The first screen of a laptop: title or buttons (S · needs Pedro)
+### 10-first-screen-laptop · The first screen of a laptop: title or buttons (S · closed 2026-12-24)
 
 The title is so large that the buttons come after a scroll on most laptops. Before 24 December they were cut off and nobody could reach them; that is repaired.
 - A (recommended): on a low, wide screen the title is smaller, so that the buttons are there at once. A tall screen stays as it is.
@@ -113,7 +97,23 @@ Board item 10, first screen of a laptop: A. (Or B.)
 You see: a pull request on GitHub with pictures before and after
 Minutes: 2
 
-## Done
+### 09-square-pictures · Small pictures: equal squares, or as they are (S · closed 2026-12-24)
+
+Today they have different heights, and the whole gallery has holes. The CSS asks for squares, and one missing word stops it. The large picture stays whole.
+- A (recommended): squares, in both places. Two lines of CSS.
+- B: squares in the product only. The gallery shows each picture whole, as now.
+- C: all as now.
+
+#### For Pedro
+Device: phone
+App: Claude, a new session on shomen-sports
+Button: Send
+Paste:
+```
+Board item 09, square pictures: A. (Or B, or C.)
+```
+You see: a pull request on GitHub with pictures before and after
+Minutes: 2
 
 ### 07-small-faults · Nine small faults of the page (S · closed 2026-12-24)
 

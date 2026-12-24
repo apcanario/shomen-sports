@@ -297,7 +297,7 @@ img.pos-20 { object-position: 50% 20%; }
 .thumbs button { display: block; width: 56px; padding: 0; border: 1px solid transparent; background: none; cursor: pointer; opacity: .6; transition: opacity .25s var(--ease), border-color .25s var(--ease), transform .3s var(--ease-out); }
 .thumbs button:hover, .thumbs button:focus-visible, .thumbs button[aria-checked="true"] { opacity: 1; border-color: var(--key); }
 .thumbs button:hover { transform: translateY(-2px); }
-.thumbs .photo { aspect-ratio: 1; }
+.thumbs .photo { display: block; aspect-ratio: 1; }
 .thumbs img { object-position: 50% 20%; }
 html.js .thumbs--short li:nth-child(n+7) { display: none; }
 .spec { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); border-top: 1px solid var(--line); padding-top: 16px; }
@@ -374,7 +374,8 @@ html.js .thumbs--short li:nth-child(n+7) { display: none; }
 .modal__close { min-height: 44px; padding: 0 18px; }
 .modal__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; list-style: none; margin: 0; padding: 0; }
 .modal__grid a { display: block; }
-.modal__grid .photo { aspect-ratio: 1; }
+.modal__grid .photo { display: block; aspect-ratio: 1; }
+.modal__grid img { object-position: 50% 20%; } /* as the small pictures: an athlete keeps the head */
 
 /* ---------- ambient HUD shapes (fixed layer behind the content) ---------- */
 .fx { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
@@ -459,6 +460,12 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
 /* contact band */
 .footband { padding-block: var(--space-sm) 24px; }
 .contact .h2 { font-size: clamp(34px, 7vw, 88px); }
+/* low, wide screens: the title is as large as lets the buttons stand on the first screen. A tall screen keeps its title.
+   Beside the title the bar, the space and the buttons take 290 px (230 on a phone that is turned), and a line is 1.05 high. The title has three lines up to 1/9.6 of its width, then four up to 1/8.5, then five */
+@media (min-width: 560px) and (max-height: 600px) { .hero { min-height: calc(100vh - 61px); min-height: calc(100svh - 61px); } }
+@media (min-width: 560px) and (max-width: 959.98px) { .hero__title { font-size: min(var(--fs-hero), max(34px, (100svh - 272px) / 3.15)); } }
+@media (min-width: 560px) and (max-width: 959.98px) and (max-height: 480px) { .hero__content { padding-top: 16px; } .hero__title { font-size: min(var(--fs-hero), max(34px, (100svh - 248px) / 3.15)); } }
+@media (min-width: 960px) { .hero__title { --wide: min(100vw - 80px, 1120px); font-size: min(var(--fs-hero), max(48px, min((100svh - 290px) / 3.15, var(--wide) / 9.6), min((100svh - 290px) / 4.2, var(--wide) / 8.5), (100svh - 290px) / 5.25)); } }
 /* small phones: the longest word of a heading stays in its box, and the page is as wide as the phone */
 @media (max-width: 374.98px) { .statement { grid-template-columns: 64px minmax(0, 1fr); } }
 @media (max-width: 359.98px) {

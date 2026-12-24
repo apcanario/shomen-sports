@@ -2,14 +2,15 @@
 id: 09-square-pictures
 type: code
 size: S
-state: waiting
-blocked_by:
+state: done
+blocked_by: []
 touches: index.html
 needs_pedro: Shall the small pictures of a product and of its whole gallery be equal squares?
 place: C-cloud
 model: sonnet
 done_when: the small pictures and the gallery look as Pedro chose, at 360, 390, 768 and 1440 px
 claim:
+closed: 2026-12-24
 ---
 
 # Small pictures: equal squares, or as they are

@@ -92,7 +92,7 @@ CNAME, .nojekyll, robots.txt, sitemap.xml, favicon.ico, apple-touch-icon.png
 --red:#FF2A50; --blue:#54C8FF;
 --line:rgba(245,246,248,.12); --tick:rgba(245,246,248,.4);
 --key: var(--red); --alt: var(--blue);   /* [data-key="blue"] swaps them */
---fs-hero: clamp(48px, 9vw, 140px)  /* line-height 1.05 */
+--fs-hero: clamp(48px, 9vw, 140px)  /* line-height 1.05; smaller on a low, wide screen (.hero__title), so that the buttons are on the first screen */
 --fs-h2: clamp(40px, 7vw, 88px)     /* line-height 1.04, section titles */
 --fs-h2-band: clamp(26px, 3.6vw, 44px)   /* Compromisso heading; the strip uses clamp(20px, 2.4vw, 30px) */
 --fs-display: clamp(96px, 16vw, 220px)   /* the one display moment: "03" in Compromisso (capped at 160px there) */

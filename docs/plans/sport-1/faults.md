@@ -50,7 +50,11 @@ Also repaired, each with a case that was red before and a planted fault. 13, 14 
 | 19 | A phone's page was 12 to 34 px too wide until a part at the side had slid in. | As wide as the phone |
 | 20 | The empty space beside an athlete's Instagram name was a link too, up to 801 px wide. | A link is as wide as its words |
 
+Pedro chose, the same day (board items 09 and 10):
+
+- The small pictures of a product and of its whole gallery are equal squares. They were ragged, with holes in the gallery: the CSS asked for squares, and a `span` takes none.
+- On a low, wide screen the title is smaller, so that "Ver produtos" is on the first screen. Pictures of both: `docs/screenshots/sport-2b/`.
+
 Not repaired:
 
-- The small pictures and the whole gallery are ragged, with holes: the CSS asks for squares, and a `span` takes none. The repair changes how each product looks, so it is a question: board item 09.
 - `#p-tshirt` typed again while that product is open does nothing: the browser tells the page nothing.

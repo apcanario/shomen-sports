@@ -2,6 +2,17 @@
 
 Newest first. One entry for each session or change: what was done and why.
 
+## 2026-12-24 · equal squares, and the buttons on the first screen of a laptop (row SPORT-2)
+
+Board items 09 and 10, as Pedro chose: A and A.
+
+- The small pictures of a product and of its whole gallery are equal squares. They show from a fifth of their height, so that an athlete keeps the head.
+- On a low, wide screen the title of the hero is as large as lets the buttons stand on the first screen: 117 px and not 123 at 1366 by 657, 119 and not 130 at 1440 by 789, 98 and not 115 at 1280 by 600. At 1440 by 900, 1920 by 1080, on a tablet that stands and on a phone that stands it is as before. On a phone that is turned the hero is lower too; at 568 by 320 the buttons still come after a short scroll.
+- `tools/front.py`: the size of a layer in an element that stands in a text line is not told, because Chromium 153 and 159 measure it in two ways; and a red check names each kind of difference with its count.
+- Two new cases or lines of cases, three planted faults, pictures in `docs/screenshots/sport-2b/`. The record is of `main` after SPORT-2.
+- `portfolio/notes.md` has its line of SPORT-2, which was missing.
+- Ruling: an older browser that does not know `svh` keeps the large title. Cost if wrong: one more line of CSS.
+
 ## 2026-12-24 · the eleven faults of the page repaired (restructure run, row SPORT-2)
 
 A worker session of the restructure run. Board items 06 and 07.

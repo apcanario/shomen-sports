@@ -87,6 +87,10 @@ PLANTS = [
     ("18: a word of the menu is broken", swap("  .nav__link { font-size: 12vw; }\n", ""), ["390 words: none is broken in the middle"]),
     ("19: the page is wider until all has come in", swap("main { overflow-x: clip; }", ""), ["390 width: before the page has come in"]),
     ("20: the empty space beside a name opens Instagram", swap(".handle, .link-btn { justify-self: start; }", ""), ["1440 touch: the empty space beside a link is no link"]),
+    # ---- what Pedro chose, board items 09 and 10 ----
+    ("the small pictures are ragged", swap(".thumbs .photo { display: block; ", ".thumbs .photo { "), ["390 pictures: the small ones and the gallery, how large"]),
+    ("the gallery has holes", swap(".modal__grid .photo { display: block; ", ".modal__grid .photo { "), ["390 pictures: the small ones and the gallery, how large"]),
+    ("the buttons are not on the first screen of a laptop", swap("(100svh - 290px) / 3.15, var(--wide) / 9.6", "(100svh - 190px) / 3.15, var(--wide) / 8"), ["1440 hero: its buttons and numbers are there on each screen"]),
     # ---- the parts of the library ----
     ("an arrow key reaches a small picture that is out of sight", swap("function (b) { b.hidden = true; }", "function (b) { }"), ["390 pictures: keys"]),
     ("an arrow key moves the focus and not the large picture", swap("if (!kind.many) pick(group, goal, root, kind);", ""), ["1440 pictures: keys"]),

@@ -138,6 +138,13 @@ async def _(p):
             await act(p, f"small picture {k}", p.tap(thumb(id, k)))
 
 
+@case("pictures: the small ones and the gallery, how large", "360 390 768 1440")
+async def _(p):
+    await ready(p, tile(1), GALLERY)
+    how = "s => [...new Set([...document.querySelectorAll(s)].filter(i => i.checkVisibility()).map(i => { const r = i.getBoundingClientRect(); return `${Math.round(r.width)} by ${Math.round(r.height)}`; }))].join(', ')"
+    p.lines += [f"- in the product: {await p.do(how, '#prod-kit .thumbs img')}", f"- in the gallery: {await p.do(how, 'dialog li img')}"]
+
+
 @case("pictures: how one goes and the next comes", BOTH)
 async def _(p):
     await ready(p, tile(1))
@@ -338,10 +345,11 @@ async def _(p):
 @case("hero: its buttons and numbers are there on each screen", BOTH)
 async def _(p):
     await p.wait(2000)
-    for w, h in ((320, 568), (360, 640), (360, 740), (375, 667), (390, 664), (390, 844), (568, 320), (844, 390)) if p.narrow else ((1024, 600), (1280, 600), (1366, 625), (1366, 657), (1440, 789), (1440, 900), (1920, 950)):
+    for w, h in ((320, 568), (360, 640), (360, 740), (375, 667), (390, 664), (390, 844), (568, 320), (844, 390)) if p.narrow else ((1024, 600), (1280, 600), (1366, 625), (1366, 657), (1440, 789), (1440, 900), (1536, 730), (1920, 950), (1920, 1080)):
         await p.size(w, h)
         p.lines.append(f"- {w} by {h}: " + await p.do("""() => { const box = s => document.querySelector(s).getBoundingClientRect(), hero = box('.hero'), cut = ['.hero__title', '.hero .actions a:nth-child(1)', '.hero .actions a:nth-child(2)', '.hero__stats'].filter(s => box(s).bottom > hero.bottom + 1 || box(s).top < box('.nav').bottom);
-          return `${Math.round(hero.height)} high, ${cut.length ? 'cut: ' + cut.join(', ') : 'all there'}`; }"""))
+          const end = Math.round(box('.hero .actions').bottom + scrollY), size = Math.round(parseFloat(getComputedStyle(document.querySelector('.hero__title')).fontSize));
+          return `${Math.round(hero.height)} high, title ${size} px, ${cut.length ? 'cut: ' + cut.join(', ') : 'all there'}, the buttons ${end > innerHeight ? 'come after a scroll' : 'are on the first screen'}`; }"""))
 
 
 @case("turn: a phone that is turned keeps its place", "390")
