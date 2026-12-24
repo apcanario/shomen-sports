@@ -40,7 +40,7 @@ Static site, **one file**: `index.html` at the repo root contains all markup, CS
 
 Phase 5 (one more athlete, 13 px palmarés labels): **5 779 px · 6.8 vh** at 390, **4 730 px · 5.9 vh** at 1280. The growth is all roster; nothing above the products moved.
 
-Measured with `document.body.scrollHeight`, sheet closed, `prefers-reduced-motion: reduce`. The first cut (4 412 / 3 985 px) met the targets; Pedro's review asked for the full palmarés always visible and a stronger hero bar, which is the ~650 / ~360 px above target. Hero ≤ 92 vh; the first product tile is on screen on scroll one at both widths. Keep it that way: anything added to the top of the page pushes the products down.
+Measured with `document.body.scrollHeight`, sheet closed, `prefers-reduced-motion: reduce`. The first cut (4 412 / 3 985 px) met the targets; Pedro's review asked for the full palmarés always visible and a stronger hero bar, which is the ~650 / ~360 px above target. Hero 92 vh, and higher where its words need it (a fixed height cut the buttons off on a laptop); the first product tile is on screen on scroll one at both widths. Keep it that way: anything added to the top of the page pushes the products down.
 
 ## Shipping a new version
 
@@ -156,6 +156,7 @@ Glitch is allowed since Pedro's Phase 4 review, **only** as horizontal slice off
 
 - `.nav` is sticky at each width and has its own `z-index`. Never put it in a rule with `main`. The open menu locks `html`, never `body`: the bar would leave the screen.
 - `id="top"` is on `body`. On the sticky bar a link to it does nothing.
+- A phone that is turned: Chrome holds on to what is at the top of the screen, and that is the bar. `note()` in the script keeps the place.
 - 320 px is the narrowest screen: `front.py` measures the page and its headings from 320 to 1280 px. A new long word in a `.statement`, a name or a title can break it.
 - What is drawn lower than 44 px (`.handle`, `.link-btn`, `.btn--sm`, the links of the foot) takes its taps on 44 px by a `::before` that nobody sees.
 - With no script the `<noscript>` style in the head shows all products and the text of Compromisso, and takes the dead buttons away. A new thing that a script opens needs a line there.

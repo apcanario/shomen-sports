@@ -229,7 +229,7 @@ img.pos-20 { object-position: 50% 20%; }
 }
 
 /* ---------- hero (full-bleed) ---------- */
-.hero { position: relative; display: grid; align-items: end; height: min(92vh, 900px); height: min(92svh, 900px); min-height: 540px; overflow: hidden; isolation: isolate; }
+.hero { position: relative; display: grid; align-items: end; min-height: max(540px, min(92vh, 900px)); min-height: max(540px, min(92svh, 900px)); overflow: hidden; isolation: isolate; }
 .hero__photo { position: absolute; inset: 0; z-index: 0; }
 .hero__photo img { object-position: 51% 8%; filter: brightness(.55) saturate(.9); transform: translate3d(calc(var(--mx, 0) * 1px), calc(var(--py, 0px) + var(--my, 0) * 1px), 0) scale(1.14); will-change: transform; }
 .hero__scrim { position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(90deg, rgba(9, 10, 14, .78) 0%, rgba(9, 10, 14, .45) 50%, rgba(9, 10, 14, .1) 100%), linear-gradient(transparent 45%, var(--bg)); }
@@ -284,6 +284,7 @@ img.pos-20 { object-position: 50% 20%; }
 .sheet[data-open] { grid-template-rows: 1fr; }
 .sheet__clip { overflow: hidden; min-height: 0; }
 .sheet__inner { margin-top: var(--gap); }
+.product:focus { outline: 0; } /* a link to a product gives it the focus, so that Tab goes on from there: it is no control */
 .product__body { display: grid; gap: 24px; }
 .product__gallery { display: grid; gap: 10px; }
 .product__main { aspect-ratio: 4 / 5; }
@@ -356,10 +357,12 @@ html.js .thumbs--short li:nth-child(n+7) { display: none; }
 .footer__nav ul, .footer__links ul { display: flex; flex-wrap: wrap; gap: 4px 20px; list-style: none; margin: 0; padding: 0; }
 .footer__nav a, .footer__links a { display: inline-flex; align-items: center; min-height: 40px; text-decoration: none; }
 .footer__nav a:hover, .footer__links a:hover { text-decoration: underline; }
+.footer__nav a { white-space: nowrap; }
 @media (min-width: 720px) { .footer__meta { grid-template-columns: auto 1fr auto auto; } }
 
 /* a finger needs 44 px: these are drawn lower, and take a tap above and below what is drawn (.link-btn has its ::after already) */
 .handle, .link-btn, .btn--sm, .footer__nav a, .footer__links a { position: relative; overflow: visible; }
+.handle, .link-btn { justify-self: start; } /* in a grid: the empty space beside the words is no link */
 .handle::before, .link-btn::before, .btn--sm::before, .footer__nav a::before, .footer__links a::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 44px; transform: translateY(-50%); }
 
 /* ---------- gallery dialog (the full thumbnail set) ---------- */
@@ -376,6 +379,7 @@ html.js .thumbs--short li:nth-child(n+7) { display: none; }
 /* ---------- ambient HUD shapes (fixed layer behind the content) ---------- */
 .fx { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
 main, .footband { position: relative; z-index: 1; } /* not .nav: it is sticky, and above all of this */
+main { overflow-x: clip; } /* what waits at the side to slide in makes the page of a phone no wider */
 .fx__s { position: absolute; display: block; color: var(--grey); opacity: .75; animation: fxDrift var(--d, 30s) ease-in-out infinite alternate, fxGlitch var(--g, 9s) steps(1, end) infinite; animation-delay: var(--o, 0s), var(--o2, 0s); }
 .fx__s--frame { left: 6%; top: 16%; width: 140px; height: 140px; border: 1px solid var(--tick); --d: 38s; --g: 11s; --o2: 2s; }
 .fx__s--frame::before { content: ""; position: absolute; left: -1px; top: -1px; width: 14px; height: 14px; border-left: 2px solid var(--key); border-top: 2px solid var(--key); }
@@ -462,6 +466,9 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
   .statement .h2--band { font-size: 5.1vw; }
   .row .name { font-size: 6.4vw; }
   .contact .h2 { font-size: 9.4vw; }
+  .nav__link { font-size: 12vw; }
+  .palmares li { padding-inline: 8px; }
+  .palmares .lab { letter-spacing: 0; }
 }
   </style>
   <!-- with no script nothing opens, so all of it stands open: the products, the text of Compromisso, the links of the menu. What a tap cannot do is no button -->
@@ -1251,14 +1258,14 @@ return { mount, sync, show };
     menu.classList.toggle('is-open', open);
     root.classList.toggle('menu-open', open);
     toggle.querySelector('.nav__toggle-label').textContent = open ? 'Fechar' : 'Menu';
-    document.getElementById('conteudo').inert = open; /* the page behind the menu: no key and no screen reader goes there */
+    document.getElementById('conteudo').inert = document.querySelector('.skip-link').inert = open; /* the page behind the menu: no key and no screen reader goes there */
   }
   if (toggle && menu) {
     toggle.addEventListener('click', function () { setMenu(toggle.getAttribute('aria-expanded') !== 'true'); });
     menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
     document.addEventListener('keydown', function (e) {
       /* preventDefault: one Escape closes one thing, and not the product behind the menu too */
-      if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') { e.preventDefault(); setMenu(false); toggle.focus(); }
+      if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') { e.preventDefault(); setMenu(false); toggle.focus({ preventScroll: true }); } /* the button is in the bar, which is there: the page stays */
     });
     /* a phone that is turned gets the wide bar, which has no button to close the menu */
     window.matchMedia('(min-width: 720px)').addEventListener('change', function (e) { if (e.matches) { setMenu(false); } });
@@ -1408,6 +1415,7 @@ return { mount, sync, show };
       var vh = window.innerHeight;
       var doc = root.scrollHeight - vh;
       if (bar) { bar.style.transform = 'scaleX(' + (doc > 0 ? window.scrollY / doc : 0) + ')'; }
+      note();
       if (!reduce && !sda) {
         plx.forEach(function (el) {
           var r = el.getBoundingClientRect();
@@ -1422,6 +1430,24 @@ return { mount, sync, show };
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll);
+
+  /* ---------- a phone that is turned stays at what is read. The browser holds on to what is at the top of the screen, and that is the bar ---------- */
+  var wide = window.innerWidth, read = null;
+  function note() {
+    if (fine || window.innerWidth !== wide) { return; }
+    read = null;
+    for (var y = 72; window.scrollY > 0 && !read && y < window.innerHeight / 2; y += 24) { /* the first small thing under the bar */
+      var el = document.elementFromPoint(wide / 2, y), r = el && el.getBoundingClientRect();
+      if (r && r.height && r.height < window.innerHeight && !el.closest('.nav')) { read = { el: el, y: y, part: (y - r.top) / r.height }; }
+    }
+  }
+  window.addEventListener('resize', function () {
+    if (window.innerWidth === wide) { return; }
+    wide = window.innerWidth;
+    var r = read && read.el.getBoundingClientRect();
+    if (r && r.height) { window.scrollBy({ top: r.top + read.part * r.height - read.y, behavior: 'instant' }); }
+  });
+  document.addEventListener('transitionend', onScroll); /* a product or a text that opened moved what is read */
   onScroll();
 
   /* mouse tilt on the hero photo (pointer devices only) */
@@ -1492,7 +1518,8 @@ return { mount, sync, show };
     var navH = parseFloat(getComputedStyle(root).getPropertyValue('--nav-h')) || 60;
     var top = sheet.getBoundingClientRect().top + window.scrollY - navH - 12;
     var tileTop = btn.getBoundingClientRect().top + window.scrollY - navH - 12;
-    if (window.innerWidth < 720) { window.scrollTo({ top: Math.min(top, tileTop + window.innerHeight * 0.4), behavior: reduce ? 'auto' : 'smooth' }); }
+    var low = window.innerHeight < 500; /* a phone that is turned: the product opens under the screen */
+    if (low || window.innerWidth < 720) { window.scrollTo({ top: low ? top : Math.min(top, tileTop + window.innerHeight * 0.4), behavior: reduce ? 'auto' : 'smooth' }); }
   }
   shop.addEventListener('partchange', function (e) {
     if (e.target !== shop) { return; }
@@ -1504,7 +1531,8 @@ return { mount, sync, show };
         history.replaceState(null, '', '#p-' + d.value);
       } else {
         if (/^#p-/.test(window.location.hash)) { history.replaceState(null, '', window.location.pathname + window.location.search); }
-        if (d.by === 'close') { d.item.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' }); }
+        var r = d.item.getBoundingClientRect(); /* Escape far down in a product: its tile, with the focus, is out of sight */
+        if (d.by === 'close' || r.bottom < 60 || r.top > window.innerHeight) { d.item.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' }); }
       }
     });
   });
@@ -1515,8 +1543,12 @@ return { mount, sync, show };
     if (id && !tile) { history.replaceState(null, '', window.location.pathname + window.location.search); }
     return tile;
   }
-  /* the product comes under the bar, at once: a link leads there, as to any place of a page */
-  function goToSheet() {
+  /* the product comes under the bar, at once: a link leads there, as to any place of a page. The keys go on from there too */
+  function goToSheet(tile) {
+    var product = document.getElementById(tile.getAttribute('aria-controls'));
+    product.tabIndex = -1;
+    product.focus({ preventScroll: true });
+    product.addEventListener('blur', function () { product.removeAttribute('tabindex'); }, { once: true });
     window.scrollTo({ top: sheet.getBoundingClientRect().top + window.scrollY - (parseFloat(getComputedStyle(root).getPropertyValue('--nav-h')) || 60) - 12, behavior: 'instant' });
   }
   var deep = tileOfAddress();
@@ -1528,7 +1560,7 @@ return { mount, sync, show };
     shop.querySelectorAll('[data-el="tile"]').forEach(function (b) { b.setAttribute('aria-expanded', String(b === tile)); });
     window.parts.sync(shop);
     flash(document.getElementById(tile.getAttribute('aria-controls')));
-    goToSheet();
+    goToSheet(tile);
   });
   sheet.style.transition = 'none';
   window.setTimeout(function () { sheet.style.transition = ''; }, 50);
@@ -1577,10 +1609,10 @@ return { mount, sync, show };
   /* the way to the product of the address. A page that is loaded again, or that comes with Back, has its place from the browser */
   var came = performance.getEntriesByType('navigation')[0];
   if (deep && !(came && came.type !== 'navigate')) {
-    goToSheet();
+    goToSheet(deep);
     var at = window.scrollY;
     /* the fonts can move it: once more, when nobody has scrolled since */
-    document.fonts.ready.then(function () { if (Math.abs(window.scrollY - at) < 2) { goToSheet(); } });
+    document.fonts.ready.then(function () { if (Math.abs(window.scrollY - at) < 2) { goToSheet(deep); } });
   }
 })();
   </script>

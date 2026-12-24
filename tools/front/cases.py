@@ -310,6 +310,100 @@ async def _(p):
         p.lines.append(f"- {w}: the page is {round(size)}; {words}")
 
 
+@case("width: before the page has come in", PHONES)
+async def _(p):
+    """What still waits at the side to slide in makes the page no wider."""
+    size = (await p.cdp.send("Page.getLayoutMetrics"))["cssContentSize"]["width"]
+    p.lines.append(f"- the page is {round(size)}, the screen {await p.do('innerWidth')}")
+
+
+@case("words: none is broken in the middle", "390")
+async def _(p):
+    await ready(p, tile(1))
+    how = """() => { const out = new Set(), range = document.createRange(), walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      while (walk.nextNode()) { const n = walk.currentNode, e = n.parentElement; if (!e.checkVisibility({ visibilityProperty: true }) || e.closest('script, style, noscript')) continue;
+        for (const m of n.data.matchAll(/[\\p{L}\\d]+/gu)) { range.setStart(n, m.index); range.setEnd(n, m.index + m[0].length); if (new Set([...range.getClientRects()].map(r => Math.round(r.top))).size > 1) out.add(m[0]); } }
+      return [...out].join(', ') || 'none'; }"""
+    for w in (320, 344, 360, 390, 720, 730, 744, 768, 820, 1024):
+        await p.size(w, 740)
+        line = f"- {w}: {await p.do(how)}"
+        if w < 720:
+            await p.tap(MENU)
+            await p.wait(900)
+            line += f"; in the menu: {await p.do(how)}"
+            await p.key("Escape")
+        p.lines.append(line)
+
+
+@case("hero: its buttons and numbers are there on each screen", BOTH)
+async def _(p):
+    await p.wait(2000)
+    for w, h in ((320, 568), (360, 640), (360, 740), (375, 667), (390, 664), (390, 844), (568, 320), (844, 390)) if p.narrow else ((1024, 600), (1280, 600), (1366, 625), (1366, 657), (1440, 789), (1440, 900), (1920, 950)):
+        await p.size(w, h)
+        p.lines.append(f"- {w} by {h}: " + await p.do("""() => { const box = s => document.querySelector(s).getBoundingClientRect(), hero = box('.hero'), cut = ['.hero__title', '.hero .actions a:nth-child(1)', '.hero .actions a:nth-child(2)', '.hero__stats'].filter(s => box(s).bottom > hero.bottom + 1 || box(s).top < box('.nav').bottom);
+          return `${Math.round(hero.height)} high, ${cut.length ? 'cut: ' + cut.join(', ') : 'all there'}`; }"""))
+
+
+@case("turn: a phone that is turned keeps its place", "390")
+async def _(p):
+    await ready(p)
+    where = "document.elementFromPoint(innerWidth / 2, 130).closest('.roster > li')?.id ?? 'no athlete'"
+    for n in (1, 3, 4):
+        await p.size(390, 844)
+        await p.do("s => __still.to(scrollY + document.querySelector(s).getBoundingClientRect().top - 100)", f".roster > li:nth-child({n})")
+        await p.settle()
+        line = f"- at {await p.do(where)}"
+        for size in ((844, 390), (390, 844)):
+            await p.size(*size)
+            line += f", turned: {await p.do(where)}"
+        p.lines.append(line)
+
+
+@case("menu: down the page, Tab all round, Escape", "390")
+async def _(p):
+    await ready(p)
+    await p.do("__still.to(1500)")
+    await p.settle()
+    await p.wait(900)
+    await p.tell("at 1500", motion=False)
+    await act(p, "tap Menu", p.tap(await p.here(MENU)), motion=False)
+    await tabs(p, 8)
+    await act(p, "after Tab", p.settle(), motion=False)
+    await p.do("s => document.querySelector(s).focus()", ".nav__list li:nth-child(2) a")
+    await act(p, "Escape", p.key("Escape"), motion=False)
+
+
+@case("products: on a phone that is turned", "390")
+async def _(p):
+    await ready(p)
+    await p.size(844, 390)
+    await act(p, "tap cintos", p.tap(tile(2)), motion=False)
+
+
+@case("products: Escape far down in one", BOTH)
+async def _(p):
+    await ready(p, tile(1))
+    await p.do("__still.to(scrollY + document.querySelector('#prod-kit').getBoundingClientRect().bottom - 300)")
+    await p.settle()
+    await act(p, "Escape", p.key("Escape"), motion=False)
+    p.lines.append("- the tile is " + await p.do("s => { const r = document.querySelector(s).getBoundingClientRect(); return r.bottom > 60 && r.top < innerHeight ? 'in sight' : 'out of sight'; }", tile(1)))
+
+
+@case("address: comes in at kit, then Tab", BOTH, at="#p-kit")
+async def _(p):
+    await p.wait(900)
+    await p.tell("the page is open", motion=False)
+    await tabs(p, 3)
+    await act(p, "after Tab", p.settle(), motion=False)
+
+
+@case("touch: the empty space beside a link is no link", BOTH)
+async def _(p):
+    await ready(p, tile(1))
+    p.lines += await p.do("""() => { const range = document.createRange(); return [...document.querySelectorAll('.handle, .link-btn')].filter(a => a.checkVisibility()).map(a => { range.selectNodeContents(a);
+      return `- ${__still.name(a)}: ${Math.round(a.getBoundingClientRect().width - range.getBoundingClientRect().width)} px more than its words`; }); }""")
+
+
 @case("address: Back, forward, again", BOTH, before="/robots.txt")
 async def _(p):
     await ready(p, tile(2))

@@ -9,11 +9,13 @@ A worker session of the restructure run. Board items 06 and 07.
 - **The record is new**, from `main` at `0c01634`. New cases and states show each fault on the old page first: the menu used by taps down the page, a phone that is turned, the links of the foot, the height of each control for a finger, the width of the page from 320 to 1280 px, the page down at the athletes. Each repair has a planted fault with its number.
 - **What a visitor meets now**, fault by fault: the second table of `docs/plans/sport-1/faults.md`. The large ones: on a phone the menu opens over the page, and the top bar stays at the top at each width.
 - Found on the way and repaired: on a tablet of 720 to 768 px the page was up to 39 px too wide, by the same line as fault 3; on a phone of 344 px and less some headings left their box; a phone that was turned with the menu open stood still with no button to close it.
+- **A fresh reader used the whole page** on a phone and with the keyboard and found nine more, 12 to 20 of the same list, all repaired. The large one: on a laptop the hero cut off "Ver produtos", and nobody could scroll to it.
 - `tiles.js` (the site's own part for the toolkit): the last panel stays until the fold of its place has ended. Contract, guide and three tests go with it.
 - No word of the site changed. The first small picture of each product has the name that the large one had.
 - `tools/front.py`: an animation that has ended is let go before a picture; before, the open menu was drawn half faded.
 - Ruling: the short glitch of the shapes when a scroll begins is repaired and not asked, because the motion table of `AGENTS.md` promises it. Cost if wrong: one rule, `.fx.is-scrolling`.
 - Ruling: at 374 px and less, and from 720 to 899 px, the photo of the two statements is 64 px wide, so that the longest word stays in its box. Cost if wrong: two lines of CSS.
+- Ruling: the hero grows when its words need more height. It was a fixed height that cut them. How the first screen of a laptop shall look is board item 10. Cost if wrong: one line of CSS.
 - Ruling: no copy in `archive/`: no new phase.
 
 ## 2026-12-24 · the products and the pictures on shared parts (restructure run, row SPORT-1)

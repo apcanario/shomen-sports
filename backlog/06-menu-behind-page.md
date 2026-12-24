@@ -2,14 +2,15 @@
 id: 06-menu-behind-page
 type: code
 size: S
-state: waiting
-blocked_by:
+state: done
+blocked_by: []
 touches: index.html
 needs_pedro: May the menu and the top bar be repaired? The bar then stays at the top while the page scrolls, on each screen.
 place: C-cloud
 model: sonnet
 done_when: at 390 px a tap on each link of the open menu goes there, and the bar stays at the top after a scroll
 claim:
+closed: 2026-12-24
 ---
 
 # The phone menu opens behind the page

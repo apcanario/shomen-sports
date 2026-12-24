@@ -75,6 +75,18 @@ PLANTS = [
     ("9: a page that is loaded again jumps to the product", swap("if (deep && !(came && came.type !== 'navigate')) {", "if (deep) {"), ["390 address: Back, forward, again"]),
     ("10: the glitch of a scroll waits too long", swap("animation-delay: var(--o, 0s), 0s;", ""), ["390 start: down the page"]),
     ("11: a control is too low for a finger", swap("top: 50%; height: 44px;", "top: 50%; height: 40px;"), ["360 touch: how high each control is"]),
+    # ---- the faults that a fresh reader found (12 to 20 of the same list) ----
+    ("12: the hero cuts its buttons off", swap("min-height: max(540px, min(92svh, 900px));", "height: max(540px, min(92svh, 900px));"), ["1440 hero: its buttons and numbers are there on each screen"]),
+    ("13: a phone that is turned loses its place", swap("read = { el: el, y: y,", "read = 0 && { el: el, y: y,"), ["390 turn: a phone that is turned keeps its place"]),
+    ("14: Tab goes out of the open menu", swap("document.querySelector('.skip-link').inert = open", "open"), ["390 menu: down the page, Tab all round, Escape"]),
+    ("14: the page jumps when the menu closes", swap("toggle.focus({ preventScroll: true });", "toggle.focus();"), ["390 menu: down the page, Tab all round, Escape"]),
+    ("15: a turned phone does not go to the product", swap("if (low || window.innerWidth < 720)", "if (window.innerWidth < 720)"), ["390 products: on a phone that is turned"]),
+    ("16: the tile with the focus is out of sight", swap("if (d.by === 'close' || r.bottom < 60 || r.top > window.innerHeight) {", "if (d.by === 'close') {"), ["1440 products: Escape far down in one"]),
+    ("17: Tab after a link to a product starts at the top", swap("product.focus({ preventScroll: true });", ""), ["1440 address: comes in at kit, then Tab"]),
+    ("18: a word of the foot is broken", swap(".footer__nav a { white-space: nowrap; }", ""), ["390 words: none is broken in the middle"]),
+    ("18: a word of the menu is broken", swap("  .nav__link { font-size: 12vw; }\n", ""), ["390 words: none is broken in the middle"]),
+    ("19: the page is wider until all has come in", swap("main { overflow-x: clip; }", ""), ["390 width: before the page has come in"]),
+    ("20: the empty space beside a name opens Instagram", swap(".handle, .link-btn { justify-self: start; }", ""), ["1440 touch: the empty space beside a link is no link"]),
     # ---- the parts of the library ----
     ("an arrow key reaches a small picture that is out of sight", swap("function (b) { b.hidden = true; }", "function (b) { }"), ["390 pictures: keys"]),
     ("an arrow key moves the focus and not the large picture", swap("if (!kind.many) pick(group, goal, root, kind);", ""), ["1440 pictures: keys"]),

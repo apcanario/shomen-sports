@@ -6587,6 +6587,375 @@
 - 1024: the page is 1024; no heading leaves its box
 - 1280: the page is 1280; no heading leaves its box
 
+## 360 width: before the page has come in
+- the page is 394, the screen 394
+
+## 390 width: before the page has come in
+- the page is 402, the screen 402
+
+## 390 words: none is broken in the middle
+- ready
+    scroll: to 1525, smooth
+    address: 2 index.html#p-kit
+    page at: 1525
+    product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
+    product box: 1730
+    product at: 288
+    bar at: -1525
+    open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
+    tile words: FECHAR → + none + none + none
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
+    chosen small picture: 1
+    gallery: -
+    page scrolls: visible
+    more: LER MAIS, 0 high, opacity 0.00
+    menu: -, MENU
+    section: Produtos
+    dot: none
+    progress: matrix(0.309017, 0, 0, 1, 0, 0)
+    numbers: 04 + 04 + 2025 + 04
+    still to come: 0
+    lit panels: #produtos/0/1/0 + #prod-kit
+    focus: #produtos/0/1/0/0
+- 320: Entroncamento; in the menu: Produtos, Contacto, Entroncamento
+- 344: Entroncamento; in the menu: Entroncamento
+- 360: none; in the menu: none
+- 390: none; in the menu: none
+- 720: Produtos, Atletas, Contacto
+- 730: Produtos, Contacto
+- 744: Produtos
+- 768: none
+- 820: none
+- 1024: none
+
+## 390 hero: its buttons and numbers are there on each screen
+- 320 by 568: 540 high, cut: .hero .actions a:nth-child(1), .hero .actions a:nth-child(2), .hero__stats
+- 360 by 640: 589 high, cut: .hero .actions a:nth-child(2), .hero__stats
+- 360 by 740: 681 high, cut: .hero__stats
+- 375 by 667: 614 high, cut: .hero__stats
+- 390 by 664: 611 high, cut: .hero__stats
+- 390 by 844: 776 high, all there
+- 568 by 320: 540 high, all there
+- 844 by 390: 540 high, cut: .hero__stats
+
+## 1440 hero: its buttons and numbers are there on each screen
+- 1024 by 600: 552 high, all there
+- 1280 by 600: 552 high, cut: .hero .actions a:nth-child(1), .hero .actions a:nth-child(2), .hero__stats
+- 1366 by 625: 575 high, cut: .hero__title, .hero .actions a:nth-child(1), .hero .actions a:nth-child(2), .hero__stats
+- 1366 by 657: 604 high, cut: .hero__title, .hero .actions a:nth-child(1), .hero .actions a:nth-child(2), .hero__stats
+- 1440 by 789: 726 high, cut: .hero .actions a:nth-child(1), .hero .actions a:nth-child(2), .hero__stats
+- 1440 by 900: 828 high, all there
+- 1920 by 950: 874 high, cut: .hero .actions a:nth-child(1), .hero .actions a:nth-child(2), .hero__stats
+
+## 390 turn: a phone that is turned keeps its place
+- ready
+    address: 2 index.html
+    page at: 0
+    product: -
+    product box: 0
+    product at: -
+    bar at: 0
+    open tiles: -
+    tile words: none + none + none + none
+    gallery: -
+    page scrolls: visible
+    more: LER MAIS, 0 high, opacity 0.00
+    menu: -, MENU
+    section: Início
+    dot: none
+    progress: matrix(0, 0, 0, 1, 0, 0)
+    numbers: 04 + 04 + 2025 + 04
+    still to come: 0
+    lit panels: -
+    focus: nothing
+- at leonor-goncalves, turned: leonor-goncalves, turned: leonor-goncalves
+- at martim-sa, turned: martim-sa, turned: andre-aguiar
+- at santiago-goncalves, turned: santiago-goncalves, turned: santiago-goncalves
+
+## 390 menu: down the page, Tab all round, Escape
+- ready
+    address: 2 index.html
+    page at: 0
+    product: -
+    product box: 0
+    product at: -
+    bar at: 0
+    open tiles: -
+    tile words: none + none + none + none
+    gallery: -
+    page scrolls: visible
+    more: LER MAIS, 0 high, opacity 0.00
+    menu: -, MENU
+    section: Início
+    dot: none
+    progress: matrix(0, 0, 0, 1, 0, 0)
+    numbers: 04 + 04 + 2025 + 04
+    still to come: 0
+    lit panels: -
+    focus: nothing
+- at 1500
+    page at: 0 -> 1500
+    bar at: 0 -> -1500
+    section: Início -> Produtos
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.303951, 0, 0, 1, 0, 0)
+- tap Menu
+- after 900 ms
+- Tab, 8 times
+    body/0
+- after Tab
+    page at: 1500 -> 0
+    bar at: -1500 -> 0
+    section: Produtos -> Início
+    focus: nothing -> body/0 (ring)
+- after 900 ms
+    progress: matrix(0.303951, 0, 0, 1, 0, 0) -> matrix(0, 0, 0, 1, 0, 0)
+- Escape
+- after 900 ms
+
+## 390 products: on a phone that is turned
+- ready
+    address: 2 index.html
+    page at: 0
+    product: -
+    product box: 0
+    product at: -
+    bar at: 0
+    open tiles: -
+    tile words: none + none + none + none
+    gallery: -
+    page scrolls: visible
+    more: LER MAIS, 0 high, opacity 0.00
+    menu: -, MENU
+    section: Início
+    dot: none
+    progress: matrix(0, 0, 0, 1, 0, 0)
+    numbers: 04 + 04 + 2025 + 04
+    still to come: 0
+    lit panels: -
+    focus: nothing
+- tap cintos
+    address: 2 index.html -> 2 index.html#p-cintos
+    page at: 0 -> 913
+    product: - -> Conjunto 2 Cintos (Aka + Ao), prod-cintos
+    product at: - -> 419
+    bar at: 0 -> -913
+    open tiles: - -> Conjunto 2 Cintos (Aka + Ao)
+    menu: -, MENU -> shows, no button
+    section: Início -> Produtos
+    dot: none -> matrix(1, 0, 0, 1, 14, 0)
+    lit panels: - -> #produtos/0/1/1 + #prod-cintos
+    focus: nothing -> #produtos/0/1/1/0
+    picture: none -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
+    chosen small picture: none -> 1
+- after 900 ms
+    product box: 0 -> 600
+    tile words: none + none + none + none -> none + FECHAR → + none + none
+    dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.235735, 0, 0, 1, 0, 0)
+
+## 390 products: Escape far down in one
+- ready
+    scroll: to 1525, smooth
+    address: 2 index.html#p-kit
+    page at: 1525
+    product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
+    product box: 1730
+    product at: 288
+    bar at: -1525
+    open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
+    tile words: FECHAR → + none + none + none
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
+    chosen small picture: 1
+    gallery: -
+    page scrolls: visible
+    more: LER MAIS, 0 high, opacity 0.00
+    menu: -, MENU
+    section: Produtos
+    dot: none
+    progress: matrix(0.309017, 0, 0, 1, 0, 0)
+    numbers: 04 + 04 + 2025 + 04
+    still to come: 0
+    lit panels: #produtos/0/1/0 + #prod-kit
+    focus: #produtos/0/1/0/0
+- Escape
+    address: 2 index.html#p-kit -> 2 index.html
+    page at: 1525 -> 3227
+    product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> -
+    product box: 1730 -> 16
+    product at: 288 -> -
+    bar at: -1525 -> -3227
+    open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> -
+    tile words: FECHAR → + none + none + none -> ABRIR → + none + none + none
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> none
+    chosen small picture: 1 -> none
+    section: Produtos -> Atletas
+    lit panels: #produtos/0/1/0 + #prod-kit -> -
+    focus: #produtos/0/1/0/0 -> #produtos/0/1/0/0 (ring)
+- after 900 ms
+    product box: 16 -> 0
+    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.651788, 0, 0, 1, 0, 0)
+- the tile is out of sight
+
+## 1440 products: Escape far down in one
+- ready
+    address: 2 index.html#p-kit
+    page at: 1078
+    product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
+    product box: 784
+    product at: 703
+    bar at: -1078
+    open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
+    tile words: FECHAR → + none + none + none
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
+    chosen small picture: 1
+    gallery: -
+    page scrolls: visible
+    more: LER MAIS, 0 high, opacity 0.00
+    menu: shows, no button
+    section: Produtos
+    dot: matrix(1, 0, 0, 1, 98.6, 0)
+    progress: matrix(0.272842, 0, 0, 1, 0, 0)
+    numbers: 04 + 04 + 2025 + 04
+    still to come: 0
+    lit panels: #produtos/0/1/0 + #prod-kit
+    focus: #produtos/0/1/0/0
+- Escape
+    address: 2 index.html#p-kit -> 2 index.html
+    page at: 1078 -> 2249
+    product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> -
+    product box: 784 -> 16
+    product at: 703 -> -
+    bar at: -1078 -> -2249
+    open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> -
+    tile words: FECHAR → + none + none + none -> ABRIR → + none + none + none
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> none
+    chosen small picture: 1 -> none
+    lit panels: #produtos/0/1/0 + #prod-kit -> -
+    focus: #produtos/0/1/0/0 -> #produtos/0/1/0/0 (ring)
+- after 900 ms
+    product box: 16 -> 0
+    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.566927, 0, 0, 1, 0, 0)
+- the tile is out of sight
+
+## 390 address: comes in at kit, then Tab
+- the page is open
+    address: 2 index.html#p-kit
+    page at: 0
+    product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
+    product box: 1730
+    product at: 1813
+    bar at: 0
+    open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
+    tile words: none + none + none + none
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
+    chosen small picture: 1
+    gallery: -
+    page scrolls: visible
+    more: LER MAIS, 0 high, opacity 0.00
+    menu: -, MENU
+    section: Início
+    dot: none
+    progress: matrix(0, 0, 0, 1, 0, 0)
+    numbers: 04 + 04 + 2025 + 04
+    still to come: 16
+    lit panels: #produtos/0/1/0 + #prod-kit
+    focus: nothing
+- Tab, 3 times
+    body/0
+- after Tab
+    focus: nothing -> body/0 (ring)
+- after 900 ms
+    still to come: 16 -> 15
+
+## 1440 address: comes in at kit, then Tab
+- the page is open
+    address: 2 index.html#p-kit
+    page at: 0
+    product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
+    product box: 784
+    product at: 1781
+    bar at: 0
+    open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
+    tile words: none + none + none + none
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
+    chosen small picture: 1
+    gallery: -
+    page scrolls: visible
+    more: LER MAIS, 0 high, opacity 0.00
+    menu: shows, no button
+    section: Início
+    dot: matrix(1, 0, 0, 1, 14, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0)
+    numbers: 04 + 04 + 2025 + 04
+    still to come: 16
+    lit panels: #produtos/0/1/0 + #prod-kit
+    focus: nothing
+- Tab, 3 times
+    body/0
+- after Tab
+    focus: nothing -> body/0 (ring)
+- after 900 ms
+    still to come: 16 -> 15
+
+## 390 touch: the empty space beside a link is no link
+- ready
+    scroll: to 1525, smooth
+    address: 2 index.html#p-kit
+    page at: 1525
+    product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
+    product box: 1730
+    product at: 288
+    bar at: -1525
+    open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
+    tile words: FECHAR → + none + none + none
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
+    chosen small picture: 1
+    gallery: -
+    page scrolls: visible
+    more: LER MAIS, 0 high, opacity 0.00
+    menu: -, MENU
+    section: Produtos
+    dot: none
+    progress: matrix(0.309017, 0, 0, 1, 0, 0)
+    numbers: 04 + 04 + 2025 + 04
+    still to come: 0
+    lit panels: #produtos/0/1/0 + #prod-kit
+    focus: #produtos/0/1/0/0
+- #prod-kit/1/0/2: 99 px more than its words
+- #compromisso/0/0/1/0/4: 245 px more than its words
+- #leonor-goncalves/1/2: 105 px more than its words
+- #andre-aguiar/1/2: 113 px more than its words
+- #contacto/0/1/2/0/0/0: 0 px more than its words
+
+## 1440 touch: the empty space beside a link is no link
+- ready
+    address: 2 index.html#p-kit
+    page at: 1078
+    product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
+    product box: 784
+    product at: 703
+    bar at: -1078
+    open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
+    tile words: FECHAR → + none + none + none
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
+    chosen small picture: 1
+    gallery: -
+    page scrolls: visible
+    more: LER MAIS, 0 high, opacity 0.00
+    menu: shows, no button
+    section: Produtos
+    dot: matrix(1, 0, 0, 1, 98.6, 0)
+    progress: matrix(0.272842, 0, 0, 1, 0, 0)
+    numbers: 04 + 04 + 2025 + 04
+    still to come: 0
+    lit panels: #produtos/0/1/0 + #prod-kit
+    focus: #produtos/0/1/0/0
+- #prod-kit/1/0/2: 205 px more than its words
+- #compromisso/0/0/1/0/4: 768 px more than its words
+- #leonor-goncalves/1/2: 793 px more than its words
+- #andre-aguiar/1/2: 801 px more than its words
+- #contacto/0/1/2/0/0/0: 0 px more than its words
+
 ## 390 address: Back, forward, again
 - ready
     scroll: to 1525, smooth
