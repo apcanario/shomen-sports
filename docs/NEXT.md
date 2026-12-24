@@ -4,9 +4,9 @@ Did: the eleven faults of docs/plans/sport-1/faults.md and nine more that a fres
 Evidence: docs/CHANGELOG.md, 2026-12-24; `python3 tools/check.py`; `python3 tools/front.py plant`.
 Not verified: a real phone, Safari, Firefox, a screen reader with a person.
 Rulings: in docs/CHANGELOG.md.
-For Pedro: (1) merge the pull request: it publishes the site. (2) Two minutes on the phone: Menu at the top and far down the page, one product open and closed, turn the phone. (3) Board item 08: archive/.
-NEXT: after the merge, `python3 tools/front.py write origin/main` in a small pull request, so that the record is of the new page and meant.txt is empty. When the toolkit has tiles and gallery: docs/plans/sport-1/lib/README.md, last line; `tiles.js` has changed since.
+For Pedro: (1) Two minutes on the phone: Menu at the top and far down the page, one product open and closed, turn the phone. (2) Board item 08: archive/.
+NEXT: nothing waits for an agent. The items for Pedro are 01, 03, 04, 05 and 08 (`python3 .agent/board.py next`). When the toolkit has tiles and gallery: docs/plans/sport-1/lib/README.md, last line; `tiles.js` has changed since.
 Where: C-cloud | Model: Sonnet | Other place: none
 Paste:
-  Read AGENTS.md and docs/NEXT.md. Make the record new from main, then work the item that Pedro named.
+  Read AGENTS.md and docs/NEXT.md. Work the item that Pedro named.
 Notes:

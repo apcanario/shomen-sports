@@ -1080,7 +1080,7 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    product box: 0 -> 1730
+    product box: 0 -> 1676
     tile words: none + none + none + none -> FECHAR → + none + none + none
     progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
@@ -1107,12 +1107,12 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> -
-    product box: 1730 -> 0
+    product box: 1676 -> 0
     product at: 878 -> -
     tile words: ABRIR → + none + none + none -> none + none + none + none
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.140285, 0, 0, 1, 0, 0)
+    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.141431, 0, 0, 1, 0, 0)
     lit panels: #prod-kit -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -1138,9 +1138,9 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    product box: 0 -> 1120
+    product box: 0 -> 1066
     tile words: none + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.140285, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0.141431, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1165,12 +1165,12 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> -
-    product box: 1120 -> 0
+    product box: 1066 -> 0
     product at: 878 -> -
     tile words: none + ABRIR → + none + none -> none + none + none + none
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.154418, 0, 0, 1, 0, 0)
+    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.155807, 0, 0, 1, 0, 0)
     lit panels: #prod-cintos -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -1196,9 +1196,9 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    product box: 0 -> 994
+    product box: 0 -> 985
     tile words: none + none + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.154418, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
+    progress: matrix(0.155807, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1221,12 +1221,12 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     product: Corta Vento Colapsável, prod-corta-vento -> -
-    product box: 994 -> 0
+    product box: 985 -> 0
     product at: 601 -> -
     tile words: none + none + ABRIR → + none -> none + none + none + none
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.204419, 0, 0, 1, 0, 0)
+    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.20473, 0, 0, 1, 0, 0)
     lit panels: #prod-corta-vento -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -1252,9 +1252,9 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    product box: 0 -> 1073
+    product box: 0 -> 1046
     tile words: none + none + none + none -> none + none + none + FECHAR →
-    progress: matrix(0.204419, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
+    progress: matrix(0.20473, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1277,12 +1277,12 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     product: T-Shirt Técnica Preta, prod-tshirt -> -
-    product box: 1073 -> 0
+    product box: 1046 -> 0
     product at: 601 -> -
     tile words: none + none + none + ABRIR → -> none + none + none + none
     picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.201765, 0, 0, 1, 0, 0)
+    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.202676, 0, 0, 1, 0, 0)
     lit panels: #prod-tshirt -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -1384,7 +1384,7 @@
     moves #produtos/0/1/1/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #produtos/0/2 grid-template-rows 550ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    product box: 0 -> 667
+    product box: 0 -> 640
     tile words: none + none + none + none -> none + FECHAR → + none + none
     progress: matrix(0.227666, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
 - tap cintos again
@@ -1401,12 +1401,12 @@
     moves #produtos/0/2 grid-template-rows 550ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> -
-    product box: 667 -> 0
+    product box: 640 -> 0
     product at: 703 -> -
     tile words: none + ABRIR → + none + none -> none + none + none + none
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.233434, 0, 0, 1, 0, 0)
+    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
     lit panels: #prod-cintos -> -
 - tap corta-vento
     address: 2 index.html -> 2 index.html#p-corta-vento
@@ -1423,9 +1423,9 @@
     moves #produtos/0/1/2/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #produtos/0/2 grid-template-rows 550ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    product box: 0 -> 667
+    product box: 0 -> 640
     tile words: none + none + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.233434, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
 - tap corta-vento again
     address: 2 index.html#p-corta-vento -> 2 index.html
     open tiles: Corta Vento Colapsável -> -
@@ -1438,12 +1438,12 @@
     moves #produtos/0/2 grid-template-rows 550ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
     product: Corta Vento Colapsável, prod-corta-vento -> -
-    product box: 667 -> 0
+    product box: 640 -> 0
     product at: 703 -> -
     tile words: none + none + ABRIR → + none -> none + none + none + none
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.233434, 0, 0, 1, 0, 0)
+    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
     lit panels: #prod-corta-vento -> -
 - tap tshirt
     address: 2 index.html -> 2 index.html#p-tshirt
@@ -1460,9 +1460,9 @@
     moves #produtos/0/1/3/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #produtos/0/2 grid-template-rows 550ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    product box: 0 -> 667
+    product box: 0 -> 640
     tile words: none + none + none + none -> none + none + none + FECHAR →
-    progress: matrix(0.233434, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
 - tap tshirt again
     address: 2 index.html#p-tshirt -> 2 index.html
     open tiles: T-Shirt Técnica Preta -> -
@@ -1475,12 +1475,12 @@
     moves #produtos/0/2 grid-template-rows 550ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
     product: T-Shirt Técnica Preta, prod-tshirt -> -
-    product box: 667 -> 0
+    product box: 640 -> 0
     product at: 703 -> -
     tile words: none + none + none + ABRIR → -> none + none + none + none
     picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.233434, 0, 0, 1, 0, 0)
+    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
     lit panels: #prod-tshirt -> -
 
 ## 360 products: from one to the next
@@ -1525,7 +1525,7 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    product box: 0 -> 1769
+    product box: 0 -> 1715
     tile words: none + none + none + none -> FECHAR → + none + none + none
     progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.283804, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
@@ -1536,7 +1536,7 @@
     scroll: to 1507, smooth
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> Conjunto 2 Cintos (Aka + Ao), prod-cintos
-    product box: 1769 -> 1083
+    product box: 1715 -> 1029
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> Conjunto 2 Cintos (Aka + Ao)
     tile words: FECHAR → + none + none + none -> ABRIR → + none + none + none
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
@@ -1554,7 +1554,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.283804, 0, 0, 1, 0, 0) -> matrix(0.235727, 0, 0, 1, 0, 0)
+    progress: matrix(0.283804, 0, 0, 1, 0, 0) -> matrix(0.237735, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1564,7 +1564,7 @@
     address: 2 index.html#p-cintos -> 2 index.html#p-corta-vento
     page at: 1507 -> 1788
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> Corta Vento Colapsável, prod-corta-vento
-    product box: 1083 -> 1002
+    product box: 1029 -> 948
     product at: 369 -> 88
     open tiles: Conjunto 2 Cintos (Aka + Ao) -> Corta Vento Colapsável
     tile words: none + FECHAR → + none + none -> none + ABRIR → + none + none
@@ -1583,7 +1583,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.235727, 0, 0, 1, 0, 0) -> matrix(0.28327, 0, 0, 1, 0, 0)
+    progress: matrix(0.237735, 0, 0, 1, 0, 0) -> matrix(0.285714, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1592,7 +1592,7 @@
     scroll: to 1788, smooth
     address: 2 index.html#p-corta-vento -> 2 index.html#p-tshirt
     product: Corta Vento Colapsável, prod-corta-vento -> T-Shirt Técnica Preta, prod-tshirt
-    product box: 1002 -> 1035
+    product box: 948 -> 1008
     open tiles: Corta Vento Colapsável -> T-Shirt Técnica Preta
     tile words: none + none + FECHAR → + none -> none + none + ABRIR → + none
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10%
@@ -1610,7 +1610,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: none + none + ABRIR → + none -> none + none + none + FECHAR →
-    progress: matrix(0.28327, 0, 0, 1, 0, 0) -> matrix(0.281797, 0, 0, 1, 0, 0)
+    progress: matrix(0.285714, 0, 0, 1, 0, 0) -> matrix(0.283001, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1620,7 +1620,7 @@
     address: 2 index.html#p-tshirt -> 2 index.html#p-kit
     page at: 1788 -> 1507
     product: T-Shirt Técnica Preta, prod-tshirt -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1035 -> 1769
+    product box: 1008 -> 1715
     product at: 88 -> 369
     open tiles: T-Shirt Técnica Preta -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
     tile words: none + none + none + FECHAR → -> none + none + none + ABRIR →
@@ -1639,7 +1639,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: none + none + none + ABRIR → -> FECHAR → + none + none + none
-    progress: matrix(0.281797, 0, 0, 1, 0, 0) -> matrix(0.212883, 0, 0, 1, 0, 0)
+    progress: matrix(0.283001, 0, 0, 1, 0, 0) -> matrix(0.21452, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1687,7 +1687,7 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    product box: 0 -> 1730
+    product box: 0 -> 1676
     tile words: none + none + none + none -> FECHAR → + none + none + none
     progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
@@ -1698,7 +1698,7 @@
     scroll: to 1525, smooth
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> Conjunto 2 Cintos (Aka + Ao), prod-cintos
-    product box: 1730 -> 1120
+    product box: 1676 -> 1066
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> Conjunto 2 Cintos (Aka + Ao)
     tile words: FECHAR → + none + none + none -> ABRIR → + none + none + none
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
@@ -1716,7 +1716,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.251858, 0, 0, 1, 0, 0)
+    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.254124, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1726,7 +1726,7 @@
     address: 2 index.html#p-cintos -> 2 index.html#p-corta-vento
     page at: 1525 -> 1725
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> Corta Vento Colapsável, prod-corta-vento
-    product box: 1120 -> 994
+    product box: 1066 -> 985
     product at: 288 -> 88
     open tiles: Conjunto 2 Cintos (Aka + Ao) -> Corta Vento Colapsável
     tile words: none + FECHAR → + none + none -> none + ABRIR → + none + none
@@ -1745,7 +1745,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.251858, 0, 0, 1, 0, 0) -> matrix(0.290943, 0, 0, 1, 0, 0)
+    progress: matrix(0.254124, 0, 0, 1, 0, 0) -> matrix(0.291385, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1754,7 +1754,7 @@
     scroll: to 1725, smooth
     address: 2 index.html#p-corta-vento -> 2 index.html#p-tshirt
     product: Corta Vento Colapsável, prod-corta-vento -> T-Shirt Técnica Preta, prod-tshirt
-    product box: 994 -> 1073
+    product box: 985 -> 1046
     open tiles: Corta Vento Colapsável -> T-Shirt Técnica Preta
     tile words: none + none + FECHAR → + none -> none + none + ABRIR → + none
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10%
@@ -1772,7 +1772,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: none + none + ABRIR → + none -> none + none + none + FECHAR →
-    progress: matrix(0.290943, 0, 0, 1, 0, 0) -> matrix(0.287165, 0, 0, 1, 0, 0)
+    progress: matrix(0.291385, 0, 0, 1, 0, 0) -> matrix(0.288462, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1782,7 +1782,7 @@
     address: 2 index.html#p-tshirt -> 2 index.html#p-kit
     page at: 1725 -> 1525
     product: T-Shirt Técnica Preta, prod-tshirt -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1073 -> 1730
+    product box: 1046 -> 1676
     product at: 88 -> 288
     open tiles: T-Shirt Técnica Preta -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
     tile words: none + none + none + FECHAR → -> none + none + none + ABRIR →
@@ -1801,7 +1801,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: none + none + none + ABRIR → -> FECHAR → + none + none + none
-    progress: matrix(0.287165, 0, 0, 1, 0, 0) -> matrix(0.228807, 0, 0, 1, 0, 0)
+    progress: matrix(0.288462, 0, 0, 1, 0, 0) -> matrix(0.230676, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1854,7 +1854,7 @@
     moves body/3/4 fxBurst 500ms linear
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
-    product box: 0 -> 1703
+    product box: 0 -> 1676
     tile words: none + none + none + none -> FECHAR → + none + none + none
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
     progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.254934, 0, 0, 1, 0, 0)
@@ -1867,7 +1867,7 @@
 - tap cintos
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> Conjunto 2 Cintos (Aka + Ao), prod-cintos
-    product box: 1703 -> 1323
+    product box: 1676 -> 1296
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> Conjunto 2 Cintos (Aka + Ao)
     tile words: FECHAR → + none + none + none -> ABRIR → + none + none + none
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
@@ -1884,11 +1884,11 @@
     moves #produtos/0/1/1/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.254934, 0, 0, 1, 0, 0) -> matrix(0.187123, 0, 0, 1, 0, 0)
+    progress: matrix(0.254934, 0, 0, 1, 0, 0) -> matrix(0.188145, 0, 0, 1, 0, 0)
 - tap corta-vento
     address: 2 index.html#p-cintos -> 2 index.html#p-corta-vento
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> Corta Vento Colapsável, prod-corta-vento
-    product box: 1323 -> 1242
+    product box: 1296 -> 1215
     product at: 747 -> 732
     open tiles: Conjunto 2 Cintos (Aka + Ao) -> Corta Vento Colapsável
     tile words: none + FECHAR → + none + none -> none + ABRIR → + none + none
@@ -1904,11 +1904,11 @@
     moves #produtos/0/1/2/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.187123, 0, 0, 1, 0, 0) -> matrix(0.190808, 0, 0, 1, 0, 0)
+    progress: matrix(0.188145, 0, 0, 1, 0, 0) -> matrix(0.191871, 0, 0, 1, 0, 0)
 - tap tshirt
     address: 2 index.html#p-corta-vento -> 2 index.html#p-tshirt
     product: Corta Vento Colapsável, prod-corta-vento -> T-Shirt Técnica Preta, prod-tshirt
-    product box: 1242 -> 1364
+    product box: 1215 -> 1337
     product at: 732 -> 728
     open tiles: Corta Vento Colapsável -> T-Shirt Técnica Preta
     tile words: none + none + FECHAR → + none -> none + none + ABRIR → + none
@@ -1924,11 +1924,11 @@
     moves #produtos/0/1/3/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
     tile words: none + none + ABRIR → + none -> none + none + none + FECHAR →
-    progress: matrix(0.190808, 0, 0, 1, 0, 0) -> matrix(0.186298, 0, 0, 1, 0, 0)
+    progress: matrix(0.191871, 0, 0, 1, 0, 0) -> matrix(0.187311, 0, 0, 1, 0, 0)
 - tap kit
     address: 2 index.html#p-tshirt -> 2 index.html#p-kit
     product: T-Shirt Técnica Preta, prod-tshirt -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1364 -> 1703
+    product box: 1337 -> 1676
     product at: 728 -> 747
     open tiles: T-Shirt Técnica Preta -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
     tile words: none + none + none + FECHAR → -> none + none + none + ABRIR →
@@ -1946,7 +1946,7 @@
     moves #produtos/0/1/3/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
     tile words: none + none + none + ABRIR → -> FECHAR → + none + none + none
-    progress: matrix(0.186298, 0, 0, 1, 0, 0) -> matrix(0.173832, 0, 0, 1, 0, 0)
+    progress: matrix(0.187311, 0, 0, 1, 0, 0) -> matrix(0.174714, 0, 0, 1, 0, 0)
 
 ## 1440 products: from one to the next
 - ready
@@ -2008,7 +2008,7 @@
 - tap cintos
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> Conjunto 2 Cintos (Aka + Ao), prod-cintos
-    product box: 784 -> 667
+    product box: 784 -> 640
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> Conjunto 2 Cintos (Aka + Ao)
     tile words: FECHAR → + none + none + none -> ABRIR → + none + none + none
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
@@ -2025,7 +2025,7 @@
     moves #produtos/0/1/1/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.233434, 0, 0, 1, 0, 0)
+    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
 - tap corta-vento
     address: 2 index.html#p-cintos -> 2 index.html#p-corta-vento
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> Corta Vento Colapsável, prod-corta-vento
@@ -2063,7 +2063,7 @@
 - tap kit
     address: 2 index.html#p-tshirt -> 2 index.html#p-kit
     product: T-Shirt Técnica Preta, prod-tshirt -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 667 -> 784
+    product box: 640 -> 784
     open tiles: T-Shirt Técnica Preta -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
     tile words: none + none + none + FECHAR → -> none + none + none + ABRIR →
     picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
@@ -2080,7 +2080,7 @@
     moves #produtos/0/1/3/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
     tile words: none + none + none + ABRIR → -> FECHAR → + none + none + none
-    progress: matrix(0.233434, 0, 0, 1, 0, 0) -> matrix(0.227666, 0, 0, 1, 0, 0)
+    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.227666, 0, 0, 1, 0, 0)
 
 ## 390 products: Fechar, Escape
 - ready
@@ -2116,7 +2116,7 @@
     picture: none -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
     chosen small picture: none -> 1
 - after 900 ms
-    product box: 0 -> 1730
+    product box: 0 -> 1676
     tile words: none + none + none + none -> FECHAR → + none + none + none
     progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
 - tap Fechar
@@ -2140,12 +2140,12 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> -
-    product box: 1730 -> 0
+    product box: 1676 -> 0
     product at: 878 -> -
     tile words: ABRIR → + none + none + none -> none + none + none + none
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.140285, 0, 0, 1, 0, 0)
+    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.141431, 0, 0, 1, 0, 0)
     lit panels: #prod-kit -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -2162,9 +2162,9 @@
     picture: none -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
     chosen small picture: none -> 1
 - after 900 ms
-    product box: 0 -> 1730
+    product box: 0 -> 1676
     tile words: none + none + none + none -> FECHAR → + none + none + none
-    progress: matrix(0.140285, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0.141431, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
 - Escape
     scroll: #produtos/0/1/0/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-kit -> 2 index.html
@@ -2182,11 +2182,11 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> -
-    product box: 1730 -> 0
+    product box: 1676 -> 0
     product at: 878 -> -
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.140285, 0, 0, 1, 0, 0)
+    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.141431, 0, 0, 1, 0, 0)
     lit panels: #prod-kit -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -2204,9 +2204,9 @@
     picture: none -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
     chosen small picture: none -> 1
 - after 900 ms
-    product box: 0 -> 1120
+    product box: 0 -> 1066
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.140285, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0.141431, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
 - tap Fechar
     scroll: #produtos/0/1/1/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-cintos -> 2 index.html
@@ -2231,12 +2231,12 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> -
-    product box: 1120 -> 0
+    product box: 1066 -> 0
     product at: 878 -> -
     tile words: none + ABRIR → + none + none -> none + none + none + none
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.154418, 0, 0, 1, 0, 0)
+    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.155807, 0, 0, 1, 0, 0)
     lit panels: #prod-cintos -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -2253,9 +2253,9 @@
     picture: none -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
     chosen small picture: none -> 1
 - after 900 ms
-    product box: 0 -> 1120
+    product box: 0 -> 1066
     tile words: none + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.154418, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0.155807, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
 - Escape
     scroll: #produtos/0/1/1/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-cintos -> 2 index.html
@@ -2273,11 +2273,11 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> -
-    product box: 1120 -> 0
+    product box: 1066 -> 0
     product at: 878 -> -
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.154418, 0, 0, 1, 0, 0)
+    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.155807, 0, 0, 1, 0, 0)
     lit panels: #prod-cintos -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -2295,9 +2295,9 @@
     picture: none -> img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10%
     chosen small picture: none -> 1
 - after 900 ms
-    product box: 0 -> 994
+    product box: 0 -> 985
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.154418, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
+    progress: matrix(0.155807, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
 - tap Fechar
     scroll: #produtos/0/1/2/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-corta-vento -> 2 index.html
@@ -2322,12 +2322,12 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     product: Corta Vento Colapsável, prod-corta-vento -> -
-    product box: 994 -> 0
+    product box: 985 -> 0
     product at: 601 -> -
     tile words: none + none + ABRIR → + none -> none + none + none + none
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.204419, 0, 0, 1, 0, 0)
+    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.20473, 0, 0, 1, 0, 0)
     lit panels: #prod-corta-vento -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -2344,9 +2344,9 @@
     picture: none -> img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10%
     chosen small picture: none -> 1
 - after 900 ms
-    product box: 0 -> 994
+    product box: 0 -> 985
     tile words: none + none + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.204419, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
+    progress: matrix(0.20473, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
 - Escape
     address: 2 index.html#p-corta-vento -> 2 index.html
     open tiles: Corta Vento Colapsável -> -
@@ -2357,11 +2357,11 @@
     moves #produtos/0/2 grid-template-rows 550ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
     product: Corta Vento Colapsável, prod-corta-vento -> -
-    product box: 994 -> 0
+    product box: 985 -> 0
     product at: 88 -> -
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.290943, 0, 0, 1, 0, 0)
+    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.291385, 0, 0, 1, 0, 0)
     lit panels: #prod-corta-vento -> -
 - tap tshirt
     scroll: to 1725, smooth
@@ -2374,9 +2374,9 @@
     picture: none -> img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10%
     chosen small picture: none -> 1
 - after 900 ms
-    product box: 0 -> 1073
+    product box: 0 -> 1046
     tile words: none + none + ABRIR → + none -> none + none + none + FECHAR →
-    progress: matrix(0.290943, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
+    progress: matrix(0.291385, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
 - tap Fechar
     scroll: #produtos/0/1/3/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-tshirt -> 2 index.html
@@ -2401,12 +2401,12 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     product: T-Shirt Técnica Preta, prod-tshirt -> -
-    product box: 1073 -> 0
+    product box: 1046 -> 0
     product at: 601 -> -
     tile words: none + none + none + ABRIR → -> none + none + none + none
     picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.201765, 0, 0, 1, 0, 0)
+    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.202676, 0, 0, 1, 0, 0)
     lit panels: #prod-tshirt -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -2423,9 +2423,9 @@
     picture: none -> img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10%
     chosen small picture: none -> 1
 - after 900 ms
-    product box: 0 -> 1073
+    product box: 0 -> 1046
     tile words: none + none + none + none -> none + none + none + FECHAR →
-    progress: matrix(0.201765, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
+    progress: matrix(0.202676, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
 - Escape
     address: 2 index.html#p-tshirt -> 2 index.html
     open tiles: T-Shirt Técnica Preta -> -
@@ -2436,15 +2436,15 @@
     moves #produtos/0/2 grid-template-rows 550ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
     product: T-Shirt Técnica Preta, prod-tshirt -> -
-    product box: 1073 -> 0
+    product box: 1046 -> 0
     product at: 88 -> -
     picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.287165, 0, 0, 1, 0, 0)
+    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.288462, 0, 0, 1, 0, 0)
     lit panels: #prod-tshirt -> -
 - Escape, nothing is open
 - after 900 ms
-    progress: matrix(0.287165, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
+    progress: matrix(0.288462, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
 
 ## 1440 products: Fechar, Escape
 - ready
@@ -2540,7 +2540,7 @@
     picture: none -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
     chosen small picture: none -> 1
 - after 900 ms
-    product box: 0 -> 667
+    product box: 0 -> 640
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
     progress: matrix(0.227666, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
 - tap Fechar
@@ -2555,12 +2555,12 @@
     moves #produtos/0/2 grid-template-rows 550ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> -
-    product box: 667 -> 0
+    product box: 640 -> 0
     product at: 703 -> -
     tile words: none + ABRIR → + none + none -> none + none + none + none
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.233434, 0, 0, 1, 0, 0)
+    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
     lit panels: #prod-cintos -> -
 - tap cintos
     address: 2 index.html -> 2 index.html#p-cintos
@@ -2571,9 +2571,9 @@
     picture: none -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
     chosen small picture: none -> 1
 - after 900 ms
-    product box: 0 -> 667
+    product box: 0 -> 640
     tile words: none + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.233434, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
 - Escape
     address: 2 index.html#p-cintos -> 2 index.html
     open tiles: Conjunto 2 Cintos (Aka + Ao) -> -
@@ -2584,11 +2584,11 @@
     moves #produtos/0/2 grid-template-rows 550ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> -
-    product box: 667 -> 0
+    product box: 640 -> 0
     product at: 703 -> -
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.233434, 0, 0, 1, 0, 0)
+    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
     lit panels: #prod-cintos -> -
 - tap corta-vento
     address: 2 index.html -> 2 index.html#p-corta-vento
@@ -2600,9 +2600,9 @@
     picture: none -> img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10%
     chosen small picture: none -> 1
 - after 900 ms
-    product box: 0 -> 667
+    product box: 0 -> 640
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.233434, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
 - tap Fechar
     scroll: #produtos/0/1/2/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-corta-vento -> 2 index.html
@@ -2615,12 +2615,12 @@
     moves #produtos/0/2 grid-template-rows 550ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
     product: Corta Vento Colapsável, prod-corta-vento -> -
-    product box: 667 -> 0
+    product box: 640 -> 0
     product at: 703 -> -
     tile words: none + none + ABRIR → + none -> none + none + none + none
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.233434, 0, 0, 1, 0, 0)
+    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
     lit panels: #prod-corta-vento -> -
 - tap corta-vento
     address: 2 index.html -> 2 index.html#p-corta-vento
@@ -2631,9 +2631,9 @@
     picture: none -> img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10%
     chosen small picture: none -> 1
 - after 900 ms
-    product box: 0 -> 667
+    product box: 0 -> 640
     tile words: none + none + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.233434, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
 - Escape
     address: 2 index.html#p-corta-vento -> 2 index.html
     open tiles: Corta Vento Colapsável -> -
@@ -2644,11 +2644,11 @@
     moves #produtos/0/2 grid-template-rows 550ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
     product: Corta Vento Colapsável, prod-corta-vento -> -
-    product box: 667 -> 0
+    product box: 640 -> 0
     product at: 703 -> -
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.233434, 0, 0, 1, 0, 0)
+    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
     lit panels: #prod-corta-vento -> -
 - tap tshirt
     address: 2 index.html -> 2 index.html#p-tshirt
@@ -2660,9 +2660,9 @@
     picture: none -> img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10%
     chosen small picture: none -> 1
 - after 900 ms
-    product box: 0 -> 667
+    product box: 0 -> 640
     tile words: none + none + ABRIR → + none -> none + none + none + FECHAR →
-    progress: matrix(0.233434, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
 - tap Fechar
     scroll: #produtos/0/1/3/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-tshirt -> 2 index.html
@@ -2675,12 +2675,12 @@
     moves #produtos/0/2 grid-template-rows 550ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
     product: T-Shirt Técnica Preta, prod-tshirt -> -
-    product box: 667 -> 0
+    product box: 640 -> 0
     product at: 703 -> -
     tile words: none + none + none + ABRIR → -> none + none + none + none
     picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.233434, 0, 0, 1, 0, 0)
+    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
     lit panels: #prod-tshirt -> -
 - tap tshirt
     address: 2 index.html -> 2 index.html#p-tshirt
@@ -2691,9 +2691,9 @@
     picture: none -> img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10%
     chosen small picture: none -> 1
 - after 900 ms
-    product box: 0 -> 667
+    product box: 0 -> 640
     tile words: none + none + none + none -> none + none + none + FECHAR →
-    progress: matrix(0.233434, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
 - Escape
     address: 2 index.html#p-tshirt -> 2 index.html
     open tiles: T-Shirt Técnica Preta -> -
@@ -2704,15 +2704,15 @@
     moves #produtos/0/2 grid-template-rows 550ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
     product: T-Shirt Técnica Preta, prod-tshirt -> -
-    product box: 667 -> 0
+    product box: 640 -> 0
     product at: 703 -> -
     picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.233434, 0, 0, 1, 0, 0)
+    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
     lit panels: #prod-tshirt -> -
 - Escape, nothing is open
 - after 900 ms
-    progress: matrix(0.233434, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
 
 ## 390 products: fast
 - ready
@@ -2756,7 +2756,7 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 100 ms
-    product box: 0 -> 804
+    product box: 0 -> 766
     tile words: none + none + none + none -> none + FECHAR → + none + none
     progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
 - the same one two times
@@ -2768,7 +2768,7 @@
     moves #produtos/0/1/1/0/1/1 color 24.158827016980993ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #produtos/0/2 grid-template-rows 155.05835173263603ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 100 ms
-    product box: 804 -> 1118
+    product box: 766 -> 1064
 - after 100 ms close it
     address: 2 index.html#p-cintos -> 2 index.html
     page at: 1525 -> 935
@@ -2782,14 +2782,14 @@
     moves #produtos/0/1/1/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #produtos/0/2 grid-template-rows 548.7885663404604ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 100 ms
-    product box: 1118 -> 314
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.154494, 0, 0, 1, 0, 0)
+    product box: 1064 -> 299
+    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.155885, 0, 0, 1, 0, 0)
 - after 100 ms open another
     scroll: to 1725, smooth
     address: 2 index.html -> 2 index.html#p-tshirt
     page at: 935 -> 1725
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> T-Shirt Técnica Preta, prod-tshirt
-    product box: 314 -> 301
+    product box: 299 -> 293
     product at: 878 -> 88
     open tiles: - -> T-Shirt Técnica Preta
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10%
@@ -2802,9 +2802,9 @@
     moves #produtos/0/1/3/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #produtos/0/2 grid-template-rows 395.72304994035466ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    product box: 301 -> 1073
+    product box: 293 -> 1046
     tile words: none + ABRIR → + none + none -> none + none + none + FECHAR →
-    progress: matrix(0.154494, 0, 0, 1, 0, 0) -> matrix(0.329513, 0, 0, 1, 0, 0)
+    progress: matrix(0.155885, 0, 0, 1, 0, 0) -> matrix(0.329954, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -2844,7 +2844,7 @@
     moves #produtos/0/1/1/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #produtos/0/2 grid-template-rows 550ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 100 ms
-    product box: 0 -> 479
+    product box: 0 -> 459
     tile words: none + none + none + none -> none + FECHAR → + none + none
 - the same one two times
     scroll: #produtos/0/1/1/0 into view {"block":"center","behavior":"smooth"}
@@ -2864,9 +2864,9 @@
     moves body/3/4 fxBurst 500ms linear
     moves body/3/5 fxBurst 500ms linear
 - after 100 ms
-    product box: 479 -> 665
+    product box: 459 -> 638
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 80.6706, 0)
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.243341, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.244389, 0, 0, 1, 0, 0)
 - after 100 ms close it
     address: 2 index.html#p-cintos -> 2 index.html
     open tiles: Conjunto 2 Cintos (Aka + Ao) -> -
@@ -2878,9 +2878,9 @@
     moves #produtos/0/1/1/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #produtos/0/2 grid-template-rows 548.7885663404604ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 100 ms
-    product box: 665 -> 187
+    product box: 638 -> 179
     dot: matrix(1, 0, 0, 1, 80.6706, 0) -> matrix(1, 0, 0, 1, 94.9319, 0)
-    progress: matrix(0.243341, 0, 0, 1, 0, 0) -> matrix(0.233536, 0, 0, 1, 0, 0)
+    progress: matrix(0.244389, 0, 0, 1, 0, 0) -> matrix(0.234858, 0, 0, 1, 0, 0)
 - after 100 ms open another
     address: 2 index.html -> 2 index.html#p-tshirt
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> T-Shirt Técnica Preta, prod-tshirt
@@ -2896,10 +2896,10 @@
     moves #produtos/0/1/3/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #produtos/0/2 grid-template-rows 395.72304994035466ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    product box: 187 -> 667
+    product box: 179 -> 640
     tile words: none + ABRIR → + none + none -> none + none + none + FECHAR →
     dot: matrix(1, 0, 0, 1, 94.9319, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.233536, 0, 0, 1, 0, 0) -> matrix(0.260512, 0, 0, 1, 0, 0)
+    progress: matrix(0.234858, 0, 0, 1, 0, 0) -> matrix(0.260954, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -2940,16 +2940,16 @@
     picture: none -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
     chosen small picture: none -> 1
 - after 900 ms
-    product box: 0 -> 1730
+    product box: 0 -> 1676
     progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
 - small picture 2
-    page at: 1525 -> 1917
-    product at: 288 -> -104
+    page at: 1525 -> 1905
+    product at: 288 -> -92
     chosen small picture: 1 -> 2
     focus: #produtos/0/1/0/0 -> #prod-kit/1/0/1/1/0
 - after 900 ms
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50%
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.287622, 0, 0, 1, 0, 0)
+    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.288156, 0, 0, 1, 0, 0)
 - Ver galeria completa
     gallery: - -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), 18 pictures, at 0
     page scrolls: visible -> hidden
@@ -2964,16 +2964,16 @@
 - tap cintos
     scroll: to 1525, smooth
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
-    page at: 1917 -> 1525
+    page at: 1905 -> 1525
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> Conjunto 2 Cintos (Aka + Ao), prod-cintos
-    product box: 1730 -> 1120
-    product at: -104 -> 288
+    product box: 1676 -> 1066
+    product at: -92 -> 288
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> Conjunto 2 Cintos (Aka + Ao)
     picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
     chosen small picture: 2 -> 1
     focus: #prod-kit/1/0/2 -> #produtos/0/1/1/0
 - after 900 ms
-    progress: matrix(0.287622, 0, 0, 1, 0, 0) -> matrix(0.251858, 0, 0, 1, 0, 0)
+    progress: matrix(0.288156, 0, 0, 1, 0, 0) -> matrix(0.254124, 0, 0, 1, 0, 0)
 - Fechar
     scroll: #produtos/0/1/1/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-cintos -> 2 index.html
@@ -2982,18 +2982,18 @@
     open tiles: Conjunto 2 Cintos (Aka + Ao) -> -
 - after 900 ms
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> -
-    product box: 1120 -> 0
+    product box: 1066 -> 0
     product at: 878 -> -
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.251858, 0, 0, 1, 0, 0) -> matrix(0.154418, 0, 0, 1, 0, 0)
+    progress: matrix(0.254124, 0, 0, 1, 0, 0) -> matrix(0.155807, 0, 0, 1, 0, 0)
 - Ler mais
     page at: 935 -> 1750
     more: LER MAIS, 0 high, opacity 0.00 -> LER MENOS, 4 high, opacity 0.00
     focus: #produtos/0/1/1/0 -> #compromisso/0/0/1/0/4
 - after 900 ms
     more: LER MENOS, 4 high, opacity 0.00 -> LER MENOS, 316 high, opacity 1.00
-    progress: matrix(0.154418, 0, 0, 1, 0, 0) -> matrix(0.354323, 0, 0, 1, 0, 0)
+    progress: matrix(0.155807, 0, 0, 1, 0, 0) -> matrix(0.354323, 0, 0, 1, 0, 0)
 
 ## 768 a finger
 - ready
@@ -3027,17 +3027,17 @@
     picture: none -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
     chosen small picture: none -> 1
 - after 900 ms
-    product box: 0 -> 1703
+    product box: 0 -> 1676
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
     progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.254934, 0, 0, 1, 0, 0)
 - small picture 2
-    page at: 930 -> 2085
-    product at: 747 -> -408
+    page at: 930 -> 2072
+    product at: 747 -> -395
     chosen small picture: 1 -> 2
     focus: #produtos/0/1/0/0 -> #prod-kit/1/0/1/1/0
 - after 900 ms
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50%
-    progress: matrix(0.254934, 0, 0, 1, 0, 0) -> matrix(0.38972, 0, 0, 1, 0, 0)
+    progress: matrix(0.254934, 0, 0, 1, 0, 0) -> matrix(0.389254, 0, 0, 1, 0, 0)
 - Ver galeria completa
     gallery: - -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), 18 pictures, at 0
     page scrolls: visible -> hidden
@@ -3053,16 +3053,16 @@
 - after 900 ms
 - tap cintos
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
-    page at: 2085 -> 940
+    page at: 2072 -> 940
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> Conjunto 2 Cintos (Aka + Ao), prod-cintos
-    product box: 1703 -> 1323
-    product at: -408 -> 737
+    product box: 1676 -> 1296
+    product at: -395 -> 737
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> Conjunto 2 Cintos (Aka + Ao)
     picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
     chosen small picture: 2 -> 1
     focus: #prod-kit/1/0/2 -> #produtos/0/1/1/0
 - after 900 ms
-    progress: matrix(0.38972, 0, 0, 1, 0, 0) -> matrix(0.189135, 0, 0, 1, 0, 0)
+    progress: matrix(0.389254, 0, 0, 1, 0, 0) -> matrix(0.190168, 0, 0, 1, 0, 0)
 - Fechar
     scroll: #produtos/0/1/1/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-cintos -> 2 index.html
@@ -3071,18 +3071,18 @@
     open tiles: Conjunto 2 Cintos (Aka + Ao) -> -
 - after 900 ms
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> -
-    product box: 1323 -> 0
+    product box: 1296 -> 0
     product at: 728 -> -
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.189135, 0, 0, 1, 0, 0) -> matrix(0.187841, 0, 0, 1, 0, 0)
+    progress: matrix(0.190168, 0, 0, 1, 0, 0) -> matrix(0.188871, 0, 0, 1, 0, 0)
 - Ler mais
     page at: 930 -> 1412
     more: LER MAIS, 0 high, opacity 0.00 -> LER MENOS, 4 high, opacity 0.00
     focus: #produtos/0/1/1/0 -> #compromisso/0/0/1/0/4
 - after 900 ms
     more: LER MENOS, 4 high, opacity 0.00 -> LER MENOS, 188 high, opacity 1.00
-    progress: matrix(0.187841, 0, 0, 1, 0, 0) -> matrix(0.388767, 0, 0, 1, 0, 0)
+    progress: matrix(0.188871, 0, 0, 1, 0, 0) -> matrix(0.388767, 0, 0, 1, 0, 0)
 
 ## 390 products: keys
 - ready
@@ -3126,7 +3126,7 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    product box: 0 -> 1730
+    product box: 0 -> 1676
     tile words: none + none + none + none -> FECHAR → + none + none + none
     progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
@@ -3137,7 +3137,7 @@
     scroll: to 1525, smooth
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> Conjunto 2 Cintos (Aka + Ao), prod-cintos
-    product box: 1730 -> 1120
+    product box: 1676 -> 1066
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> Conjunto 2 Cintos (Aka + Ao)
     tile words: FECHAR → + none + none + none -> ABRIR → + none + none + none
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
@@ -3155,7 +3155,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.251858, 0, 0, 1, 0, 0)
+    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.254124, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -3175,11 +3175,11 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> -
-    product box: 1120 -> 0
+    product box: 1066 -> 0
     product at: 878 -> -
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.251858, 0, 0, 1, 0, 0) -> matrix(0.154418, 0, 0, 1, 0, 0)
+    progress: matrix(0.254124, 0, 0, 1, 0, 0) -> matrix(0.155807, 0, 0, 1, 0, 0)
     lit panels: #prod-cintos -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -3207,9 +3207,9 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    product box: 0 -> 994
+    product box: 0 -> 985
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.154418, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
+    progress: matrix(0.155807, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -3224,12 +3224,12 @@
 - Home on a tile
     product at: 48 -> 1813
 - End on a tile
-    product at: 1813 -> -4116
+    product at: 1813 -> -4107
 - Enter on Fechar
     scroll: #produtos/0/1/2/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-corta-vento -> 2 index.html
-    page at: 5929 -> 1212
-    product at: -4116 -> 601
+    page at: 5920 -> 1212
+    product at: -4107 -> 601
     open tiles: Corta Vento Colapsável -> -
     tile words: none + none + FECHAR → + none -> none + none + ABRIR → + none
     section: Contacto -> Produtos
@@ -3238,11 +3238,11 @@
     moves #produtos/0/2 grid-template-rows 550ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
     product: Corta Vento Colapsável, prod-corta-vento -> -
-    product box: 994 -> 0
+    product box: 985 -> 0
     product at: 601 -> -
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.204419, 0, 0, 1, 0, 0)
+    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.20473, 0, 0, 1, 0, 0)
     lit panels: #prod-corta-vento -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -3306,7 +3306,7 @@
 - Space on cintos
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> Conjunto 2 Cintos (Aka + Ao), prod-cintos
-    product box: 784 -> 667
+    product box: 784 -> 640
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> Conjunto 2 Cintos (Aka + Ao)
     tile words: FECHAR → + none + none + none -> ABRIR → + none + none + none
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
@@ -3320,7 +3320,7 @@
     moves #produtos/0/1/1/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.233434, 0, 0, 1, 0, 0)
+    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
 - Space on cintos
     address: 2 index.html#p-cintos -> 2 index.html
     open tiles: Conjunto 2 Cintos (Aka + Ao) -> -
@@ -3330,7 +3330,7 @@
     moves #produtos/0/2 grid-template-rows 550ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> -
-    product box: 667 -> 0
+    product box: 640 -> 0
     product at: 703 -> -
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
@@ -3351,9 +3351,9 @@
     moves #produtos/0/1/2/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #produtos/0/2 grid-template-rows 550ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    product box: 0 -> 667
+    product box: 0 -> 640
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.233434, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
 - ArrowRight on a tile
 - ArrowDown on a tile
     product at: 703 -> 663
@@ -3367,13 +3367,13 @@
     product at: 663 -> 1781
     moves #nav-menu/0/4 transform 450ms cubic-bezier(0.16, 1, 0.3, 1)
 - End on a tile
-    product at: 1781 -> -2837
+    product at: 1781 -> -2810
     moves #nav-menu/0/4 transform 450ms cubic-bezier(0.16, 1, 0.3, 1)
 - Enter on Fechar
     scroll: #produtos/0/1/2/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-corta-vento -> 2 index.html
-    page at: 4618 -> 1078
-    product at: -2837 -> 703
+    page at: 4591 -> 1078
+    product at: -2810 -> 703
     open tiles: Corta Vento Colapsável -> -
     tile words: none + none + FECHAR → + none -> none + none + ABRIR → + none
     section: Atletas -> Produtos
@@ -3382,11 +3382,11 @@
     moves #produtos/0/2 grid-template-rows 550ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
     product: Corta Vento Colapsável, prod-corta-vento -> -
-    product box: 667 -> 0
+    product box: 640 -> 0
     product at: 703 -> -
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.233434, 0, 0, 1, 0, 0)
+    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
     lit panels: #prod-corta-vento -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -3449,7 +3449,7 @@
     address: 2 index.html#p-kit
     page at: 1525
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1730
+    product box: 1676
     product at: 288
     bar at: 0
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
@@ -3570,12 +3570,12 @@
     picture: none -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
     chosen small picture: none -> 1
 - after 900 ms
-    product box: 0 -> 1730
+    product box: 0 -> 1676
     tile words: none + none + none + none -> FECHAR → + none + none + none
     progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
 - small picture 2
-    page at: 1525 -> 1917
-    product at: 288 -> -104
+    page at: 1525 -> 1905
+    product at: 288 -> -92
     chosen small picture: 1 -> 2
     focus: #produtos/0/1/0/0 -> #prod-kit/1/0/1/1/0
     moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -3596,7 +3596,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50%
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.287622, 0, 0, 1, 0, 0)
+    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.288156, 0, 0, 1, 0, 0)
     moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -3695,10 +3695,10 @@
 - tap cintos
     scroll: to 1525, smooth
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
-    page at: 1917 -> 1525
+    page at: 1905 -> 1525
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> Conjunto 2 Cintos (Aka + Ao), prod-cintos
-    product box: 1730 -> 1120
-    product at: -104 -> 288
+    product box: 1676 -> 1066
+    product at: -92 -> 288
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> Conjunto 2 Cintos (Aka + Ao)
     tile words: FECHAR → + none + none + none -> ABRIR → + none + none + none
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.86, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
@@ -3706,7 +3706,7 @@
     focus: #prod-kit/1/0/1/0/0 -> #produtos/0/1/1/0
 - after 900 ms
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.287622, 0, 0, 1, 0, 0) -> matrix(0.251858, 0, 0, 1, 0, 0)
+    progress: matrix(0.288156, 0, 0, 1, 0, 0) -> matrix(0.254124, 0, 0, 1, 0, 0)
 - small picture 2
     page at: 1525 -> 1905
     product at: 288 -> -92
@@ -3730,7 +3730,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> 20250913_1801521-1600.webp "Cinto vermelho Shomen com etiqueta bordada" to 20250913_1801521.jpg, opacity 0.86, at 50% 50%
-    progress: matrix(0.251858, 0, 0, 1, 0, 0) -> matrix(0.314616, 0, 0, 1, 0, 0)
+    progress: matrix(0.254124, 0, 0, 1, 0, 0) -> matrix(0.317447, 0, 0, 1, 0, 0)
     moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -3831,7 +3831,7 @@
     address: 2 index.html#p-cintos -> 2 index.html#p-corta-vento
     page at: 1905 -> 1725
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> Corta Vento Colapsável, prod-corta-vento
-    product box: 1120 -> 994
+    product box: 1066 -> 985
     product at: -92 -> 88
     open tiles: Conjunto 2 Cintos (Aka + Ao) -> Corta Vento Colapsável
     tile words: none + FECHAR → + none + none -> none + ABRIR → + none + none
@@ -3840,7 +3840,7 @@
     focus: #prod-cintos/1/0/1/0/0 -> #produtos/0/1/2/0
 - after 900 ms
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.314616, 0, 0, 1, 0, 0) -> matrix(0.290943, 0, 0, 1, 0, 0)
+    progress: matrix(0.317447, 0, 0, 1, 0, 0) -> matrix(0.291385, 0, 0, 1, 0, 0)
 - small picture 2
     chosen small picture: 1 -> 2
     focus: #produtos/0/1/2/0 -> #prod-corta-vento/1/0/1/1/0
@@ -3953,7 +3953,7 @@
     scroll: to 1725, smooth
     address: 2 index.html#p-corta-vento -> 2 index.html#p-tshirt
     product: Corta Vento Colapsável, prod-corta-vento -> T-Shirt Técnica Preta, prod-tshirt
-    product box: 994 -> 1073
+    product box: 985 -> 1046
     open tiles: Corta Vento Colapsável -> T-Shirt Técnica Preta
     tile words: none + none + FECHAR → + none -> none + none + ABRIR → + none
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 0.86, at 50% 10% -> img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10%
@@ -3961,7 +3961,7 @@
     focus: #prod-corta-vento/1/0/1/0/0 -> #produtos/0/1/3/0
 - after 900 ms
     tile words: none + none + ABRIR → + none -> none + none + none + FECHAR →
-    progress: matrix(0.290943, 0, 0, 1, 0, 0) -> matrix(0.287165, 0, 0, 1, 0, 0)
+    progress: matrix(0.291385, 0, 0, 1, 0, 0) -> matrix(0.288462, 0, 0, 1, 0, 0)
 - small picture 2
     chosen small picture: 1 -> 2
     focus: #produtos/0/1/3/0 -> #prod-tshirt/1/0/1/1/0
@@ -4055,8 +4055,8 @@
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
     progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
 - small picture 2
-    page at: 1078 -> 1866
-    product at: 703 -> -85
+    page at: 1078 -> 1854
+    product at: 703 -> -73
     chosen small picture: 1 -> 2
     focus: #produtos/0/1/0/0 -> #prod-kit/1/0/1/1/0
     moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4079,7 +4079,7 @@
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50%
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.394087, 0, 0, 1, 0, 0)
+    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.391552, 0, 0, 1, 0, 0)
     moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -4179,10 +4179,10 @@
     moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - tap cintos
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
-    page at: 1866 -> 1078
+    page at: 1854 -> 1078
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> Conjunto 2 Cintos (Aka + Ao), prod-cintos
-    product box: 784 -> 667
-    product at: -85 -> 703
+    product box: 784 -> 640
+    product at: -73 -> 703
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> Conjunto 2 Cintos (Aka + Ao)
     tile words: FECHAR → + none + none + none -> ABRIR → + none + none + none
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.86, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
@@ -4190,7 +4190,7 @@
     focus: #prod-kit/1/0/1/0/0 -> #produtos/0/1/1/0
 - after 900 ms
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.394087, 0, 0, 1, 0, 0) -> matrix(0.233434, 0, 0, 1, 0, 0)
+    progress: matrix(0.391552, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
 - small picture 2
     page at: 1078 -> 1854
     product at: 703 -> -73
@@ -4216,7 +4216,7 @@
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> 20250913_1801521-1600.webp "Cinto vermelho Shomen com etiqueta bordada" to 20250913_1801521.jpg, opacity 0.86, at 50% 50%
-    progress: matrix(0.233434, 0, 0, 1, 0, 0) -> matrix(0.401473, 0, 0, 1, 0, 0)
+    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.403834, 0, 0, 1, 0, 0)
     moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -4326,10 +4326,10 @@
     focus: #prod-cintos/1/0/1/0/0 -> #produtos/0/1/2/0
 - after 900 ms
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.401473, 0, 0, 1, 0, 0) -> matrix(0.233434, 0, 0, 1, 0, 0)
+    progress: matrix(0.403834, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
 - small picture 2
-    page at: 1078 -> 1845
-    product at: 703 -> -64
+    page at: 1078 -> 1854
+    product at: 703 -> -73
     chosen small picture: 1 -> 2
     focus: #produtos/0/1/2/0 -> #prod-corta-vento/1/0/1/1/0
     moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4352,7 +4352,7 @@
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> img_5363-1600.webp "Pormenor do logótipo Shomen a vermelho no peito do corta-vento" to img_5363.jpg, opacity 0.86, at 50% 50%
-    progress: matrix(0.233434, 0, 0, 1, 0, 0) -> matrix(0.399524, 0, 0, 1, 0, 0)
+    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.403834, 0, 0, 1, 0, 0)
     moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -4452,9 +4452,9 @@
     moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - tap tshirt
     address: 2 index.html#p-corta-vento -> 2 index.html#p-tshirt
-    page at: 1845 -> 1078
+    page at: 1854 -> 1078
     product: Corta Vento Colapsável, prod-corta-vento -> T-Shirt Técnica Preta, prod-tshirt
-    product at: -64 -> 703
+    product at: -73 -> 703
     open tiles: Corta Vento Colapsável -> T-Shirt Técnica Preta
     tile words: none + none + FECHAR → + none -> none + none + ABRIR → + none
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 0.86, at 50% 10% -> img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10%
@@ -4462,10 +4462,10 @@
     focus: #prod-corta-vento/1/0/1/0/0 -> #produtos/0/1/3/0
 - after 900 ms
     tile words: none + none + ABRIR → + none -> none + none + none + FECHAR →
-    progress: matrix(0.399524, 0, 0, 1, 0, 0) -> matrix(0.233434, 0, 0, 1, 0, 0)
+    progress: matrix(0.403834, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
 - small picture 2
-    page at: 1078 -> 1868
-    product at: 703 -> -87
+    page at: 1078 -> 1854
+    product at: 703 -> -73
     chosen small picture: 1 -> 2
     focus: #produtos/0/1/3/0 -> #prod-tshirt/1/0/1/1/0
     moves #prod-tshirt/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4488,7 +4488,7 @@
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
     picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> img_5300-1600.webp "Atleta de frente com a t-shirt técnica preta Shomen" to img_5300.jpg, opacity 0.86, at 50% 50%
-    progress: matrix(0.233434, 0, 0, 1, 0, 0) -> matrix(0.404504, 0, 0, 1, 0, 0)
+    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.403834, 0, 0, 1, 0, 0)
     moves #prod-tshirt/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -4537,10 +4537,10 @@
 - ready
     scroll: to 1507, smooth
     address: 2 index.html#p-kit
-    page at: 2157
+    page at: 2103
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1769
-    product at: -281
+    product box: 1715
+    product at: -227
     bar at: 0
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
     tile words: FECHAR → + none + none + none
@@ -4552,22 +4552,22 @@
     menu: -, MENU
     section: Produtos
     dot: none
-    progress: matrix(0.304704, 0, 0, 1, 0, 0)
+    progress: matrix(0.299359, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
     focus: #galeria/0/0/1
-- in the product: 54 by 81, 54 by 78
-- in the gallery: 145 by 218, 145 by 210, 145 by 97, 145 by 193
+- in the product: 54 by 54
+- in the gallery: 145 by 145
 
 ## 390 pictures: the small ones and the gallery, how large
 - ready
     scroll: to 1525, smooth
     address: 2 index.html#p-kit
-    page at: 2079
+    page at: 2025
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1730
-    product at: -266
+    product box: 1676
+    product at: -212
     bar at: 0
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
     tile words: FECHAR → + none + none + none
@@ -4579,21 +4579,21 @@
     menu: -, MENU
     section: Produtos
     dot: none
-    progress: matrix(0.311928, 0, 0, 1, 0, 0)
+    progress: matrix(0.306308, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
     focus: #galeria/0/0/1
-- in the product: 54 by 81, 54 by 78
-- in the gallery: 160 by 240, 160 by 232, 160 by 107, 160 by 213
+- in the product: 54 by 54
+- in the gallery: 160 by 160
 
 ## 768 pictures: the small ones and the gallery, how large
 - ready
     address: 2 index.html#p-kit
-    page at: 2157
+    page at: 2130
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1703
-    product at: -480
+    product box: 1676
+    product at: -453
     bar at: 0
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
     tile words: FECHAR → + none + none + none
@@ -4605,21 +4605,21 @@
     menu: shows, behind the page, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.403178, 0, 0, 1, 0, 0)
+    progress: matrix(0.40015, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
     focus: #galeria/0/0/1
-- in the product: 54 by 81, 54 by 78
-- in the gallery: 168 by 252, 168 by 244, 168 by 112, 168 by 224
+- in the product: 54 by 54
+- in the gallery: 168 by 168
 
 ## 1440 pictures: the small ones and the gallery, how large
 - ready
     address: 2 index.html#p-kit
-    page at: 1939
+    page at: 1912
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
     product box: 784
-    product at: -158
+    product at: -131
     bar at: 0
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
     tile words: FECHAR → + none + none + none
@@ -4631,13 +4631,13 @@
     menu: shows, behind the page, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.409504, 0, 0, 1, 0, 0)
+    progress: matrix(0.403801, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
     focus: #galeria/0/0/1
-- in the product: 54 by 81, 54 by 78
-- in the gallery: 154 by 231, 154 by 224, 154 by 232, 154 by 103, 154 by 206
+- in the product: 54 by 54
+- in the gallery: 154 by 154
 
 ## 390 pictures: how one goes and the next comes
 - ready
@@ -4645,7 +4645,7 @@
     address: 2 index.html#p-kit
     page at: 1525
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1730
+    product box: 1676
     product at: 288
     bar at: 0
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
@@ -4664,8 +4664,8 @@
     lit panels: #produtos/0/1/0 + #prod-kit
     focus: #produtos/0/1/0/0
 - small picture 2
-    page at: 1525 -> 1917
-    product at: 288 -> -104
+    page at: 1525 -> 1905
+    product at: 288 -> -92
     chosen small picture: 1 -> 2
     focus: #produtos/0/1/0/0 -> #prod-kit/1/0/1/1/0
     moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4686,7 +4686,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 100 ms
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.14, at 50% 50%
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.287622, 0, 0, 1, 0, 0)
+    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.288156, 0, 0, 1, 0, 0)
 - 100 ms more
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.14, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.02, at 50% 50%
     moves #prod-kit/1/0/0/0/0 opacity 294.63456720902985ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4728,10 +4728,10 @@
 - the next product
     scroll: to 1525, smooth
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
-    page at: 1917 -> 1525
+    page at: 1905 -> 1525
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> Conjunto 2 Cintos (Aka + Ao), prod-cintos
-    product box: 1730 -> 1120
-    product at: -104 -> 288
+    product box: 1676 -> 1066
+    product at: -92 -> 288
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> Conjunto 2 Cintos (Aka + Ao)
     tile words: FECHAR → + none + none + none -> ABRIR → + none + none + none
     picture: img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
@@ -4750,7 +4750,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.287622, 0, 0, 1, 0, 0) -> matrix(0.251858, 0, 0, 1, 0, 0)
+    progress: matrix(0.288156, 0, 0, 1, 0, 0) -> matrix(0.254124, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -4759,7 +4759,7 @@
     scroll: to 1525, smooth
     address: 2 index.html#p-cintos -> 2 index.html#p-kit
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1120 -> 1730
+    product box: 1066 -> 1676
     open tiles: Conjunto 2 Cintos (Aka + Ao) -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
     tile words: none + FECHAR → + none + none -> none + ABRIR → + none + none
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 1.00, at 50% 50%
@@ -4778,7 +4778,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: none + ABRIR → + none + none -> FECHAR → + none + none + none
-    progress: matrix(0.251858, 0, 0, 1, 0, 0) -> matrix(0.228807, 0, 0, 1, 0, 0)
+    progress: matrix(0.254124, 0, 0, 1, 0, 0) -> matrix(0.230676, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -4808,8 +4808,8 @@
     lit panels: #produtos/0/1/0 + #prod-kit
     focus: #produtos/0/1/0/0
 - small picture 2
-    page at: 1078 -> 1866
-    product at: 703 -> -85
+    page at: 1078 -> 1854
+    product at: 703 -> -73
     chosen small picture: 1 -> 2
     focus: #produtos/0/1/0/0 -> #prod-kit/1/0/1/1/0
     moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4832,7 +4832,7 @@
     moves body/3/5 fxBurst 500ms linear
 - after 100 ms
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.14, at 50% 50%
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.394087, 0, 0, 1, 0, 0)
+    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.391552, 0, 0, 1, 0, 0)
 - 100 ms more
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.14, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.02, at 50% 50%
     moves #prod-kit/1/0/0/0/0 opacity 294.63456720902985ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4875,10 +4875,10 @@
     moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - the next product
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
-    page at: 1866 -> 1078
+    page at: 1854 -> 1078
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> Conjunto 2 Cintos (Aka + Ao), prod-cintos
-    product box: 784 -> 667
-    product at: -85 -> 703
+    product box: 784 -> 640
+    product at: -73 -> 703
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> Conjunto 2 Cintos (Aka + Ao)
     tile words: FECHAR → + none + none + none -> ABRIR → + none + none + none
     picture: img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
@@ -4902,7 +4902,7 @@
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.394087, 0, 0, 1, 0, 0) -> matrix(0.233434, 0, 0, 1, 0, 0)
+    progress: matrix(0.391552, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -4912,7 +4912,7 @@
 - back to the first: its picture stayed
     address: 2 index.html#p-cintos -> 2 index.html#p-kit
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 667 -> 784
+    product box: 640 -> 784
     open tiles: Conjunto 2 Cintos (Aka + Ao) -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
     tile words: none + FECHAR → + none + none -> none + ABRIR → + none + none
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 1.00, at 50% 50%
@@ -4930,7 +4930,7 @@
     moves #produtos/0/1/1/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
     tile words: none + ABRIR → + none + none -> FECHAR → + none + none + none
-    progress: matrix(0.233434, 0, 0, 1, 0, 0) -> matrix(0.227666, 0, 0, 1, 0, 0)
+    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.227666, 0, 0, 1, 0, 0)
 
 ## 390 pictures: keys
 - ready
@@ -4938,7 +4938,7 @@
     address: 2 index.html#p-kit
     page at: 1525
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1730
+    product box: 1676
     product at: 288
     bar at: 0
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
@@ -4957,7 +4957,7 @@
     lit panels: #produtos/0/1/0 + #prod-kit
     focus: #produtos/0/1/0/0
 - ArrowRight
-    product at: 288 -> -106
+    product at: 288 -> -92
     chosen small picture: 1 -> 2
     focus: #produtos/0/1/0/0 -> #prod-kit/1/0/1/1/0 (ring)
     moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -5122,7 +5122,7 @@
     lit panels: #produtos/0/1/0 + #prod-kit
     focus: #produtos/0/1/0/0
 - ArrowRight
-    product at: 703 -> -87
+    product at: 703 -> -73
     chosen small picture: 1 -> 2
     focus: #produtos/0/1/0/0 -> #prod-kit/1/0/1/1/0 (ring)
     moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -5273,7 +5273,7 @@
     address: 2 index.html#p-kit
     page at: 1525
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1730
+    product box: 1676
     product at: 288
     bar at: 0
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
@@ -5292,8 +5292,8 @@
     lit panels: #produtos/0/1/0 + #prod-kit
     focus: #produtos/0/1/0/0
 - Ver galeria completa
-    page at: 1525 -> 2079
-    product at: 288 -> -266
+    page at: 1525 -> 2025
+    product at: 288 -> -212
     gallery: - -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), 18 pictures, at 0
     page scrolls: visible -> hidden
     focus: #produtos/0/1/0/0 -> #galeria/0/0/1
@@ -5304,7 +5304,7 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.311928, 0, 0, 1, 0, 0)
+    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.306308, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -5391,8 +5391,8 @@
     lit panels: #produtos/0/1/0 + #prod-kit
     focus: #produtos/0/1/0/0
 - Ver galeria completa
-    page at: 1078 -> 1939
-    product at: 703 -> -158
+    page at: 1078 -> 1912
+    product at: 703 -> -131
     gallery: - -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), 18 pictures, at 0
     page scrolls: visible -> hidden
     menu: shows, no button -> shows, behind the page, no button
@@ -5406,7 +5406,7 @@
     moves body/3/4 fxBurst 500ms linear
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.409504, 0, 0, 1, 0, 0)
+    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.403801, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -5481,10 +5481,10 @@
 ## 1440 gallery: a mouse goes down inside and up beside it
 - ready
     address: 2 index.html#p-kit
-    page at: 1939
+    page at: 1912
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
     product box: 784
-    product at: -158
+    product at: -131
     bar at: 0
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
     tile words: FECHAR → + none + none + none
@@ -5496,7 +5496,7 @@
     menu: shows, behind the page, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.409504, 0, 0, 1, 0, 0)
+    progress: matrix(0.403801, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -5511,7 +5511,7 @@
     address: 2 index.html#p-kit
     page at: 1525
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1730
+    product box: 1676
     product at: 288
     bar at: 0
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
@@ -5530,8 +5530,8 @@
     lit panels: #produtos/0/1/0 + #prod-kit
     focus: #produtos/0/1/0/0
 - Enter
-    page at: 1525 -> 2079
-    product at: 288 -> -266
+    page at: 1525 -> 2025
+    product at: 288 -> -212
     gallery: - -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), 18 pictures, at 0
     page scrolls: visible -> hidden
     focus: #produtos/0/1/0/0 -> #galeria/0/0/1 (ring)
@@ -5548,7 +5548,7 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.311928, 0, 0, 1, 0, 0)
+    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.306308, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -5614,8 +5614,8 @@
     lit panels: #produtos/0/1/0 + #prod-kit
     focus: #produtos/0/1/0/0
 - Enter
-    page at: 1078 -> 1939
-    product at: 703 -> -158
+    page at: 1078 -> 1912
+    product at: 703 -> -131
     gallery: - -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), 18 pictures, at 0
     page scrolls: visible -> hidden
     menu: shows, no button -> shows, behind the page, no button
@@ -5635,7 +5635,7 @@
     moves body/3/4 fxBurst 500ms linear
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.409504, 0, 0, 1, 0, 0)
+    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.403801, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -6282,7 +6282,7 @@
     address: 2 index.html#p-kit
     page at: 1525
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1730
+    product box: 1676
     product at: 288
     bar at: 0
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
@@ -6310,7 +6310,7 @@
     moves #nav-menu/0/2/0 rise 500ms after 140ms linear
     moves #nav-menu/0/3/0 rise 500ms after 210.00000000000003ms linear
 - after 900 ms
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.228807, 0, 0, 1, 0, 0)
+    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.230676, 0, 0, 1, 0, 0)
 - Escape
     page scrolls: hidden -> visible
     menu: shows, FECHAR -> -, MENU
@@ -6615,7 +6615,7 @@
     address: 2 index.html#p-kit
     page at: 1507
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1769
+    product box: 1715
     product at: 369
     bar at: 0
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
@@ -6713,7 +6713,7 @@
     address: 2 index.html#p-kit
     page at: 1525
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1730
+    product box: 1676
     product at: 288
     bar at: 0
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
@@ -6749,18 +6749,18 @@
 - 375 by 667: 724 high, title 48 px, all there, the buttons are on the first screen
 - 390 by 664: 657 high, title 48 px, all there, the buttons are on the first screen
 - 390 by 844: 776 high, title 48 px, all there, the buttons are on the first screen
-- 568 by 320: 540 high, title 51 px, all there, the buttons come after a scroll
-- 844 by 390: 547 high, title 76 px, all there, the buttons come after a scroll
+- 568 by 320: 390 high, title 34 px, all there, the buttons come after a scroll
+- 844 by 390: 425 high, title 45 px, all there, the buttons are on the first screen
 
 ## 1440 hero: its buttons and numbers are there on each screen
-- 1024 by 600: 552 high, title 92 px, all there, the buttons are on the first screen
-- 1280 by 600: 612 high, title 115 px, all there, the buttons come after a scroll
-- 1366 by 625: 766 high, title 123 px, all there, the buttons come after a scroll
-- 1366 by 657: 766 high, title 123 px, all there, the buttons come after a scroll
-- 1440 by 789: 794 high, title 130 px, all there, the buttons come after a scroll
+- 1024 by 600: 539 high, title 92 px, all there, the buttons are on the first screen
+- 1280 by 600: 559 high, title 98 px, all there, the buttons are on the first screen
+- 1366 by 625: 584 high, title 106 px, all there, the buttons are on the first screen
+- 1366 by 657: 616 high, title 117 px, all there, the buttons are on the first screen
+- 1440 by 789: 748 high, title 119 px, all there, the buttons are on the first screen
 - 1440 by 900: 828 high, title 130 px, all there, the buttons are on the first screen
-- 1536 by 730: 975 high, title 138 px, all there, the buttons come after a scroll
-- 1920 by 950: 984 high, title 140 px, all there, the buttons come after a scroll
+- 1536 by 730: 672 high, title 117 px, all there, the buttons are on the first screen
+- 1920 by 950: 874 high, title 132 px, all there, the buttons are on the first screen
 - 1920 by 1080: 984 high, title 140 px, all there, the buttons are on the first screen
 
 ## 390 turn: a phone that is turned keeps its place
@@ -6860,9 +6860,9 @@
     lit panels: -
     focus: nothing
 - tap cintos
-    scroll: to 1251, smooth
+    scroll: to 1129, smooth
     address: 2 index.html -> 2 index.html#p-cintos
-    page at: 0 -> 1251
+    page at: 0 -> 1129
     product: - -> Conjunto 2 Cintos (Aka + Ao), prod-cintos
     product at: - -> 88
     open tiles: - -> Conjunto 2 Cintos (Aka + Ao)
@@ -6874,10 +6874,10 @@
     picture: none -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
     chosen small picture: none -> 1
 - after 900 ms
-    product box: 0 -> 600
+    product box: 0 -> 546
     tile words: none + none + none + none -> none + FECHAR → + none + none
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.324261, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.302114, 0, 0, 1, 0, 0)
 
 ## 390 products: Escape far down in one
 - ready
@@ -6885,7 +6885,7 @@
     address: 2 index.html#p-kit
     page at: 1525
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1730
+    product box: 1676
     product at: 288
     bar at: 0
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
@@ -6914,11 +6914,11 @@
     focus: #produtos/0/1/0/0 -> #produtos/0/1/0/0 (ring)
 - after 900 ms
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> -
-    product box: 1730 -> 0
+    product box: 1676 -> 0
     product at: 878 -> -
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.140285, 0, 0, 1, 0, 0)
+    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.141431, 0, 0, 1, 0, 0)
     lit panels: #prod-kit -> -
 - the tile is in sight
 
@@ -6968,7 +6968,7 @@
     address: 2 index.html#p-kit
     page at: 1725
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1730
+    product box: 1676
     product at: 88
     bar at: 0
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
@@ -6981,7 +6981,7 @@
     menu: -, MENU
     section: Produtos
     dot: none
-    progress: matrix(0.258815, 0, 0, 1, 0, 0)
+    progress: matrix(0.260929, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 16
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -7032,7 +7032,7 @@
     address: 2 index.html#p-kit
     page at: 1525
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1730
+    product box: 1676
     product at: 288
     bar at: 0
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
@@ -7091,7 +7091,7 @@
     address: 3 index.html#p-cintos
     page at: 1525
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos
-    product box: 1120
+    product box: 1066
     product at: 288
     bar at: 0
     open tiles: Conjunto 2 Cintos (Aka + Ao)
@@ -7115,7 +7115,7 @@
     address: 3 index.html#p-cintos -> 3 index.html#p-corta-vento
     page at: 1525 -> 1725
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> Corta Vento Colapsável, prod-corta-vento
-    product box: 1120 -> 994
+    product box: 1066 -> 985
     product at: 288 -> 88
     open tiles: Conjunto 2 Cintos (Aka + Ao) -> Corta Vento Colapsável
     tile words: none + FECHAR → + none + none -> none + ABRIR → + none + none
@@ -7124,13 +7124,13 @@
     focus: #produtos/0/1/1/0 -> #produtos/0/1/2/0
 - after 900 ms
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.290943, 0, 0, 1, 0, 0)
+    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.291385, 0, 0, 1, 0, 0)
 - Back: text/plain /robots.txt
 - Forward: text/html /index.html#p-corta-vento
 - the page is
     address: 3 index.html#p-corta-vento
     product: Corta Vento Colapsável, prod-corta-vento
-    product box: 994
+    product box: 985
     open tiles: Corta Vento Colapsável
     tile words: none + none + none + none
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10%
@@ -7148,7 +7148,7 @@
 - the page is
     address: 3 index.html#p-corta-vento
     product: Corta Vento Colapsável, prod-corta-vento
-    product box: 994
+    product box: 985
     open tiles: Corta Vento Colapsável
     tile words: none + none + none + none
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10%
@@ -7166,7 +7166,7 @@
     scroll: #produtos/0/1/2/0 into view {"block":"center","behavior":"smooth"}
     address: 3 index.html#p-corta-vento -> 3 index.html
     product: Corta Vento Colapsável, prod-corta-vento -> -
-    product box: 994 -> 0
+    product box: 985 -> 0
     open tiles: Corta Vento Colapsável -> -
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
@@ -7180,7 +7180,7 @@
     address: 3 index.html#p-cintos
     page at: 1078
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos
-    product box: 667
+    product box: 640
     product at: 703
     bar at: 0
     open tiles: Conjunto 2 Cintos (Aka + Ao)
@@ -7209,13 +7209,13 @@
     focus: #produtos/0/1/1/0 -> #produtos/0/1/2/0
 - after 900 ms
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.233434, 0, 0, 1, 0, 0)
+    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
 - Back: text/plain /robots.txt
 - Forward: text/html /index.html#p-corta-vento
 - the page is
     address: 3 index.html#p-corta-vento
     product: Corta Vento Colapsável, prod-corta-vento
-    product box: 667
+    product box: 640
     open tiles: Corta Vento Colapsável
     tile words: none + none + none + none
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10%
@@ -7233,7 +7233,7 @@
 - the page is
     address: 3 index.html#p-corta-vento
     product: Corta Vento Colapsável, prod-corta-vento
-    product box: 667
+    product box: 640
     open tiles: Corta Vento Colapsável
     tile words: none + none + none + none
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10%
@@ -7251,7 +7251,7 @@
     scroll: #produtos/0/1/2/0 into view {"block":"center","behavior":"smooth"}
     address: 3 index.html#p-corta-vento -> 3 index.html
     product: Corta Vento Colapsável, prod-corta-vento -> -
-    product box: 667 -> 0
+    product box: 640 -> 0
     open tiles: Corta Vento Colapsável -> -
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
@@ -7267,7 +7267,7 @@
     address: 2 index.html#p-kit
     page at: 1525
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1730
+    product box: 1676
     product at: 288
     bar at: 0
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
@@ -7287,19 +7287,19 @@
     focus: #produtos/0/1/0/0
 - Conhecer os atletas
     address: 2 index.html#p-kit -> 3 index.html#atletas
-    page at: 1525 -> 4491
-    product at: 288 -> -2678
+    page at: 1525 -> 4437
+    product at: 288 -> -2624
     section: Produtos -> Atletas
     focus: #produtos/0/1/0/0 -> nothing
 - after 900 ms
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.673818, 0, 0, 1, 0, 0)
+    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.671154, 0, 0, 1, 0, 0)
 - Back
     address: 3 index.html#atletas -> 3 index.html#p-kit
-    page at: 4491 -> 75
-    product at: -2678 -> 1738
+    page at: 4437 -> 75
+    product at: -2624 -> 1738
     section: Atletas -> Início
 - after 900 ms
-    progress: matrix(0.673818, 0, 0, 1, 0, 0) -> matrix(0.0112528, 0, 0, 1, 0, 0)
+    progress: matrix(0.671154, 0, 0, 1, 0, 0) -> matrix(0.0113447, 0, 0, 1, 0, 0)
 
 ## 1440 address: a link inside the page, then Back
 - ready
@@ -7375,7 +7375,7 @@
     picture: none -> img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10%
     chosen small picture: none -> 1
 - after 900 ms
-    product box: 0 -> 1073
+    product box: 0 -> 1046
     tile words: none + none + none + none -> none + none + none + FECHAR →
     section: Início -> Produtos
     progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
@@ -7383,7 +7383,7 @@
     scroll: to 1725, instant
     address: 3 index.html#p-tshirt -> 4 index.html#p-kit
     product: T-Shirt Técnica Preta, prod-tshirt -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1073 -> 1730
+    product box: 1046 -> 1676
     open tiles: T-Shirt Técnica Preta -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
     tile words: none + none + none + FECHAR → -> none + none + none + ABRIR →
     picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
@@ -7391,25 +7391,25 @@
     focus: #prod-tshirt (ring) -> #prod-kit (ring)
 - after 900 ms
     tile words: none + none + none + ABRIR → -> FECHAR → + none + none + none
-    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.258815, 0, 0, 1, 0, 0)
+    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.260929, 0, 0, 1, 0, 0)
 - #p-nada
     address: 4 index.html#p-kit -> 5 index.html
 - after 900 ms
 - #atletas
     address: 5 index.html -> 6 index.html#atletas
-    page at: 1725 -> 4491
-    product at: 88 -> -2678
+    page at: 1725 -> 4437
+    product at: 88 -> -2624
     section: Produtos -> Atletas
     focus: #prod-kit (ring) -> nothing
 - after 900 ms
-    progress: matrix(0.258815, 0, 0, 1, 0, 0) -> matrix(0.673818, 0, 0, 1, 0, 0)
+    progress: matrix(0.260929, 0, 0, 1, 0, 0) -> matrix(0.671154, 0, 0, 1, 0, 0)
 - Back
     address: 6 index.html#atletas -> 6 index.html
-    page at: 4491 -> 1725
-    product at: -2678 -> 88
+    page at: 4437 -> 1725
+    product at: -2624 -> 88
     section: Atletas -> Produtos
 - after 900 ms
-    progress: matrix(0.673818, 0, 0, 1, 0, 0) -> matrix(0.258815, 0, 0, 1, 0, 0)
+    progress: matrix(0.671154, 0, 0, 1, 0, 0) -> matrix(0.260929, 0, 0, 1, 0, 0)
 
 ## 1440 address: written while the page is open
 - ready
@@ -7444,7 +7444,7 @@
     picture: none -> img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10%
     chosen small picture: none -> 1
 - after 900 ms
-    product box: 0 -> 667
+    product box: 0 -> 640
     tile words: none + none + none + none -> none + none + none + FECHAR →
     section: Início -> Produtos
     progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.428499, 0, 0, 1, 0, 0)
@@ -7452,7 +7452,7 @@
     scroll: to 1693, instant
     address: 3 index.html#p-tshirt -> 4 index.html#p-kit
     product: T-Shirt Técnica Preta, prod-tshirt -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 667 -> 784
+    product box: 640 -> 784
     open tiles: T-Shirt Técnica Preta -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
     tile words: none + none + none + FECHAR → -> none + none + none + ABRIR →
     picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
@@ -7489,7 +7489,7 @@
     address: 2 index.html#p-kit
     page at: 1725
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 1730
+    product box: 1676
     product at: 88
     bar at: 0
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
@@ -7508,7 +7508,7 @@
     lit panels: #produtos/0/1/0 + #prod-kit
     focus: #prod-kit (ring)
 - after 900 ms
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.258815, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.260929, 0, 0, 1, 0, 0)
     still to come: 19 -> 16
 - Escape
     scroll: #produtos/0/1/0/0 into view {"block":"center","behavior":"smooth"}
@@ -7520,12 +7520,12 @@
     focus: #prod-kit (ring) -> #produtos/0/1/0/0 (ring)
 - after 900 ms
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> -
-    product box: 1730 -> 0
+    product box: 1676 -> 0
     product at: 864 -> -
     tile words: none + none + none + none -> ABRIR → + none + none + none
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.258815, 0, 0, 1, 0, 0) -> matrix(0.142386, 0, 0, 1, 0, 0)
+    progress: matrix(0.260929, 0, 0, 1, 0, 0) -> matrix(0.143549, 0, 0, 1, 0, 0)
     still to come: 16 -> 13
     lit panels: #prod-kit -> -
 
@@ -7582,7 +7582,7 @@
     address: 2 index.html#p-cintos
     page at: 1725
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos
-    product box: 1120
+    product box: 1066
     product at: 88
     bar at: 0
     open tiles: Conjunto 2 Cintos (Aka + Ao)
@@ -7601,7 +7601,7 @@
     lit panels: #produtos/0/1/1 + #prod-cintos
     focus: #prod-cintos (ring)
 - after 900 ms
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.284889, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.287452, 0, 0, 1, 0, 0)
     still to come: 19 -> 16
 - Escape
     scroll: #produtos/0/1/1/0 into view {"block":"center","behavior":"smooth"}
@@ -7613,12 +7613,12 @@
     focus: #prod-cintos (ring) -> #produtos/0/1/1/0 (ring)
 - after 900 ms
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> -
-    product box: 1120 -> 0
+    product box: 1066 -> 0
     product at: 864 -> -
     tile words: none + none + none + none -> none + ABRIR → + none + none
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.284889, 0, 0, 1, 0, 0) -> matrix(0.15673, 0, 0, 1, 0, 0)
+    progress: matrix(0.287452, 0, 0, 1, 0, 0) -> matrix(0.15814, 0, 0, 1, 0, 0)
     still to come: 16 -> 13
     lit panels: #prod-cintos -> -
 
@@ -7628,7 +7628,7 @@
     address: 2 index.html#p-corta-vento
     page at: 1725
     product: Corta Vento Colapsável, prod-corta-vento
-    product box: 994
+    product box: 985
     product at: 88
     bar at: 0
     open tiles: Corta Vento Colapsável
@@ -7648,7 +7648,7 @@
     focus: #prod-corta-vento (ring)
 - after 900 ms
     tile words: none + none + none + none -> none + none + FECHAR → + none
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.290943, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.291385, 0, 0, 1, 0, 0)
     still to come: 19 -> 16
 - Escape
     address: 2 index.html#p-corta-vento -> 2 index.html
@@ -7660,11 +7660,11 @@
     focus: #prod-corta-vento (ring) -> #produtos/0/1/2/0 (ring)
 - after 900 ms
     product: Corta Vento Colapsável, prod-corta-vento -> -
-    product box: 994 -> 0
+    product box: 985 -> 0
     product at: 601 -> -
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.290943, 0, 0, 1, 0, 0) -> matrix(0.204419, 0, 0, 1, 0, 0)
+    progress: matrix(0.291385, 0, 0, 1, 0, 0) -> matrix(0.20473, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04 -> 04 + 04 + 2025 + 01
     still to come: 16 -> 14
     lit panels: #prod-corta-vento -> -
@@ -7675,7 +7675,7 @@
     address: 2 index.html#p-tshirt
     page at: 1725
     product: T-Shirt Técnica Preta, prod-tshirt
-    product box: 1073
+    product box: 1046
     product at: 88
     bar at: 0
     open tiles: T-Shirt Técnica Preta
@@ -7695,7 +7695,7 @@
     focus: #prod-tshirt (ring)
 - after 900 ms
     tile words: none + none + none + none -> none + none + none + FECHAR →
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.287165, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.288462, 0, 0, 1, 0, 0)
     still to come: 19 -> 16
 - Escape
     address: 2 index.html#p-tshirt -> 2 index.html
@@ -7707,11 +7707,11 @@
     focus: #prod-tshirt (ring) -> #produtos/0/1/3/0 (ring)
 - after 900 ms
     product: T-Shirt Técnica Preta, prod-tshirt -> -
-    product box: 1073 -> 0
+    product box: 1046 -> 0
     product at: 601 -> -
     picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.287165, 0, 0, 1, 0, 0) -> matrix(0.201765, 0, 0, 1, 0, 0)
+    progress: matrix(0.288462, 0, 0, 1, 0, 0) -> matrix(0.202676, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04 -> 04 + 04 + 2025 + 01
     still to come: 16 -> 14
     lit panels: #prod-tshirt -> -
@@ -7747,10 +7747,10 @@
 ## 1440 links: each one of the page
 - ready
     address: 2 index.html#p-kit
-    page at: 1939
+    page at: 1912
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
     product box: 784
-    product at: -158
+    product at: -131
     bar at: 0
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
     tile words: FECHAR → + none + none + none
@@ -7762,7 +7762,7 @@
     menu: shows, behind the page, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.409504, 0, 0, 1, 0, 0)
+    progress: matrix(0.403801, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -8150,7 +8150,7 @@
     address: 2 index.html -> 2 index.html#p-kit
     page at: 0 -> 1525
     product: - -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 0 -> 1730
+    product box: 0 -> 1676
     product at: - -> 288
     open tiles: - -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
     tile words: none + none + none + none -> FECHAR → + none + none + none
@@ -8160,24 +8160,24 @@
     picture: none -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
     chosen small picture: none -> 1
 - after 900 ms
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.228807, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.230676, 0, 0, 1, 0, 0)
 - small picture 3
-    page at: 1525 -> 1919
-    product at: 288 -> -106
+    page at: 1525 -> 1905
+    product at: 288 -> -92
     chosen small picture: 1 -> 3
     focus: #produtos/0/1/0/0 -> #prod-kit/1/0/1/2/0
     moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 1.00, at 50% 50%
-    progress: matrix(0.228807, 0, 0, 1, 0, 0) -> matrix(0.287922, 0, 0, 1, 0, 0)
+    progress: matrix(0.230676, 0, 0, 1, 0, 0) -> matrix(0.288156, 0, 0, 1, 0, 0)
     moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - the next product
     scroll: to 1525, auto
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
-    page at: 1919 -> 1525
+    page at: 1905 -> 1525
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> Conjunto 2 Cintos (Aka + Ao), prod-cintos
-    product box: 1730 -> 1120
-    product at: -106 -> 288
+    product box: 1676 -> 1066
+    product at: -92 -> 288
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> Conjunto 2 Cintos (Aka + Ao)
     tile words: FECHAR → + none + none + none -> none + FECHAR → + none + none
     picture: img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 1.00, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
@@ -8185,13 +8185,13 @@
     lit panels: #produtos/0/1/0 + #prod-kit -> #produtos/0/1/1 + #prod-cintos
     focus: #prod-kit/1/0/1/2/0 -> #produtos/0/1/1/0
 - after 900 ms
-    progress: matrix(0.287922, 0, 0, 1, 0, 0) -> matrix(0.251858, 0, 0, 1, 0, 0)
+    progress: matrix(0.288156, 0, 0, 1, 0, 0) -> matrix(0.254124, 0, 0, 1, 0, 0)
 - Fechar
     scroll: #produtos/0/1/1/0 into view {"block":"center","behavior":"auto"}
     address: 2 index.html#p-cintos -> 2 index.html
     page at: 1525 -> 935
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> -
-    product box: 1120 -> 0
+    product box: 1066 -> 0
     product at: 288 -> -
     open tiles: Conjunto 2 Cintos (Aka + Ao) -> -
     tile words: none + FECHAR → + none + none -> none + none + none + none
@@ -8199,13 +8199,13 @@
     chosen small picture: 1 -> none
     lit panels: #produtos/0/1/1 + #prod-cintos -> -
 - after 900 ms
-    progress: matrix(0.251858, 0, 0, 1, 0, 0) -> matrix(0.189463, 0, 0, 1, 0, 0)
+    progress: matrix(0.254124, 0, 0, 1, 0, 0) -> matrix(0.189463, 0, 0, 1, 0, 0)
 - tap kit
     scroll: to 1525, auto
     address: 2 index.html -> 2 index.html#p-kit
     page at: 935 -> 1525
     product: - -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
-    product box: 0 -> 1730
+    product box: 0 -> 1676
     product at: - -> 288
     open tiles: - -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça)
     tile words: none + none + none + none -> FECHAR → + none + none + none
@@ -8214,15 +8214,15 @@
     picture: none -> img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 1.00, at 50% 50%
     chosen small picture: none -> 3
 - after 900 ms
-    progress: matrix(0.189463, 0, 0, 1, 0, 0) -> matrix(0.228807, 0, 0, 1, 0, 0)
+    progress: matrix(0.189463, 0, 0, 1, 0, 0) -> matrix(0.230676, 0, 0, 1, 0, 0)
 - Ver galeria completa
-    page at: 1525 -> 2079
-    product at: 288 -> -266
+    page at: 1525 -> 2025
+    product at: 288 -> -212
     gallery: - -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), 18 pictures, at 0
     page scrolls: visible -> hidden
     focus: #produtos/0/1/0/0 -> #galeria/0/0/1
 - after 900 ms
-    progress: matrix(0.228807, 0, 0, 1, 0, 0) -> matrix(0.311928, 0, 0, 1, 0, 0)
+    progress: matrix(0.230676, 0, 0, 1, 0, 0) -> matrix(0.306308, 0, 0, 1, 0, 0)
 - Escape
     gallery: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), 18 pictures, at 0 -> -
     page scrolls: hidden -> visible
@@ -8230,10 +8230,10 @@
 - after 900 ms
 - Escape
     address: 2 index.html#p-kit -> 2 index.html
-    page at: 2079 -> 935
+    page at: 2025 -> 935
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> -
-    product box: 1730 -> 0
-    product at: -266 -> -
+    product box: 1676 -> 0
+    product at: -212 -> -
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> -
     tile words: FECHAR → + none + none + none -> ABRIR → + none + none + none
     picture: img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 1.00, at 50% 50% -> none
@@ -8241,7 +8241,7 @@
     lit panels: #produtos/0/1/0 + #prod-kit -> -
     focus: #prod-kit/1/0/2 (ring) -> #produtos/0/1/0/0 (ring)
 - after 900 ms
-    progress: matrix(0.311928, 0, 0, 1, 0, 0) -> matrix(0.189463, 0, 0, 1, 0, 0)
+    progress: matrix(0.306308, 0, 0, 1, 0, 0) -> matrix(0.189463, 0, 0, 1, 0, 0)
 - Ler mais
     page at: 935 -> 1750
     tile words: ABRIR → + none + none + none -> none + none + none + none
@@ -8304,21 +8304,21 @@
 - after 900 ms
     progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.227666, 0, 0, 1, 0, 0)
 - small picture 3
-    page at: 1078 -> 1868
-    product at: 703 -> -87
+    page at: 1078 -> 1854
+    product at: 703 -> -73
     chosen small picture: 1 -> 3
     focus: #produtos/0/1/0/0 -> #prod-kit/1/0/1/2/0
     moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 1.00, at 50% 50%
-    progress: matrix(0.227666, 0, 0, 1, 0, 0) -> matrix(0.394509, 0, 0, 1, 0, 0)
+    progress: matrix(0.227666, 0, 0, 1, 0, 0) -> matrix(0.391552, 0, 0, 1, 0, 0)
     moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - the next product
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
-    page at: 1868 -> 1078
+    page at: 1854 -> 1078
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> Conjunto 2 Cintos (Aka + Ao), prod-cintos
-    product box: 784 -> 667
-    product at: -87 -> 703
+    product box: 784 -> 640
+    product at: -73 -> 703
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> Conjunto 2 Cintos (Aka + Ao)
     tile words: FECHAR → + none + none + none -> none + FECHAR → + none + none
     picture: img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 1.00, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
@@ -8326,12 +8326,12 @@
     lit panels: #produtos/0/1/0 + #prod-kit -> #produtos/0/1/1 + #prod-cintos
     focus: #prod-kit/1/0/1/2/0 -> #produtos/0/1/1/0
 - after 900 ms
-    progress: matrix(0.394509, 0, 0, 1, 0, 0) -> matrix(0.233434, 0, 0, 1, 0, 0)
+    progress: matrix(0.391552, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
 - Fechar
     scroll: #produtos/0/1/1/0 into view {"block":"center","behavior":"auto"}
     address: 2 index.html#p-cintos -> 2 index.html
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> -
-    product box: 667 -> 0
+    product box: 640 -> 0
     product at: 703 -> -
     open tiles: Conjunto 2 Cintos (Aka + Ao) -> -
     tile words: none + FECHAR → + none + none -> none + none + none + none
@@ -8352,14 +8352,14 @@
     chosen small picture: none -> 3
 - after 900 ms
 - Ver galeria completa
-    page at: 1078 -> 1939
-    product at: 703 -> -158
+    page at: 1078 -> 1912
+    product at: 703 -> -131
     gallery: - -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), 18 pictures, at 0
     page scrolls: visible -> hidden
     menu: shows, no button -> shows, behind the page, no button
     focus: #produtos/0/1/0/0 -> #galeria/0/0/1
 - after 900 ms
-    progress: matrix(0.233434, 0, 0, 1, 0, 0) -> matrix(0.409504, 0, 0, 1, 0, 0)
+    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.403801, 0, 0, 1, 0, 0)
 - Escape
     gallery: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), 18 pictures, at 0 -> -
     page scrolls: hidden -> visible
@@ -8368,10 +8368,10 @@
 - after 900 ms
 - Escape
     address: 2 index.html#p-kit -> 2 index.html
-    page at: 1939 -> 1078
+    page at: 1912 -> 1078
     product: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit -> -
     product box: 784 -> 0
-    product at: -158 -> -
+    product at: -131 -> -
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> -
     tile words: FECHAR → + none + none + none -> ABRIR → + none + none + none
     picture: img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 1.00, at 50% 50% -> none
@@ -8379,7 +8379,7 @@
     lit panels: #produtos/0/1/0 + #prod-kit -> -
     focus: #prod-kit/1/0/2 (ring) -> #produtos/0/1/0/0 (ring)
 - after 900 ms
-    progress: matrix(0.409504, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.403801, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
 - Ler mais
     page at: 1078 -> 1742
     tile words: ABRIR → + none + none + none -> none + none + none + none
