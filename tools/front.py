@@ -209,7 +209,7 @@ class Page:
         if self.was:
             self.lines += [f"    {k}: {self.was.get(k, 'none')} -> {now.get(k, 'none')}" for k in dict.fromkeys([*self.was, *now]) if self.was.get(k) != now.get(k) and k not in less]
         else:
-            self.lines += [f"    {k}: {v}" for k, v in now.items()]
+            self.lines += [f"    {k}: {v}" for k, v in now.items() if k not in less]
         if motion:
             self.lines += [f"    moves {m}" for m in moves]
         self.was = now

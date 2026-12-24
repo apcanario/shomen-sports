@@ -409,6 +409,8 @@ async def _(p):
 
 @case("address: Back, forward, again", BOTH, before="/robots.txt")
 async def _(p):
+    # what came into view on the way of a real glide, or before the browser had put the old place back, is chance; "start: ..." tells it
+    chance = ("numbers", "still to come")
     await ready(p, tile(2))
     p.lines.append(f"- the address is {p.page.url}")
     await act(p, "the next product", p.tap(tile(3)), motion=False)
@@ -419,8 +421,8 @@ async def _(p):
         if there == "text/html":
             await p.settle()
             p.was = None
-            await p.tell("the page is", motion=False)
-    await act(p, "close the product", p.tap(close("corta-vento")), motion=False)
+            await p.tell("the page is", motion=False, less=chance)
+    await act(p, "close the product", p.tap(close("corta-vento")), motion=False, less=chance)
     p.lines.append(f"- the address is {p.page.url}")
 
 

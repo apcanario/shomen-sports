@@ -1609,10 +1609,10 @@ return { mount, sync, show };
   /* the way to the product of the address. A page that is loaded again, or that comes with Back, has its place from the browser */
   var came = performance.getEntriesByType('navigation')[0];
   if (deep && !(came && came.type !== 'navigate')) {
-    goToSheet(deep);
-    var at = window.scrollY;
-    /* the fonts can move it: once more, when nobody has scrolled since */
-    document.fonts.ready.then(function () { if (Math.abs(window.scrollY - at) < 2) { goToSheet(deep); } });
+    /* the fonts, which are in this file, move it: after them, and when the visitor has done nothing yet */
+    var busy = false;
+    ['wheel', 'touchstart', 'mousedown', 'keydown'].forEach(function (k) { window.addEventListener(k, function () { busy = true; }, { once: true, passive: true }); });
+    document.fonts.ready.then(function () { if (!busy) { goToSheet(deep); } });
   }
 })();
   </script>

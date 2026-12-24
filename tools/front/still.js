@@ -46,6 +46,15 @@
     else if (at + ms >= end) { seen.delete(a); a.finish(); if (a instanceof CSSAnimation) a.effect.updateTiming({ fill: 'backwards' }); } else { seen.set(a, at + ms); a.currentTime = at + ms; } } }
   // `.tile` has a transition, and the class `js` moves it: if the browser painted before the script ran, that move is seen, else not. It is chance, so it is over here.
   addEventListener('DOMContentLoaded', () => { for (const a of document.getAnimations()) if (a instanceof CSSTransition) a.finish(); });
+  // An observer tells on real time what is in view. It begins when all is loaded, and Back has put the page to its old place: before, the line above would end its motion,
+  // and a link to a product has not yet gone to its place. calm() waits for the first word of each.
+  const Sight = window.IntersectionObserver; let held = [], unheard = 0;
+  window.IntersectionObserver = class extends Sight {
+    constructor(tell, how) { const all = new Set(); super((entries, self) => { for (const e of entries) if (all.delete(e.target)) unheard--; tell(entries, self); }, how); this.all = all; }
+    observe(el) { if (!this.all.has(el)) { this.all.add(el); unheard++; } if (held) held.push(() => this.all.has(el) && super.observe(el)); else super.observe(el); }
+    unobserve(el) { if (this.all.delete(el)) unheard--; super.unobserve(el); }
+  };
+  addEventListener('load', async () => { await document.fonts.ready; await frames(); await frames(); const all = held; held = null; for (const go of all) go(); });
   const turn = async () => { for (let i = 0; i < 12; i++) await null; };
   async function timers(ms) {
     const end = t + ms;
@@ -62,7 +71,7 @@
   }
   // What the browser does by itself comes on real time: a smooth scroll, a picture, an observer. Wait for the end of it.
   const frames = () => new Promise(done => frame(() => frame(done)));
-  const waits = () => [...document.images].some(i => !i.complete && (i.loading !== 'lazy' || near(i)));
+  const waits = () => unheard > 0 || document.fonts.status !== 'loaded' || [...document.images].some(i => !i.complete && (i.loading !== 'lazy' || near(i)));
   const near = i => { const r = i.getBoundingClientRect(); return i.checkVisibility() && r.bottom > 0 && r.top < innerHeight && r.right > 0 && r.left < innerWidth; };
   async function calm() {
     let at = '', same = 0;
