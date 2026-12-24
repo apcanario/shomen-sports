@@ -198,7 +198,7 @@ Each one is an item in `backlog/`, which holds its state. This list holds the de
 python3 tools/check.py                                                             # the gate's check: parse, links, clean load, behaviour
 python -m http.server 8000
 python tools/screenshots.py http://localhost:8000 docs/screenshots/phase-5 index   # 0 px overflow, 0 console errors
-python tools/motion-test.py http://localhost:8000                                   # 0 failures, prints page heights (expects the settle values 04,04,2025,04 and 20 palmarés cells)
+python tools/motion-test.py http://localhost:8000                                   # 0 failures, prints page heights (expects the settle values 04,04,2025,04 and 22 palmarés cells)
 grep -c 'url("assets/' index.html        # must be 0
 grep -n "green\|yellow\|glitch\|scanline\|border-radius" index.html   # only border-radius: 0
 grep -rin "squarespace\|€\|Carrinho\|Reservar\|cart\|prémio" index.html   # must be empty

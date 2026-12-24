@@ -91,7 +91,7 @@ def motion(page, width):
     page.locator("[data-toggle='compromisso-more']").click()
     page.wait_for_timeout(700)
     check(f"{width}: ler mais reveals the rest of Compromisso", page.evaluate("document.getElementById('compromisso-more').getBoundingClientRect().height") > 60)
-    check(f"{width}: full palmarés visible (20 results)", page.evaluate("[...document.querySelectorAll('.palmares li')].filter(l => l.offsetParent && getComputedStyle(l).opacity === '1').length") == 20)
+    check(f"{width}: full palmarés visible (22 results)", page.evaluate("[...document.querySelectorAll('.palmares li')].filter(l => l.offsetParent && getComputedStyle(l).opacity === '1').length") == 22)
     check(f"{width}: glitch layers present on photos without faces", page.evaluate("document.querySelectorAll('.photo[data-glitch] .glitch').length") == 8)
     page.evaluate("window.scrollBy(0, 120)")
     page.wait_for_timeout(100)

@@ -2,6 +2,17 @@
 
 Newest first. One entry for each session or change: what was done and why.
 
+## 2026-12-24 · the results of Leonor and Santiago (row SPORT-3)
+
+Board item 11. Pedro approved both lists word for word on 24 December 2026.
+
+- Leonor Gonçalves has seven results in a new order. New: 3rd at the World Championship and 2nd at the European Championship. Youth League and national titles go from 7x to 8x. The line of the 5th place at the World Championship is out.
+- Santiago Gonçalves has a new first line, `1x` Campeão Nacional FNK-P. The seven other lines stay, in their order.
+- The counters say 07 and 08. `tools/motion-test.py` and `AGENTS.md` expect 22 results and not 20.
+- `tools/front/record/meant.txt` holds the differences: the words of the two rows, their height, and what follows from it. All that stands below moves down, and the progress line and the slow shapes stand at another point, because the page is longer.
+- Looked at on 390 and 1366 px: no word leaves its box, and no line breaks badly.
+- Not changed: the open question of the federation in Santiago's row (board item 05).
+
 ## 2026-12-24 · the record of the page is new (row SPORT-2)
 
 - `tools/front.py write` from `c82f715`, the head of pull request 13, which is in `main`: 145 states, 94 cases. `meant.txt` is empty. The check takes about three minutes again and not five.
