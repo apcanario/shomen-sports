@@ -17,6 +17,10 @@
   performance.now = () => t;
   Math.random = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 
+  // To take a picture the browser can make the window 1 by 1 px for a moment. No visitor does that: the page does not hear of it
+  let photo = false;
+  window.addEventListener('resize', e => { if (photo) e.stopImmediatePropagation(); }, true);
+
   // ---- names: the id, or the place under the nearest id ----
   function name(el) {
     if (!el || el === document.documentElement || el === document.body) return el?.localName ?? 'nothing';
@@ -28,18 +32,29 @@
   const go = window.scrollTo.bind(window), into = Element.prototype.scrollIntoView;
   window.scrollTo = (...a) => { say('scroll', typeof a[0] === 'object' ? `to ${Math.round(a[0].top)}, ${a[0].behavior}` : a.join()); go(...a); };
   Element.prototype.scrollIntoView = function (how) { say('scroll', `${name(this)} into view ${JSON.stringify(how ?? '')}`); into.call(this, how); };
-  const show = el => { const r = el.getBoundingClientRect(); if (r.top < 70 || r.bottom > innerHeight - 10) into.call(el, { block: 'center', behavior: 'instant' }); };
+  // The top bar is where it is: a visitor taps it there.
+  const show = el => { const r = el.getBoundingClientRect(); if (el.closest('.nav') && r.top >= 0 && r.bottom <= innerHeight) return; if (r.top < 70 || r.bottom > innerHeight - 10) into.call(el, { block: 'center', behavior: 'instant' }); };
 
   // ---- motion: each transition and animation stands at the time that run() gives it ----
   const seen = new Map();
   const words = a => { const x = a.effect.getTiming(), forever = x.iterations === Infinity;
     return `${name(a.effect.target)}${a.effect.pseudoElement ?? ''} ${a.transitionProperty ?? a.animationName} ${x.duration}ms${x.delay ? ` after ${x.delay}ms` : ''} ${x.easing}${forever ? ' for ever' : ''}`; };
   function adopt() { for (const a of document.getAnimations()) if (!seen.has(a) && a.timeline === document.timeline) { a.pause(); a.currentTime = 0; seen.set(a, 0); say('motion', words(a)); } }
+  // One that has ended and fills forwards is drawn as it was some frames before, with the clock at 0: it is let go, and the element has its own look
   function move(ms) { for (const [a, at] of [...seen]) { const end = a.effect ? a.effect.getComputedTiming().endTime : 0;
     if (a.playState === 'idle' || a.playState === 'finished') seen.delete(a);
-    else if (at + ms >= end) { seen.delete(a); a.finish(); } else { seen.set(a, at + ms); a.currentTime = at + ms; } } }
+    else if (at + ms >= end) { seen.delete(a); a.finish(); if (a instanceof CSSAnimation) a.effect.updateTiming({ fill: 'backwards' }); } else { seen.set(a, at + ms); a.currentTime = at + ms; } } }
   // `.tile` has a transition, and the class `js` moves it: if the browser painted before the script ran, that move is seen, else not. It is chance, so it is over here.
   addEventListener('DOMContentLoaded', () => { for (const a of document.getAnimations()) if (a instanceof CSSTransition) a.finish(); });
+  // An observer tells on real time what is in view. It begins when all is loaded, and Back has put the page to its old place: before, the line above would end its motion,
+  // and a link to a product has not yet gone to its place. calm() waits for the first word of each.
+  const Sight = window.IntersectionObserver; let held = [], unheard = 0;
+  window.IntersectionObserver = class extends Sight {
+    constructor(tell, how) { const all = new Set(); super((entries, self) => { for (const e of entries) if (all.delete(e.target)) unheard--; tell(entries, self); }, how); this.all = all; }
+    observe(el) { if (!this.all.has(el)) { this.all.add(el); unheard++; } if (held) held.push(() => this.all.has(el) && super.observe(el)); else super.observe(el); }
+    unobserve(el) { if (this.all.delete(el)) unheard--; super.unobserve(el); }
+  };
+  addEventListener('load', async () => { await document.fonts.ready; await frames(); await frames(); const all = held; held = null; for (const go of all) go(); });
   const turn = async () => { for (let i = 0; i < 12; i++) await null; };
   async function timers(ms) {
     const end = t + ms;
@@ -56,7 +71,7 @@
   }
   // What the browser does by itself comes on real time: a smooth scroll, a picture, an observer. Wait for the end of it.
   const frames = () => new Promise(done => frame(() => frame(done)));
-  const waits = () => [...document.images].some(i => !i.complete && (i.loading !== 'lazy' || near(i)));
+  const waits = () => unheard > 0 || document.fonts.status !== 'loaded' || [...document.images].some(i => !i.complete && (i.loading !== 'lazy' || near(i)));
   const near = i => { const r = i.getBoundingClientRect(); return i.checkVisibility() && r.bottom > 0 && r.top < innerHeight && r.right > 0 && r.left < innerWidth; };
   async function calm() {
     let at = '', same = 0;
@@ -96,6 +111,7 @@
     const a = document.activeElement, dialog = $('dialog'), product = $$('article').find(shows), out = {};
     out.address = `${history.length} ${location.pathname.split('/').pop()}${location.hash}`; out['page at'] = String(Math.round(scrollY));
     out.product = product ? `${product.querySelector('h2').textContent}, ${product.id}` : '-'; out['product box'] = tall('.sheet');
+    out['product at'] = product ? String(Math.round(product.getBoundingClientRect().top)) : '-'; out['bar at'] = String(Math.round($('.nav').getBoundingClientRect().top));
     out['open tiles'] = few($$('.tile button').filter(b => b.getAttribute('aria-expanded') === 'true').map(b => b.querySelector('.tile__name').textContent));
     out['tile words'] = few($$('.tile .open').map(o => o.checkVisibility({ opacityProperty: true }) ? `${getComputedStyle(o, '::before').content.replace(/none|"/g, '')}${o.innerText}` : 'none'));
     if (product) { const i = product.querySelector('figure img'), now = [...product.querySelectorAll('.thumbs button')]; out.picture = `${file(i.getAttribute('src'))} "${i.alt}" to ${file(product.querySelector('figure').closest('a').getAttribute('href'))}, opacity ${(+getComputedStyle(i).opacity).toFixed(2)}, at ${getComputedStyle(i).objectPosition}`; out['chosen small picture'] = few(now.map((b, n) => on(b) ? n + 1 : 0).filter(Boolean)); }
@@ -110,6 +126,6 @@
     out.focus = a && a !== document.body ? `${name(a)}${a.matches(':focus-visible') ? ' (ring)' : ''}` : 'nothing';
     return out;
   }
-  window.__still = { show, to: y => go({ top: y, behavior: 'instant' }), run, rest, pictures, frames, look, state, name, log: () => log.splice(0) };
+  window.__still = { show, to: y => go({ top: y, behavior: 'instant' }), run, rest, pictures, frames, look, state, name, photo: on => { photo = on; }, log: () => log.splice(0) };
   addEventListener('error', e => say('error', e.message)); addEventListener('unhandledrejection', e => say('error', String(e.reason)));
 })();

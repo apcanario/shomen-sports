@@ -37,6 +37,19 @@ def does(*acts, wait=900):
     return go
 
 
+def down(to, *acts):
+    """Down the page and back, then to a place of it, then taps on what the screen shows there."""
+    async def go(p):
+        await p.through()
+        await p.do("s => __still.to(scrollY + document.querySelector(s).getBoundingClientRect().top - 100)", to)
+        await p.settle()  # the page hears of a scroll on real time
+        await p.wait(900)
+        for a in acts:
+            await p.tap(await p.here(a))
+            await p.wait(900)
+    return go
+
+
 part = {"whole": False}
 STATES = {
     "first": (ALL, part, None),
@@ -55,6 +68,8 @@ STATES = {
     "more, then less": (BOTH, {}, does(MORE, MORE)),
     "menu": (PHONES, part, does(MENU)),
     "menu, half": ("390", part, does(MENU, wait=200)),
+    "down the page": (ALL, part, down("#atletas")),
+    "down the page, menu": (PHONES, part, down("#atletas", MENU)),
     # ---- the states of a control ----
     **{f"focus {k}": (on, part, does(*first, f"focus:{s}")) for k, on, first, s in [
         ("skip link", BOTH, [], ".skip-link"), ("logo", BOTH, [], ".nav__logo"), ("nav link", DESK, [], ".nav__list li:nth-child(2) a"), ("menu button", "390", [], MENU),

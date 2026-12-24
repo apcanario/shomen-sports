@@ -165,6 +165,14 @@ class Page:
         box = await self.do("async s => { const e = document.querySelector(s); __still.show(e); await __still.rest(); const r = e.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; }", where)
         return box
 
+    async def here(self, where):
+        """Where it is on the screen now. Nothing scrolls to it: it can be out of sight."""
+        return await self.do("s => { const r = document.querySelector(s).getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; }", where)
+
+    async def size(self, width, height):
+        await self.page.set_viewport_size({"width": width, "height": height})
+        await self.settle()
+
     async def quick(self, *where):
         """Taps with no time between them, where a finger would meet a page that scrolls."""
         await self.do("all => { for (const s of all) document.querySelector(s).click(); }", where)
@@ -201,7 +209,7 @@ class Page:
         if self.was:
             self.lines += [f"    {k}: {self.was.get(k, 'none')} -> {now.get(k, 'none')}" for k in dict.fromkeys([*self.was, *now]) if self.was.get(k) != now.get(k) and k not in less]
         else:
-            self.lines += [f"    {k}: {v}" for k, v in now.items()]
+            self.lines += [f"    {k}: {v}" for k, v in now.items() if k not in less]
         if motion:
             self.lines += [f"    moves {m}" for m in moves]
         self.was = now
@@ -242,7 +250,12 @@ class Page:
         if whole:
             size = (await self.cdp.send("Page.getLayoutMetrics"))["cssContentSize"]
             how |= {"captureBeyondViewport": True, "clip": {"x": 0, "y": 0, "width": size["width"], "height": size["height"], "scale": 1}}
-        return base64.b64decode((await self.cdp.send("Page.captureScreenshot", how))["data"])
+        if self.script:
+            await self.do("__still.photo(true)")
+        png = base64.b64decode((await self.cdp.send("Page.captureScreenshot", how))["data"])
+        if self.script:
+            await self.do("async () => { await __still.frames(); __still.photo(false); }")
+        return png
 
 
 TIMES, TURN = [], None
@@ -507,7 +520,7 @@ async def main(args):
                     got = {kind(line) for line in lines}
                     lines = [line for line in lines if kind(line) not in may]
                     # a repair that is lost again: a line that is meant for this case, and not there
-                    lines += [f"lost: {m}" for m in meant() if m not in got and any(m.startswith(f"said {i} |") for i in see)]
+                    lines += [f"lost: {m}" for m in meant() if m not in got and any(m.startswith(f"said {i} |") or m.startswith("look ") and i in m.split(" states: ")[-1][:-1].split("; ") for i in see)]
                 except RuntimeError as e:
                     lines = [str(e)]
                 site.close()

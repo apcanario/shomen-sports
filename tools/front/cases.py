@@ -1,7 +1,7 @@
 """What a visitor does, and what the page answers: each change in words, what moves and for how long. name: (screens, how it is opened, the acts)."""
 import json
 
-from states import ALL, BOTH, DESK, FOCUS, GALLERY, IDS, MENU, MORE, SHUT, close, thumb, tile
+from states import ALL, BOTH, DESK, FOCUS, GALLERY, IDS, MENU, MORE, PHONES, SHUT, close, thumb, tile
 
 CASES = {}
 
@@ -228,12 +228,38 @@ async def _(p):
     await act(p, "Escape", p.key("Escape"))
     await act(p, "Menu", p.tap(MENU), motion=False)
     await act(p, "Fechar", p.tap(MENU))
-    for n in (2, 3, 4, 1):  # with the keys: today the open menu lies behind the page, and a tap on a link hits what is before it
+    for n in (2, 3, 4, 1):  # with the keys. The taps are in the next case
         await act(p, "Menu", p.tap(MENU), motion=False)
         await p.do("s => document.querySelector(s).focus()", f".nav__list li:nth-child({n}) a")
         await act(p, f"Enter on link {n}", p.key("Enter"))
     await act(p, "Menu", p.tap(MENU), motion=False)
     await act(p, "tap where link 3 is", p.tap(".nav__list li:nth-child(3) a"))
+
+
+@case("menu: down the page, a tap on each link", PHONES)
+async def _(p):
+    """Every tap is on the screen as it stands: nothing is brought into view first."""
+    await ready(p)
+    for n in (2, 3, 4, 1):
+        await p.do("__still.to(1500)")
+        await p.settle()  # the page hears of a scroll on real time
+        await p.wait(900)
+        await p.tell("at 1500", motion=False)
+        await act(p, "tap Menu", p.tap(await p.here(MENU)), motion=False)
+        await act(p, f"tap link {n}", p.tap(await p.here(f".nav__list li:nth-child({n}) a")), motion=False)
+
+
+@case("menu: the phone is turned", "390")
+async def _(p):
+    """A low screen reaches each link, and a wide one, which has no Menu button, is not left standing still."""
+    await ready(p)
+    await act(p, "Menu", p.tap(MENU), motion=False)
+    await act(p, "a screen of 568 by 320", p.size(568, 320), motion=False)
+    for s in (".nav__list li:nth-child(1) a", ".nav__menu-foot a"):
+        await p.do("s => document.querySelector(s).focus()", s)
+        await p.settle()
+        p.lines.append(f"- {s}: " + await p.do("s => { const r = document.querySelector(s).getBoundingClientRect(); return `${Math.round(r.top)} to ${Math.round(r.bottom)} of ${innerHeight}`; }", s))
+    await act(p, "a screen of 844 by 390", p.size(844, 390), motion=False)
 
 
 @case("menu: Escape with a product open behind it", "390")
@@ -250,11 +276,147 @@ async def _(p):
         await act(p, f"link {n}", p.tap(f".nav__list li:nth-child({n}) a"))
 
 
+@case("links of the foot", BOTH)
+async def _(p):
+    await ready(p)
+    for n in (2, 3, 4, 1):
+        await act(p, f"link {n}", p.tap(f".footer__nav li:nth-child({n}) a"), motion=False)
+
+
+@case("touch: how high each control is", "360 1440")
+async def _(p):
+    """For a finger, not for the eye: from the middle of a control up and down, as far as a tap still meets it."""
+    await ready(p, tile(1))
+    how = """async all => { const out = []; for (const a of document.querySelectorAll(all)) { if (!a.checkVisibility({ visibilityProperty: true }) || a.matches('.skip-link')) continue;
+      __still.show(a); await __still.rest(); const r = a.getBoundingClientRect(), x = r.x + r.width / 2, y = r.y + r.height / 2, on = d => a.contains(document.elementFromPoint(x, y + d));
+      let up = 0, down = 0; while (up < 40 && on(-up - 1)) up++; while (down < 40 && on(down + 1)) down++;
+      const n = Math.max(Math.round(r.height), on(0) ? up + down + 1 : 0); if (n < 44) out.push(`${__still.name(a)} "${a.innerText.trim()}" ${n}`); } return out; }"""
+    p.lines += ["- lower than 44 px", *[f"    {x}" for x in await p.do(how, "main a, main button")]]
+    if p.narrow:
+        await p.do("__still.to(0)")
+        await p.tap(MENU)
+        await p.wait(900)
+        p.lines += ["- in the open menu", *[f"    {x}" for x in await p.do(how, ".nav a, .nav button")]]
+
+
+@case("width: no part is wider than the screen", "390")
+async def _(p):
+    await ready(p)
+    for w in (320, 344, 360, 375, 390, 412, 600, 719, 720, 744, 768, 820, 899, 900, 1024, 1280):
+        await p.size(w, 740)
+        size = (await p.cdp.send("Page.getLayoutMetrics"))["cssContentSize"]["width"]
+        words = await p.do("""() => { const range = document.createRange(), out = []; for (const h of document.querySelectorAll('h1, h2, h3, .tile__name')) if (h.checkVisibility()) { range.selectNodeContents(h);
+          const box = h.closest('.panel') ?? document.body, over = range.getBoundingClientRect().right - Math.min(innerWidth, box.getBoundingClientRect().right); if (over > 0) out.push(`${h.textContent.slice(0, 20)} ${Math.round(over)} px out of its box`); } return out.join('; ') || 'no heading leaves its box'; }""")
+        p.lines.append(f"- {w}: the page is {round(size)}; {words}")
+
+
+@case("width: before the page has come in", PHONES)
+async def _(p):
+    """What still waits at the side to slide in makes the page no wider."""
+    size = (await p.cdp.send("Page.getLayoutMetrics"))["cssContentSize"]["width"]
+    p.lines.append(f"- the page is {round(size)}, the screen {await p.do('innerWidth')}")
+
+
+@case("words: none is broken in the middle", "390")
+async def _(p):
+    await ready(p, tile(1))
+    how = """() => { const out = new Set(), range = document.createRange(), walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      while (walk.nextNode()) { const n = walk.currentNode, e = n.parentElement; if (!e.checkVisibility({ visibilityProperty: true }) || e.closest('script, style, noscript')) continue;
+        for (const m of n.data.matchAll(/[\\p{L}\\d]+/gu)) { range.setStart(n, m.index); range.setEnd(n, m.index + m[0].length); if (new Set([...range.getClientRects()].map(r => Math.round(r.top))).size > 1) out.add(m[0]); } }
+      return [...out].join(', ') || 'none'; }"""
+    for w in (320, 344, 360, 390, 720, 730, 744, 768, 820, 1024):
+        await p.size(w, 740)
+        line = f"- {w}: {await p.do(how)}"
+        if w < 720:
+            await p.tap(MENU)
+            await p.wait(900)
+            line += f"; in the menu: {await p.do(how)}"
+            await p.key("Escape")
+        p.lines.append(line)
+
+
+@case("hero: its buttons and numbers are there on each screen", BOTH)
+async def _(p):
+    await p.wait(2000)
+    for w, h in ((320, 568), (360, 640), (360, 740), (375, 667), (390, 664), (390, 844), (568, 320), (844, 390)) if p.narrow else ((1024, 600), (1280, 600), (1366, 625), (1366, 657), (1440, 789), (1440, 900), (1920, 950)):
+        await p.size(w, h)
+        p.lines.append(f"- {w} by {h}: " + await p.do("""() => { const box = s => document.querySelector(s).getBoundingClientRect(), hero = box('.hero'), cut = ['.hero__title', '.hero .actions a:nth-child(1)', '.hero .actions a:nth-child(2)', '.hero__stats'].filter(s => box(s).bottom > hero.bottom + 1 || box(s).top < box('.nav').bottom);
+          return `${Math.round(hero.height)} high, ${cut.length ? 'cut: ' + cut.join(', ') : 'all there'}`; }"""))
+
+
+@case("turn: a phone that is turned keeps its place", "390")
+async def _(p):
+    await ready(p)
+    where = "document.elementFromPoint(innerWidth / 2, 130).closest('.roster > li')?.id ?? 'no athlete'"
+    for n in (1, 3, 4):
+        await p.size(390, 844)
+        await p.do("s => __still.to(scrollY + document.querySelector(s).getBoundingClientRect().top - 100)", f".roster > li:nth-child({n})")
+        await p.settle()
+        await p.wait(100)  # the page notes in its next frame what is read
+        line = f"- at {await p.do(where)}"
+        for size in ((844, 390), (390, 844)):
+            await p.size(*size)
+            await p.wait(100)
+            line += f", turned: {await p.do(where)}"
+        p.lines.append(line)
+
+
+@case("menu: down the page, Tab all round, Escape", "390")
+async def _(p):
+    await ready(p)
+    await p.do("__still.to(1500)")
+    await p.settle()
+    await p.wait(900)
+    await p.tell("at 1500", motion=False)
+    await act(p, "tap Menu", p.tap(await p.here(MENU)), motion=False)
+    await tabs(p, 8)
+    await tabs(p, 2)  # and round again: not to what is behind the menu
+    await act(p, "after Tab", p.settle(), motion=False)
+    await p.do("s => document.querySelector(s).focus()", ".nav__list li:nth-child(2) a")
+    await act(p, "Escape", p.key("Escape"), motion=False)
+
+
+@case("products: on a phone that is turned", "390")
+async def _(p):
+    await ready(p)
+    await p.size(844, 390)
+    await act(p, "tap cintos", p.tap(tile(2)), motion=False)
+
+
+@case("products: Escape far down in one", BOTH)
+async def _(p):
+    await ready(p, tile(1))
+    await p.do("__still.to(scrollY + document.querySelector('#prod-kit').getBoundingClientRect().bottom - 300)")
+    await p.settle()
+    await act(p, "Escape", p.key("Escape"), motion=False)
+    p.lines.append("- the tile is " + await p.do("s => { const r = document.querySelector(s).getBoundingClientRect(); return r.bottom > 60 && r.top < innerHeight ? 'in sight' : 'out of sight'; }", tile(1)))
+
+
+@case("address: comes in at kit, then Tab", BOTH, at="#p-kit")
+async def _(p):
+    await p.wait(900)
+    await p.tell("the page is open", motion=False)
+    await tabs(p, 3)
+    await act(p, "after Tab", p.settle(), motion=False)
+
+
+@case("touch: the empty space beside a link is no link", BOTH)
+async def _(p):
+    await ready(p, tile(1))
+    p.lines += await p.do("""() => { const range = document.createRange(); return [...document.querySelectorAll('.handle, .link-btn')].filter(a => a.checkVisibility()).map(a => { range.selectNodeContents(a);
+      return `- ${__still.name(a)}: ${Math.round(a.getBoundingClientRect().width - range.getBoundingClientRect().width)} px more than its words`; }); }""")
+
+
 @case("address: Back, forward, again", BOTH, before="/robots.txt")
 async def _(p):
+    # what came into view on the way of a real glide, or before the browser had put the old place back, is chance; "start: ..." tells it
+    # the browser puts the page back some pixels off, and each version at another moment: so the place is told as kept or not, by the open product
+    chance = ("numbers", "still to come", "page at", "product at", "bar at", "progress")
+    where = "document.querySelector('article:not([hidden])')?.getBoundingClientRect().top ?? 1e6"
     await ready(p, tile(2))
     p.lines.append(f"- the address is {p.page.url}")
     await act(p, "the next product", p.tap(tile(3)), motion=False)
+    was = await p.do(where)
     for what, go in (("Back", p.page.go_back), ("Forward", p.page.go_forward), ("Reload", p.page.reload)):
         await go(wait_until="load")
         there = await p.do("document.contentType")
@@ -262,8 +424,10 @@ async def _(p):
         if there == "text/html":
             await p.settle()
             p.was = None
-            await p.tell("the page is", motion=False)
-    await act(p, "close the product", p.tap(close("corta-vento")), motion=False)
+            await p.tell("the page is", motion=False, less=chance)
+            off = await p.do(where) - was
+            p.lines.append(f"- its place: {'kept' if abs(off) <= 12 else f'{round(off)} px away'}")
+    await act(p, "close the product", p.tap(close("corta-vento")), motion=False, less=chance)
     p.lines.append(f"- the address is {p.page.url}")
 
 
@@ -275,11 +439,14 @@ async def _(p):
     await act(p, "Back", p.settle(), motion=False)
 
 
-@case("address: written while the page is open", "390")
+@case("address: written while the page is open", BOTH)
 async def _(p):
     await ready(p)
-    await p.do("location.hash = '#p-tshirt'")
-    await act(p, "#p-tshirt", p.settle(), motion=False)
+    for to in ("#p-tshirt", "#p-kit", "#p-nada", "#atletas"):
+        await p.do("to => { location.hash = to; }", to)
+        await act(p, to, p.settle(), motion=False)
+    await p.page.go_back()
+    await act(p, "Back", p.settle(), motion=False)
 
 
 for id in [*IDS, "nada"]:
@@ -346,11 +513,18 @@ async def _(p):
     """Nothing of the test runs in the page either: the browser is asked from outside."""
     names = [n for n in await p.names()]
     p.lines += ["- the names", *[f"    {n}" for n in names]]
-    for s in (tile(1), MORE, *([MENU] if p.narrow else [])):
+    for s in (tile(1), thumb("kit", 2), MORE, *([MENU] if p.narrow else [])):
+        if not await p.page.locator(s).is_visible():
+            p.lines.append(f"- {s}: no button")
+            continue
         await p.page.locator(s).click()
         p.lines.append(f"- tap {s}: {'the same' if await p.names() == names else 'ANOTHER PAGE'} {p.page.url}")
     await p.page.locator(".hero .actions a").first.click()
     p.lines.append(f"- tap Ver produtos: {p.page.url}")
+    link = p.page.locator(".nav__list li:nth-child(3) a")
+    if await link.is_visible():
+        await link.press("Enter")  # the page still glides: a tap would wait for it to stand
+    p.lines.append(f"- tap Atletas in the bar: {p.page.url}")
 
 
 @case("older browser: the picture of the hero follows by script", BOTH, old=True)

@@ -5,7 +5,7 @@ def swap(a, b, times=1):
 
 
 def rule(css):
-    return lambda text: text.replace("  </style>\n</head>", f"{css}\n  </style>\n</head>", 1)
+    return lambda text: text.replace("\n  </style>\n", f"\n{css}\n  </style>\n", 1)
 
 
 PLANTS = [
@@ -52,15 +52,50 @@ PLANTS = [
     ("the gallery has one picture less", swap("p.querySelectorAll('.thumbs button').forEach(function (t) {", "p.querySelectorAll('.thumbs li + li button').forEach(function (t) {"), ["390 gallery: open, four ways out"]),
     ("a tap beside the gallery does not close it", swap(' data-part="sheet" data-key', ' data-key'), ["1440 gallery: open, four ways out"]),
     ("the page scrolls behind the gallery", swap(':where(html:has([data-part="sheet"]:modal)) { overflow: hidden; }', ""), ["390 gallery: open, four ways out"]),
+    # ---- the repairs of docs/plans/sport-1/faults.md: each fault again ----
+    ("1: the menu opens behind the page", swap("main, .footband { position: relative; z-index: 1; }", "main, .footband { position: relative; z-index: 1; } .nav { z-index: 1; }"), ["390 menu", "390 menu: down the page, a tap on each link"]),
+    ("1: the open menu takes the bar out of the screen", swap("html.menu-open { overflow: hidden; }", "html.menu-open, html.menu-open body { overflow: hidden; }"), ["390 down the page, menu"]),
+    ("1: the keys go behind the open menu", swap("document.getElementById('conteudo').inert = document", "document"), ["390 menu: open, four ways out"]),
+    ("1: a phone that is turned keeps the menu and stands still", swap("if (e.matches) { setMenu(false); }", ""), ["390 menu: the phone is turned"]),
+    ("1: a low screen does not reach the first link", swap("justify-content: safe center;", ""), ["390 menu: the phone is turned"]),
+    ("2: the bar goes away with the page", rule(".nav { position: relative }"), ["1440 down the page"]),
+    ("2: Início does not go up", lambda t: swap('<header class="nav">', '<header class="nav" id="top">')(swap(' id="top">', '>')(t)), ["1440 links of the bar"]),
+    ("3: the page is wider than the phone", swap("grid-template-columns: 64px minmax(0, 1fr)", "grid-template-columns: 88px 1fr"), ["390 width: no part is wider than the screen"]),
+    ("3: a word leaves its box", swap("grid-template-columns: 64px minmax(0, 1fr)", "grid-template-columns: 88px minmax(0, 1fr)"), ["390 width: no part is wider than the screen"]),
+    ("3: a word leaves its box on a tablet", swap("(max-width: 899.98px) { .statement { grid-template-columns: 64px", "(max-width: 899.98px) { .statement { grid-template-columns: 120px"), ["390 width: no part is wider than the screen"]),
+    ("4: a product closes at once", swap("const folds = panel.hidden || !place ? [] : place.getAnimations();", "const folds = [];"), ["390 products: Fechar, Escape"]),
+    ("5: Escape closes the menu and the product", swap("e.preventDefault(); setMenu(false);", "setMenu(false);"), ["390 menu: Escape with a product open behind it"]),
+    ("6: the first small picture has no name", swap('loading="lazy" alt="Cintos de kumite azul e vermelho Shomen sobre um kimono branco"></span></button>', 'loading="lazy" alt=""></span></button>'), ["390 open cintos"]),
+    ("6: the link round the large picture has no name", swap('<figure class="photo product__main" role="none">', '<figure class="photo product__main">'), ["390 open kit"]),
+    ("7: the closed text is read", swap("opacity: 0; visibility: hidden; }", "opacity: 0; }"), ["390 all"]),
+    ("8: with no script no product is there", swap(".product[hidden] { display: block !important; }", ""), ["390 no script: what is there, what a tap does"]),
+    ("8: with no script the menu of a phone has no link", swap(".nav__menu { position: static; display: block;", ".nav__menu { position: static;"), ["390 no script: what is there, what a tap does"]),
+    ("9: a link that is written while the page is open does nothing", swap("addEventListener('hashchange'", "addEventListener('hashchanged'"), ["390 address: written while the page is open"]),
+    ("9: a page with a link to a product stays at its top", swap("if (deep && !(came && came.type !== 'navigate')) {", "if (false) {"), ["390 address: comes in at kit"]),
+    ("9: a page that is loaded again jumps to the product", swap("if (deep && !(came && came.type !== 'navigate')) {", "if (deep) {"), ["390 address: Back, forward, again"]),
+    ("10: the glitch of a scroll waits too long", swap("animation-delay: var(--o, 0s), 0s;", ""), ["390 start: down the page"]),
+    ("11: a control is too low for a finger", swap("top: 50%; height: 44px;", "top: 50%; height: 40px;"), ["360 touch: how high each control is"]),
+    # ---- the faults that a fresh reader found (12 to 20 of the same list) ----
+    ("12: the hero cuts its buttons off", swap("min-height: max(540px, min(92svh, 900px));", "height: max(540px, min(92svh, 900px));"), ["1440 hero: its buttons and numbers are there on each screen"]),
+    ("13: a phone that is turned loses its place", swap("read = { el: el, y: y,", "read = 0 && { el: el, y: y,"), ["390 turn: a phone that is turned keeps its place"]),
+    ("14: Tab goes out of the open menu", swap("document.querySelector('.skip-link').inert = open", "open"), ["390 menu: down the page, Tab all round, Escape"]),
+    ("14: the page jumps when the menu closes", swap("toggle.focus({ preventScroll: true });", "toggle.focus();"), ["390 menu: down the page, Tab all round, Escape"]),
+    ("15: a turned phone does not go to the product", swap("if (low || window.innerWidth < 720)", "if (window.innerWidth < 720)"), ["390 products: on a phone that is turned"]),
+    ("16: the tile with the focus is out of sight", swap("if (d.by === 'close' || r.bottom < 60 || r.top > window.innerHeight) {", "if (d.by === 'close') {"), ["1440 products: Escape far down in one"]),
+    ("17: Tab after a link to a product starts at the top", swap("product.focus({ preventScroll: true });", ""), ["1440 address: comes in at kit, then Tab"]),
+    ("18: a word of the foot is broken", swap(".footer__nav a { white-space: nowrap; }", ""), ["390 words: none is broken in the middle"]),
+    ("18: a word of the menu is broken", swap("  .nav__link { font-size: 12vw; }\n", ""), ["390 words: none is broken in the middle"]),
+    ("19: the page is wider until all has come in", swap("main { overflow-x: clip; }", ""), ["390 width: before the page has come in"]),
+    ("20: the empty space beside a name opens Instagram", swap(".handle, .link-btn { justify-self: start; }", ""), ["1440 touch: the empty space beside a link is no link"]),
     # ---- the parts of the library ----
     ("an arrow key reaches a small picture that is out of sight", swap("function (b) { b.hidden = true; }", "function (b) { }"), ["390 pictures: keys"]),
     ("an arrow key moves the focus and not the large picture", swap("if (!kind.many) pick(group, goal, root, kind);", ""), ["1440 pictures: keys"]),
     ("Tab leaves the gallery", swap("if (e.key !== 'Tab' ||", "if (e.key !== 'tab' ||"), ["1440 gallery: keys"]),
     ("the parts are not started", swap("if (window.parts) { window.parts.mount(document); }", ""), ["390 gallery: open, four ways out"]),
     ("the crop of a picture stays when the next one comes", swap("main.classList.toggle('pos-top', crop);", ""), ["390 pictures: each small one"]),
-    ("Fechar does not bring the tile into view", swap("if (d.by === 'close')", "if (d.by === 'none')"), ["390 products: Fechar, Escape"]),
-    ("the product box stays shut", swap("named(el, 'place')?.toggleAttribute('data-open', !!open);", ""), ["390 open kit"]),
-    ("an open product is not taken away when the next one comes", swap("panel.hidden = panel !== shown;", "panel.hidden &&= panel !== shown;"), ["390 products: from one to the next"]),
+    ("Fechar does not bring the tile into view", swap("if (d.by === 'close' || r.bottom < 60", "if (r.bottom < 60"), ["390 products: Fechar, Escape", "1440 products: Fechar, Escape"]),
+    ("the product box stays shut", swap("place?.toggleAttribute('data-open', !!open);", ""), ["390 open kit"]),
+    ("an open product is not taken away when the next one comes", swap("panel.inert = false; if (!panel.hidden) panel.hidden = true;", "panel.inert = false;"), ["390 products: from one to the next"]),
     ("Ler mais keeps its word", swap("open ? labels[1] : labels[0]", "labels[0]"), ["390 more: open and close"]),
     ("the menu stays when a link is tapped", swap("a.addEventListener('click', function () { setMenu(false); });", ""), ["390 menu: open, four ways out"]),
     ("with less motion the page still glides", swap("0.4), behavior: reduce ? 'auto' : 'smooth'", "0.4), behavior: 'smooth'"), ["390 less motion: all of it"]),

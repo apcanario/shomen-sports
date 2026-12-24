@@ -2,14 +2,15 @@
 id: 07-small-faults
 type: code
 size: S
-state: waiting
-blocked_by:
+state: done
+blocked_by: []
 touches: index.html
 needs_pedro: Which of the faults 3 to 11 in docs/plans/sport-1/faults.md may be repaired?
 place: C-cloud
 model: sonnet
 done_when: each fault that Pedro names is gone, and tools/front/record/meant.txt has only its lines
 claim:
+closed: 2026-12-24
 ---
 
 # Nine small faults of the page

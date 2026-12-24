@@ -40,7 +40,7 @@ Static site, **one file**: `index.html` at the repo root contains all markup, CS
 
 Phase 5 (one more athlete, 13 px palmarés labels): **5 779 px · 6.8 vh** at 390, **4 730 px · 5.9 vh** at 1280. The growth is all roster; nothing above the products moved.
 
-Measured with `document.body.scrollHeight`, sheet closed, `prefers-reduced-motion: reduce`. The first cut (4 412 / 3 985 px) met the targets; Pedro's review asked for the full palmarés always visible and a stronger hero bar, which is the ~650 / ~360 px above target. Hero ≤ 92 vh; the first product tile is on screen on scroll one at both widths. Keep it that way: anything added to the top of the page pushes the products down.
+Measured with `document.body.scrollHeight`, sheet closed, `prefers-reduced-motion: reduce`. The first cut (4 412 / 3 985 px) met the targets; Pedro's review asked for the full palmarés always visible and a stronger hero bar, which is the ~650 / ~360 px above target. Hero 92 vh, and higher where its words need it (a fixed height cut the buttons off on a laptop); the first product tile is on screen on scroll one at both widths. Keep it that way: anything added to the top of the page pushes the products down.
 
 ## Shipping a new version
 
@@ -69,6 +69,7 @@ docs/plans/sport-1/        The site's own parts for the toolkit (lib/: tiles, ga
 docs/explorations/phase-4/ The three skeleton variants (_build.py + _base.css/_base.js → variant-a/b/c.html) and README with verdicts
 docs/screenshots/phase-4/  Phase 4 review screenshots (390 + 1280, closed and with the sheet / reveals open) + explorations/
 docs/screenshots/phase-5/  Phase 5 screenshots (390 + 1280)
+docs/screenshots/sport-2/  Before and after of each repair of docs/plans/sport-1/faults.md (360, 390, 768, 1440)
 docs/scrape/*.json         Raw JSON of the old Squarespace site
 docs/PR-phase-4.md         PR description (variants, heights, motion inventory, veto list, tone-down candidates)
 tools/inline-assets.py     Puts the shared parts (lib/, docs/plans/sport-1/lib/), fonts + grain into index.html; --check finds a difference
@@ -126,7 +127,7 @@ Everything lives in the "motion" CSS block and the `<script>`. `html.js` gates t
 | Hero stats bar (three `[data-settle]` numbers, key rule) | load, `--i` | reveal .6 s + settle 700 ms | static |
 | **HUD shapes** (`.fx`, fixed layer behind the content: frame, reticle, bar, bracket, square, cross) drift | ambient | 22–38 s ease-in-out alternate, 90 × 140 px travel | off |
 | HUD shapes **slice glitch** (translateX ±8 px + `clip-path` insets, 3 frames, ~5 % of the cycle) | ambient | 8–14 s cycles, staggered delays | off |
-| HUD shapes **burst** | while scrolling (`.fx.is-scrolling`, 600 ms after the last scroll event) | .5 s, 4 frames | off |
+| HUD shapes **burst** | when a scroll begins (`.fx.is-scrolling`, until 600 ms after the last scroll event) | .5 s, 4 frames, no delay | off |
 | **Image slice glitch** (`.photo[data-glitch]`: two clipped clones offset ±12 px, no colour fringes) on the hero photo, kit + belts tiles, sleeve photo. Never on faces, text or the logo | ambient | 8–10 s cycles, 3 frames each | off (clones not created) |
 | Panel **tick flash** (`.is-flash`) | reveal, sheet open | 150 ms, 60 ms stagger | off |
 | Hero photo **parallax + slow zoom** | `animation-timeline: scroll(root)`, 0–100 vh: translateY 0→28 vh, scale 1.14→1.24 | linear with scroll | `scale(1.02)` static |
@@ -142,7 +143,7 @@ Everything lives in the "motion" CSS block and the `<script>`. `html.js` gates t
 | Hero key-colour **glow** (`.hero__glow`, radial) | ambient | 8 s ease-in-out, opacity .12→.22 | static .12 |
 | Tile hover: photo zoom 1.05, ticks + name key colour, `ABRIR →` slides in | hover / focus | .8 s / .25–.4 s / .3 s | off |
 | Active tile grows (`.tile:has([aria-expanded="true"])`) | sheet open | scale 1.02, .5 s ease-out | off |
-| Sheet open/close (`.sheet` grid rows 0fr↔1fr) | tile click, Enter/Space, Fechar, Esc | .55 s ease-out | instant |
+| Sheet open/close (`.sheet` grid rows 0fr↔1fr; the last product is hidden when the fold has ended) | tile click, Enter/Space, Fechar, Esc | .55 s ease-out | instant |
 | "Ler mais" / "+ n" (`.more`) | click | .5 s grid rows + .4 s opacity, `+` rotates 45° | instant |
 | Thumbnail crossfade | click | 200 ms out, swap, .3 s in | instant |
 | Buttons sweep, chips, thumbs lift, links | hover | .4 s / .25 s | off |
@@ -151,12 +152,21 @@ Everything lives in the "motion" CSS block and the `<script>`. `html.js` gates t
 
 Glitch is allowed since Pedro's Phase 4 review, **only** as horizontal slice offsets (`clip-path` + translate, a few frames, no colour fringes) on the HUD shapes and on photos without a face (`data-glitch`). Still banned: VHS, scanlines, chromatic aberration, matrix rain, anything that distorts text, the logo or a face, duotones, mirrored photos, `border-radius`. Photos: brightness/saturation filter on the hero for legibility is allowed.
 
+## The bar, the menu, small screens, no script
+
+- `.nav` is sticky at each width and has its own `z-index`. Never put it in a rule with `main`. The open menu locks `html`, never `body`: the bar would leave the screen.
+- `id="top"` is on `body`. On the sticky bar a link to it does nothing.
+- A phone that is turned: Chrome holds on to what is at the top of the screen, and that is the bar. `note()` in the script keeps the place.
+- 320 px is the narrowest screen: `front.py` measures the page and its headings from 320 to 1280 px. A new long word in a `.statement`, a name or a title can break it.
+- What is drawn lower than 44 px (`.handle`, `.link-btn`, `.btn--sm`, the links of the foot) takes its taps on 44 px by a `::before` that nobody sees.
+- With no script the `<noscript>` style in the head shows all products and the text of Compromisso, and takes the dead buttons away. A new thing that a script opens needs a line there.
+
 ## How to add or edit a product
 
 1. Photos into `assets/img/originals/`, run `python tools/optimise-images.py`.
 2. Copy a `<li class="panel panel--flush panel--hover tile">` in `#produtos`. Inside it a `<button class="tile__btn" data-el="tile" value="<id>" aria-expanded="false" aria-controls="prod-<id>">` with the photo, `REF.`, name and one-line excerpt as **spans** (a button only takes phrasing content).
-3. Copy an `<article class="panel product" id="prod-<id>" data-el="panel" hidden>` block inside `.sheet__inner`: header (`PRODUTO // NN`, `REF.`, `Fechar` with `data-el="close"`), `.product__gallery` with `data-part="gallery"`: main photo (`img data-el="picture"`, link `data-el="full"` to the original) + `ul.thumbs.thumbs--short` (`data-part="choice"`, `aria-labelledby` the title) with `button data-el="item" role="radio"` (`value` 1600w, `data-full` original, `data-alt`; the first six show, the rest are reached through `Ver galeria completa` with `data-opens="galeria"`, so only add that button when there are more than six), name, description (verbatim), `.spec` readouts (`MATERIAL`, `APROVAÇÃO`, `TECIDO` only when the copy has that line), `TAMANHOS` chips, mailto button with the product in the subject.
-4. Update `04 // KU01 · …` in the section head. `#p-<id>` deep-links open the sheet on load. No prices, no cart, ever.
+3. Copy an `<article class="panel product" id="prod-<id>" data-el="panel" hidden>` block inside `.sheet__inner`: header (`PRODUTO // NN`, `REF.`, `Fechar` with `data-el="close"`), `.product__gallery` with `data-part="gallery"`: main photo (`img data-el="picture"`, link `data-el="full"` to the original) + `ul.thumbs.thumbs--short` (`data-part="choice"`, `aria-labelledby` the title) with `button data-el="item" role="radio"` (its `img` has an `alt`, the first one too; `value` 1600w, `data-full` original, `data-alt`; the first six show, the rest are reached through `Ver galeria completa` with `data-opens="galeria"`, so only add that button when there are more than six), name, description (verbatim), `.spec` readouts (`MATERIAL`, `APROVAÇÃO`, `TECIDO` only when the copy has that line), `TAMANHOS` chips, mailto button with the product in the subject.
+4. Update `04 // KU01 · …` in the section head. `#p-<id>` deep-links open the sheet and go to it, on load and while the page is open. No prices, no cart, ever.
 
 ## How to add or edit an athlete
 
