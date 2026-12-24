@@ -7004,11 +7004,8 @@
 - Forward: text/html /index.html#p-corta-vento
 - the page is
     address: 3 index.html#p-corta-vento
-    page at: 1725
     product: Corta Vento Colapsável, prod-corta-vento
     product box: 994
-    product at: 88
-    bar at: -1725
     open tiles: Corta Vento Colapsável
     tile words: none + none + none + none
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10%
@@ -7019,17 +7016,14 @@
     menu: -, MENU
     section: Produtos
     dot: none
-    progress: matrix(0, 0, 0, 1, 0, 0)
     lit panels: #produtos/0/1/2 + #prod-corta-vento
     focus: nothing
+- its place: kept
 - Reload: text/html /index.html#p-corta-vento
 - the page is
     address: 3 index.html#p-corta-vento
-    page at: 1725
     product: Corta Vento Colapsável, prod-corta-vento
     product box: 994
-    product at: 88
-    bar at: -1725
     open tiles: Corta Vento Colapsável
     tile words: none + none + none + none
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10%
@@ -7040,24 +7034,20 @@
     menu: -, MENU
     section: Produtos
     dot: none
-    progress: matrix(0, 0, 0, 1, 0, 0)
     lit panels: #produtos/0/1/2 + #prod-corta-vento
     focus: nothing
+- its place: kept
 - close the product
     scroll: #produtos/0/1/2/0 into view {"block":"center","behavior":"smooth"}
     address: 3 index.html#p-corta-vento -> 3 index.html
-    page at: 1725 -> 1226
     product: Corta Vento Colapsável, prod-corta-vento -> -
     product box: 994 -> 0
-    product at: 88 -> -
-    bar at: -1725 -> -1226
     open tiles: Corta Vento Colapsável -> -
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
     lit panels: #produtos/0/1/2 + #prod-corta-vento -> -
     focus: nothing -> #produtos/0/1/2/0
 - after 900 ms
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.249745, 0, 0, 1, 0, 0)
 - the address is /index.html
 
 ## 1440 address: Back, forward, again
@@ -7098,11 +7088,8 @@
 - Forward: text/html /index.html#p-corta-vento
 - the page is
     address: 3 index.html#p-corta-vento
-    page at: 1078
     product: Corta Vento Colapsável, prod-corta-vento
     product box: 667
-    product at: 703
-    bar at: -1078
     open tiles: Corta Vento Colapsável
     tile words: none + none + none + none
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10%
@@ -7113,17 +7100,14 @@
     menu: shows, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 14, 0)
-    progress: matrix(0, 0, 0, 1, 0, 0)
     lit panels: #produtos/0/1/2 + #prod-corta-vento
     focus: nothing
+- its place: kept
 - Reload: text/html /index.html#p-corta-vento
 - the page is
     address: 3 index.html#p-corta-vento
-    page at: 1078
     product: Corta Vento Colapsável, prod-corta-vento
     product box: 667
-    product at: 703
-    bar at: -1078
     open tiles: Corta Vento Colapsável
     tile words: none + none + none + none
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10%
@@ -7134,17 +7118,14 @@
     menu: shows, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 14, 0)
-    progress: matrix(0, 0, 0, 1, 0, 0)
     lit panels: #produtos/0/1/2 + #prod-corta-vento
     focus: nothing
+- its place: kept
 - close the product
     scroll: #produtos/0/1/2/0 into view {"block":"center","behavior":"smooth"}
     address: 3 index.html#p-corta-vento -> 3 index.html
-    page at: 1078 -> 1092
     product: Corta Vento Colapsável, prod-corta-vento -> -
     product box: 667 -> 0
-    product at: 703 -> -
-    bar at: -1078 -> -1092
     open tiles: Corta Vento Colapsável -> -
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
@@ -7152,7 +7133,6 @@
     focus: nothing -> #produtos/0/1/2/0
 - after 900 ms
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.276386, 0, 0, 1, 0, 0)
 - the address is /index.html
 
 ## 390 address: a link inside the page, then Back
