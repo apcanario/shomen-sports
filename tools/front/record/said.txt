@@ -320,7 +320,7 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.146516, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.144261, 0, 0, 1, 0, 0)
     still to come: 15 -> 12
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -346,7 +346,7 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.146516, 0, 0, 1, 0, 0) -> matrix(0.34049, 0, 0, 1, 0, 0)
+    progress: matrix(0.144261, 0, 0, 1, 0, 0) -> matrix(0.335249, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 86 -> 04 + 04 + 2025 + 04
     still to come: 12 -> 7
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
@@ -366,7 +366,7 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.34049, 0, 0, 1, 0, 0) -> matrix(0.443879, 0, 0, 1, 0, 0)
+    progress: matrix(0.335249, 0, 0, 1, 0, 0) -> matrix(0.437048, 0, 0, 1, 0, 0)
     still to come: 7 -> 5
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -389,19 +389,21 @@
     moves #leonor-goncalves/2/1/4 transform 450ms after 320ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #leonor-goncalves/2/1/5 opacity 450ms after 370ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #leonor-goncalves/2/1/5 transform 450ms after 370ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #leonor-goncalves/2/1/6 opacity 450ms after 420.00000000000006ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #leonor-goncalves/2/1/6 transform 450ms after 420.00000000000006ms cubic-bezier(0.16, 1, 0.3, 1)
     moves body/3/0 fxBurst 500ms linear
     moves body/3/1 fxBurst 500ms linear
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.443879, 0, 0, 1, 0, 0) -> matrix(0.535217, 0, 0, 1, 0, 0)
+    progress: matrix(0.437048, 0, 0, 1, 0, 0) -> matrix(0.526979, 0, 0, 1, 0, 0)
     still to come: 5 -> 4
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
     moves body/3/4 fxGlitch 10000ms after 4000ms linear for ever
 - down to .roster li:nth-child(3)
-    page at: 2842 -> 3453
+    page at: 2842 -> 3452
     moves #andre-aguiar opacity 600ms after 80ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #andre-aguiar transform 600ms after 80ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #andre-aguiar/2/1/0 opacity 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
@@ -421,25 +423,29 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.535217, 0, 0, 1, 0, 0) -> matrix(0.650283, 0, 0, 1, 0, 0)
+    progress: matrix(0.526979, 0, 0, 1, 0, 0) -> matrix(0.640089, 0, 0, 1, 0, 0)
     still to come: 4 -> 3
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
     moves body/3/4 fxGlitch 10000ms after 4000ms linear for ever
 - down to #contacto
-    page at: 3453 -> 5247
+    page at: 3452 -> 5330
     section: Atletas -> Contacto
     moves #contacto/0/0 opacity 600ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #contacto/0/0 transform 600ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #contacto/0/0/2 transform 700ms after 250ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #martim-sa opacity 600ms after 240ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #martim-sa transform 600ms after 240ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #martim-sa/2/1/0 opacity 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #martim-sa/2/1/0 transform 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
     moves body/3/0 fxBurst 500ms linear
     moves body/3/1 fxBurst 500ms linear
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.650283, 0, 0, 1, 0, 0) -> matrix(0.991309, 0, 0, 1, 0, 0)
-    still to come: 3 -> 2
+    progress: matrix(0.640089, 0, 0, 1, 0, 0) -> matrix(0.991443, 0, 0, 1, 0, 0)
+    still to come: 3 -> 1
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -481,7 +487,7 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.158055, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.154946, 0, 0, 1, 0, 0)
     still to come: 15 -> 12
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -507,7 +513,7 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.158055, 0, 0, 1, 0, 0) -> matrix(0.353597, 0, 0, 1, 0, 0)
+    progress: matrix(0.154946, 0, 0, 1, 0, 0) -> matrix(0.346643, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 86 -> 04 + 04 + 2025 + 04
     still to come: 12 -> 7
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
@@ -527,7 +533,7 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.353597, 0, 0, 1, 0, 0) -> matrix(0.459777, 0, 0, 1, 0, 0)
+    progress: matrix(0.346643, 0, 0, 1, 0, 0) -> matrix(0.450735, 0, 0, 1, 0, 0)
     still to come: 7 -> 5
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -550,19 +556,21 @@
     moves #leonor-goncalves/2/1/4 transform 450ms after 320ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #leonor-goncalves/2/1/5 opacity 450ms after 370ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #leonor-goncalves/2/1/5 transform 450ms after 370ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #leonor-goncalves/2/1/6 opacity 450ms after 420.00000000000006ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #leonor-goncalves/2/1/6 transform 450ms after 420.00000000000006ms cubic-bezier(0.16, 1, 0.3, 1)
     moves body/3/0 fxBurst 500ms linear
     moves body/3/1 fxBurst 500ms linear
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.459777, 0, 0, 1, 0, 0) -> matrix(0.553799, 0, 0, 1, 0, 0)
+    progress: matrix(0.450735, 0, 0, 1, 0, 0) -> matrix(0.542908, 0, 0, 1, 0, 0)
     still to come: 5 -> 4
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
     moves body/3/4 fxGlitch 10000ms after 4000ms linear for ever
 - down to .roster li:nth-child(3)
-    page at: 2733 -> 3327
+    page at: 2733 -> 3342
     moves #andre-aguiar opacity 600ms after 80ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #andre-aguiar transform 600ms after 80ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #andre-aguiar/2/1/0 opacity 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
@@ -582,40 +590,28 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.553799, 0, 0, 1, 0, 0) -> matrix(0.674164, 0, 0, 1, 0, 0)
+    progress: matrix(0.542908, 0, 0, 1, 0, 0) -> matrix(0.663886, 0, 0, 1, 0, 0)
     still to come: 4 -> 3
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
     moves body/3/4 fxGlitch 10000ms after 4000ms linear for ever
 - down to #contacto
-    page at: 3327 -> 4935
+    page at: 3342 -> 5034
     section: Atletas -> Contacto
     moves #contacto/0/0 opacity 600ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #contacto/0/0 transform 600ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #contacto/0/0/2 transform 700ms after 250ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #santiago-goncalves opacity 600ms after 240ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #santiago-goncalves transform 600ms after 240ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #santiago-goncalves/2/1/0 opacity 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #santiago-goncalves/2/1/0 transform 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #santiago-goncalves/2/1/1 opacity 450ms after 169.99999999999997ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #santiago-goncalves/2/1/1 transform 450ms after 169.99999999999997ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #santiago-goncalves/2/1/2 opacity 450ms after 220ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #santiago-goncalves/2/1/2 transform 450ms after 220ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #santiago-goncalves/2/1/3 opacity 450ms after 270ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #santiago-goncalves/2/1/3 transform 450ms after 270ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #santiago-goncalves/2/1/4 opacity 450ms after 320ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #santiago-goncalves/2/1/4 transform 450ms after 320ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #santiago-goncalves/2/1/5 opacity 450ms after 370ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #santiago-goncalves/2/1/5 transform 450ms after 370ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #santiago-goncalves/2/1/6 opacity 450ms after 420.00000000000006ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #santiago-goncalves/2/1/6 transform 450ms after 420.00000000000006ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #martim-sa opacity 600ms after 240ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #martim-sa transform 600ms after 240ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #martim-sa/2/1/0 opacity 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #martim-sa/2/1/0 transform 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
     moves body/3/0 fxBurst 500ms linear
     moves body/3/1 fxBurst 500ms linear
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.674164, 0, 0, 1, 0, 0) -> matrix(1, 0, 0, 1, 0, 0)
+    progress: matrix(0.663886, 0, 0, 1, 0, 0) -> matrix(1, 0, 0, 1, 0, 0)
     still to come: 3 -> 1
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -670,7 +666,7 @@
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.249173, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.242424, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 86 -> 04 + 04 + 2025 + 04
     still to come: 15 -> 9
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
@@ -699,7 +695,7 @@
     moves body/3/4 fxBurst 500ms linear
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.249173, 0, 0, 1, 0, 0) -> matrix(0.438258, 0, 0, 1, 0, 0)
+    progress: matrix(0.242424, 0, 0, 1, 0, 0) -> matrix(0.426388, 0, 0, 1, 0, 0)
     still to come: 9 -> 5
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -724,6 +720,8 @@
     moves #leonor-goncalves/2/1/4 transform 450ms after 320ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #leonor-goncalves/2/1/5 opacity 450ms after 370ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #leonor-goncalves/2/1/5 transform 450ms after 370ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #leonor-goncalves/2/1/6 opacity 450ms after 420.00000000000006ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #leonor-goncalves/2/1/6 transform 450ms after 420.00000000000006ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #nav-menu/0/4 transform 450ms cubic-bezier(0.16, 1, 0.3, 1)
     moves body/3/0 fxBurst 500ms linear
     moves body/3/1 fxBurst 500ms linear
@@ -733,7 +731,7 @@
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
     dot: matrix(1, 0, 0, 1, 98.6, 0) -> matrix(1, 0, 0, 1, 212.7, 0)
-    progress: matrix(0.438258, 0, 0, 1, 0, 0) -> matrix(0.569184, 0, 0, 1, 0, 0)
+    progress: matrix(0.426388, 0, 0, 1, 0, 0) -> matrix(0.553768, 0, 0, 1, 0, 0)
     still to come: 5 -> 4
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -764,7 +762,7 @@
     moves body/3/4 fxBurst 500ms linear
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.569184, 0, 0, 1, 0, 0) -> matrix(0.642503, 0, 0, 1, 0, 0)
+    progress: matrix(0.553768, 0, 0, 1, 0, 0) -> matrix(0.625101, 0, 0, 1, 0, 0)
     still to come: 4 -> 3
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -774,32 +772,8 @@
     moves body/3/5 fxGlitch 14000ms after 9000ms linear for ever
 - down to .roster li:nth-child(3)
     page at: 2331 -> 2706
-    moves #martim-sa opacity 600ms after 160ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #martim-sa transform 600ms after 160ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #martim-sa/2/1/0 opacity 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #martim-sa/2/1/0 transform 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves body/3/0 fxBurst 500ms linear
-    moves body/3/1 fxBurst 500ms linear
-    moves body/3/2 fxBurst 500ms linear
-    moves body/3/3 fxBurst 500ms linear
-    moves body/3/4 fxBurst 500ms linear
-    moves body/3/5 fxBurst 500ms linear
-- after 900 ms
-    progress: matrix(0.642503, 0, 0, 1, 0, 0) -> matrix(0.745865, 0, 0, 1, 0, 0)
-    still to come: 3 -> 2
-    moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
-    moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
-    moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
-    moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
-    moves body/3/4 fxGlitch 10000ms after 4000ms linear for ever
-    moves body/3/5 fxGlitch 14000ms after 9000ms linear for ever
-- down to #contacto
-    page at: 2706 -> 3628
-    moves #contacto/0/0 opacity 600ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #contacto/0/0 transform 600ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #contacto/0/0/2 transform 700ms after 250ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #santiago-goncalves opacity 600ms after 240ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #santiago-goncalves transform 600ms after 240ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #santiago-goncalves opacity 600ms after 160ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #santiago-goncalves transform 600ms after 160ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #santiago-goncalves/2/1/0 opacity 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #santiago-goncalves/2/1/0 transform 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #santiago-goncalves/2/1/1 opacity 450ms after 169.99999999999997ms cubic-bezier(0.16, 1, 0.3, 1)
@@ -814,6 +788,8 @@
     moves #santiago-goncalves/2/1/5 transform 450ms after 370ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #santiago-goncalves/2/1/6 opacity 450ms after 420.00000000000006ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #santiago-goncalves/2/1/6 transform 450ms after 420.00000000000006ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #santiago-goncalves/2/1/7 opacity 450ms after 470.00000000000006ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #santiago-goncalves/2/1/7 transform 450ms after 470.00000000000006ms cubic-bezier(0.16, 1, 0.3, 1)
     moves body/3/0 fxBurst 500ms linear
     moves body/3/1 fxBurst 500ms linear
     moves body/3/2 fxBurst 500ms linear
@@ -821,7 +797,31 @@
     moves body/3/4 fxBurst 500ms linear
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.745865, 0, 0, 1, 0, 0) -> matrix(1, 0, 0, 1, 0, 0)
+    progress: matrix(0.625101, 0, 0, 1, 0, 0) -> matrix(0.725664, 0, 0, 1, 0, 0)
+    still to come: 3 -> 2
+    moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
+    moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
+    moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
+    moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
+    moves body/3/4 fxGlitch 10000ms after 4000ms linear for ever
+    moves body/3/5 fxGlitch 14000ms after 9000ms linear for ever
+- down to #contacto
+    page at: 2706 -> 3729
+    moves #contacto/0/0 opacity 600ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #contacto/0/0 transform 600ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #contacto/0/0/2 transform 700ms after 250ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #martim-sa opacity 600ms after 240ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #martim-sa transform 600ms after 240ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #martim-sa/2/1/0 opacity 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #martim-sa/2/1/0 transform 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves body/3/0 fxBurst 500ms linear
+    moves body/3/1 fxBurst 500ms linear
+    moves body/3/2 fxBurst 500ms linear
+    moves body/3/3 fxBurst 500ms linear
+    moves body/3/4 fxBurst 500ms linear
+    moves body/3/5 fxBurst 500ms linear
+- after 900 ms
+    progress: matrix(0.725664, 0, 0, 1, 0, 0) -> matrix(1, 0, 0, 1, 0, 0)
     still to come: 2 -> 0
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -874,7 +874,7 @@
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.21058, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.20712, 0, 0, 1, 0, 0)
     still to come: 15 -> 10
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -903,7 +903,7 @@
     moves body/3/4 fxBurst 500ms linear
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.21058, 0, 0, 1, 0, 0) -> matrix(0.44166, 0, 0, 1, 0, 0)
+    progress: matrix(0.20712, 0, 0, 1, 0, 0) -> matrix(0.434404, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 86 -> 04 + 04 + 2025 + 04
     still to come: 10 -> 6
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
@@ -924,7 +924,7 @@
     moves body/3/4 fxBurst 500ms linear
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.44166, 0, 0, 1, 0, 0) -> matrix(0.565173, 0, 0, 1, 0, 0)
+    progress: matrix(0.434404, 0, 0, 1, 0, 0) -> matrix(0.555887, 0, 0, 1, 0, 0)
     still to come: 6 -> 5
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -935,20 +935,6 @@
 - down to #atletas
     page at: 2233 -> 2616
     section: Produtos -> Atletas
-    moves #andre-aguiar opacity 600ms after 80ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #andre-aguiar transform 600ms after 80ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #andre-aguiar/2/1/0 opacity 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #andre-aguiar/2/1/0 transform 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #andre-aguiar/2/1/1 opacity 450ms after 169.99999999999997ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #andre-aguiar/2/1/1 transform 450ms after 169.99999999999997ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #andre-aguiar/2/1/2 opacity 450ms after 220ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #andre-aguiar/2/1/2 transform 450ms after 220ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #andre-aguiar/2/1/3 opacity 450ms after 270ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #andre-aguiar/2/1/3 transform 450ms after 270ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #andre-aguiar/2/1/4 opacity 450ms after 320ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #andre-aguiar/2/1/4 transform 450ms after 320ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #andre-aguiar/2/1/5 opacity 450ms after 370ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #andre-aguiar/2/1/5 transform 450ms after 370ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #leonor-goncalves opacity 600ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #leonor-goncalves transform 600ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #leonor-goncalves/2/1/0 opacity 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
@@ -963,6 +949,8 @@
     moves #leonor-goncalves/2/1/4 transform 450ms after 320ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #leonor-goncalves/2/1/5 opacity 450ms after 370ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #leonor-goncalves/2/1/5 transform 450ms after 370ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #leonor-goncalves/2/1/6 opacity 450ms after 420.00000000000006ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #leonor-goncalves/2/1/6 transform 450ms after 420.00000000000006ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #nav-menu/0/4 transform 450ms cubic-bezier(0.16, 1, 0.3, 1)
     moves body/3/0 fxBurst 500ms linear
     moves body/3/1 fxBurst 500ms linear
@@ -972,8 +960,8 @@
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
     dot: matrix(1, 0, 0, 1, 98.6, 0) -> matrix(1, 0, 0, 1, 212.7, 0)
-    progress: matrix(0.565173, 0, 0, 1, 0, 0) -> matrix(0.662111, 0, 0, 1, 0, 0)
-    still to come: 5 -> 3
+    progress: matrix(0.555887, 0, 0, 1, 0, 0) -> matrix(0.651232, 0, 0, 1, 0, 0)
+    still to come: 5 -> 4
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -982,32 +970,22 @@
     moves body/3/5 fxGlitch 14000ms after 9000ms linear for ever
 - down to .roster li:nth-child(3)
     page at: 2616 -> 3126
-    moves #martim-sa opacity 600ms after 160ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #martim-sa transform 600ms after 160ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #martim-sa/2/1/0 opacity 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #martim-sa/2/1/0 transform 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves body/3/0 fxBurst 500ms linear
-    moves body/3/1 fxBurst 500ms linear
-    moves body/3/2 fxBurst 500ms linear
-    moves body/3/3 fxBurst 500ms linear
-    moves body/3/4 fxBurst 500ms linear
-    moves body/3/5 fxBurst 500ms linear
-- after 900 ms
-    progress: matrix(0.662111, 0, 0, 1, 0, 0) -> matrix(0.791192, 0, 0, 1, 0, 0)
-    still to come: 3 -> 2
-    moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
-    moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
-    moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
-    moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
-    moves body/3/4 fxGlitch 10000ms after 4000ms linear for ever
-    moves body/3/5 fxGlitch 14000ms after 9000ms linear for ever
-- down to #contacto
-    page at: 3126 -> 3951
-    moves #contacto/0/0 opacity 600ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #contacto/0/0 transform 600ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #contacto/0/0/2 transform 700ms after 250ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #santiago-goncalves opacity 600ms after 240ms cubic-bezier(0.16, 1, 0.3, 1)
-    moves #santiago-goncalves transform 600ms after 240ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #andre-aguiar opacity 600ms after 80ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #andre-aguiar transform 600ms after 80ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #andre-aguiar/2/1/0 opacity 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #andre-aguiar/2/1/0 transform 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #andre-aguiar/2/1/1 opacity 450ms after 169.99999999999997ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #andre-aguiar/2/1/1 transform 450ms after 169.99999999999997ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #andre-aguiar/2/1/2 opacity 450ms after 220ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #andre-aguiar/2/1/2 transform 450ms after 220ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #andre-aguiar/2/1/3 opacity 450ms after 270ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #andre-aguiar/2/1/3 transform 450ms after 270ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #andre-aguiar/2/1/4 opacity 450ms after 320ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #andre-aguiar/2/1/4 transform 450ms after 320ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #andre-aguiar/2/1/5 opacity 450ms after 370ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #andre-aguiar/2/1/5 transform 450ms after 370ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #santiago-goncalves opacity 600ms after 160ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #santiago-goncalves transform 600ms after 160ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #santiago-goncalves/2/1/0 opacity 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #santiago-goncalves/2/1/0 transform 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #santiago-goncalves/2/1/1 opacity 450ms after 169.99999999999997ms cubic-bezier(0.16, 1, 0.3, 1)
@@ -1022,6 +1000,8 @@
     moves #santiago-goncalves/2/1/5 transform 450ms after 370ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #santiago-goncalves/2/1/6 opacity 450ms after 420.00000000000006ms cubic-bezier(0.16, 1, 0.3, 1)
     moves #santiago-goncalves/2/1/6 transform 450ms after 420.00000000000006ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #santiago-goncalves/2/1/7 opacity 450ms after 470.00000000000006ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #santiago-goncalves/2/1/7 transform 450ms after 470.00000000000006ms cubic-bezier(0.16, 1, 0.3, 1)
     moves body/3/0 fxBurst 500ms linear
     moves body/3/1 fxBurst 500ms linear
     moves body/3/2 fxBurst 500ms linear
@@ -1029,7 +1009,31 @@
     moves body/3/4 fxBurst 500ms linear
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.791192, 0, 0, 1, 0, 0) -> matrix(1, 0, 0, 1, 0, 0)
+    progress: matrix(0.651232, 0, 0, 1, 0, 0) -> matrix(0.778193, 0, 0, 1, 0, 0)
+    still to come: 4 -> 2
+    moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
+    moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
+    moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
+    moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
+    moves body/3/4 fxGlitch 10000ms after 4000ms linear for ever
+    moves body/3/5 fxGlitch 14000ms after 9000ms linear for ever
+- down to #contacto
+    page at: 3126 -> 4017
+    moves #contacto/0/0 opacity 600ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #contacto/0/0 transform 600ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #contacto/0/0/2 transform 700ms after 250ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #martim-sa opacity 600ms after 240ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #martim-sa transform 600ms after 240ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #martim-sa/2/1/0 opacity 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves #martim-sa/2/1/0 transform 450ms after 120ms cubic-bezier(0.16, 1, 0.3, 1)
+    moves body/3/0 fxBurst 500ms linear
+    moves body/3/1 fxBurst 500ms linear
+    moves body/3/2 fxBurst 500ms linear
+    moves body/3/3 fxBurst 500ms linear
+    moves body/3/4 fxBurst 500ms linear
+    moves body/3/5 fxBurst 500ms linear
+- after 900 ms
+    progress: matrix(0.778193, 0, 0, 1, 0, 0) -> matrix(1, 0, 0, 1, 0, 0)
     still to come: 2 -> 0
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -1082,7 +1086,7 @@
 - after 900 ms
     product box: 0 -> 1676
     tile words: none + none + none + none -> FECHAR → + none + none + none
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.30294, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1112,7 +1116,7 @@
     tile words: ABRIR → + none + none + none -> none + none + none + none
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.141431, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.139324, 0, 0, 1, 0, 0)
     lit panels: #prod-kit -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -1140,7 +1144,7 @@
 - after 900 ms
     product box: 0 -> 1066
     tile words: none + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.141431, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0.139324, 0, 0, 1, 0, 0) -> matrix(0.30294, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1170,7 +1174,7 @@
     tile words: none + ABRIR → + none + none -> none + none + none + none
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.155807, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.153279, 0, 0, 1, 0, 0)
     lit panels: #prod-cintos -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -1198,7 +1202,7 @@
 - after 900 ms
     product box: 0 -> 985
     tile words: none + none + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.155807, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
+    progress: matrix(0.153279, 0, 0, 1, 0, 0) -> matrix(0.34267, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1226,7 +1230,7 @@
     tile words: none + none + ABRIR → + none -> none + none + none + none
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.20473, 0, 0, 1, 0, 0)
+    progress: matrix(0.34267, 0, 0, 1, 0, 0) -> matrix(0.201329, 0, 0, 1, 0, 0)
     lit panels: #prod-corta-vento -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -1254,7 +1258,7 @@
 - after 900 ms
     product box: 0 -> 1046
     tile words: none + none + none + none -> none + none + none + FECHAR →
-    progress: matrix(0.20473, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
+    progress: matrix(0.201329, 0, 0, 1, 0, 0) -> matrix(0.34267, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1282,7 +1286,7 @@
     tile words: none + none + none + ABRIR → -> none + none + none + none
     picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.202676, 0, 0, 1, 0, 0)
+    progress: matrix(0.34267, 0, 0, 1, 0, 0) -> matrix(0.199342, 0, 0, 1, 0, 0)
     lit panels: #prod-tshirt -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -1339,7 +1343,7 @@
     product box: 0 -> 784
     tile words: none + none + none + none -> FECHAR → + none + none + none
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.268359, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -1365,7 +1369,7 @@
     tile words: ABRIR → + none + none + none -> none + none + none + none
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.227666, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.224537, 0, 0, 1, 0, 0)
     lit panels: #prod-kit -> -
 - tap cintos
     address: 2 index.html -> 2 index.html#p-cintos
@@ -1386,7 +1390,7 @@
 - after 900 ms
     product box: 0 -> 640
     tile words: none + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.227666, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.224537, 0, 0, 1, 0, 0) -> matrix(0.268359, 0, 0, 1, 0, 0)
 - tap cintos again
     address: 2 index.html#p-cintos -> 2 index.html
     open tiles: Conjunto 2 Cintos (Aka + Ao) -> -
@@ -1406,7 +1410,7 @@
     tile words: none + ABRIR → + none + none -> none + none + none + none
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.231479, 0, 0, 1, 0, 0)
     lit panels: #prod-cintos -> -
 - tap corta-vento
     address: 2 index.html -> 2 index.html#p-corta-vento
@@ -1425,7 +1429,7 @@
 - after 900 ms
     product box: 0 -> 640
     tile words: none + none + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.231479, 0, 0, 1, 0, 0) -> matrix(0.268359, 0, 0, 1, 0, 0)
 - tap corta-vento again
     address: 2 index.html#p-corta-vento -> 2 index.html
     open tiles: Corta Vento Colapsável -> -
@@ -1443,7 +1447,7 @@
     tile words: none + none + ABRIR → + none -> none + none + none + none
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.231479, 0, 0, 1, 0, 0)
     lit panels: #prod-corta-vento -> -
 - tap tshirt
     address: 2 index.html -> 2 index.html#p-tshirt
@@ -1462,7 +1466,7 @@
 - after 900 ms
     product box: 0 -> 640
     tile words: none + none + none + none -> none + none + none + FECHAR →
-    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.231479, 0, 0, 1, 0, 0) -> matrix(0.268359, 0, 0, 1, 0, 0)
 - tap tshirt again
     address: 2 index.html#p-tshirt -> 2 index.html
     open tiles: T-Shirt Técnica Preta -> -
@@ -1480,7 +1484,7 @@
     tile words: none + none + none + ABRIR → -> none + none + none + none
     picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.231479, 0, 0, 1, 0, 0)
     lit panels: #prod-tshirt -> -
 
 ## 360 products: from one to the next
@@ -1527,7 +1531,7 @@
 - after 900 ms
     product box: 0 -> 1715
     tile words: none + none + none + none -> FECHAR → + none + none + none
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.283804, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.279436, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1554,7 +1558,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.283804, 0, 0, 1, 0, 0) -> matrix(0.237735, 0, 0, 1, 0, 0)
+    progress: matrix(0.279436, 0, 0, 1, 0, 0) -> matrix(0.234662, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1583,7 +1587,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.237735, 0, 0, 1, 0, 0) -> matrix(0.285714, 0, 0, 1, 0, 0)
+    progress: matrix(0.234662, 0, 0, 1, 0, 0) -> matrix(0.281974, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1610,7 +1614,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: none + none + ABRIR → + none -> none + none + none + FECHAR →
-    progress: matrix(0.285714, 0, 0, 1, 0, 0) -> matrix(0.283001, 0, 0, 1, 0, 0)
+    progress: matrix(0.281974, 0, 0, 1, 0, 0) -> matrix(0.279331, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1639,7 +1643,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: none + none + none + ABRIR → -> FECHAR → + none + none + none
-    progress: matrix(0.283001, 0, 0, 1, 0, 0) -> matrix(0.21452, 0, 0, 1, 0, 0)
+    progress: matrix(0.279331, 0, 0, 1, 0, 0) -> matrix(0.212015, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1689,7 +1693,7 @@
 - after 900 ms
     product box: 0 -> 1676
     tile words: none + none + none + none -> FECHAR → + none + none + none
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.30294, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1716,7 +1720,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.254124, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.25, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1745,7 +1749,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.254124, 0, 0, 1, 0, 0) -> matrix(0.291385, 0, 0, 1, 0, 0)
+    progress: matrix(0.25, 0, 0, 1, 0, 0) -> matrix(0.286545, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1772,7 +1776,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: none + none + ABRIR → + none -> none + none + none + FECHAR →
-    progress: matrix(0.291385, 0, 0, 1, 0, 0) -> matrix(0.288462, 0, 0, 1, 0, 0)
+    progress: matrix(0.286545, 0, 0, 1, 0, 0) -> matrix(0.283717, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1801,7 +1805,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: none + none + none + ABRIR → -> FECHAR → + none + none + none
-    progress: matrix(0.288462, 0, 0, 1, 0, 0) -> matrix(0.230676, 0, 0, 1, 0, 0)
+    progress: matrix(0.283717, 0, 0, 1, 0, 0) -> matrix(0.227239, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -1857,7 +1861,7 @@
     product box: 0 -> 1676
     tile words: none + none + none + none -> FECHAR → + none + none + none
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.254934, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.248132, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -1884,7 +1888,7 @@
     moves #produtos/0/1/1/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.254934, 0, 0, 1, 0, 0) -> matrix(0.188145, 0, 0, 1, 0, 0)
+    progress: matrix(0.248132, 0, 0, 1, 0, 0) -> matrix(0.184377, 0, 0, 1, 0, 0)
 - tap corta-vento
     address: 2 index.html#p-cintos -> 2 index.html#p-corta-vento
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> Corta Vento Colapsável, prod-corta-vento
@@ -1904,7 +1908,7 @@
     moves #produtos/0/1/2/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.188145, 0, 0, 1, 0, 0) -> matrix(0.191871, 0, 0, 1, 0, 0)
+    progress: matrix(0.184377, 0, 0, 1, 0, 0) -> matrix(0.187993, 0, 0, 1, 0, 0)
 - tap tshirt
     address: 2 index.html#p-corta-vento -> 2 index.html#p-tshirt
     product: Corta Vento Colapsável, prod-corta-vento -> T-Shirt Técnica Preta, prod-tshirt
@@ -1924,7 +1928,7 @@
     moves #produtos/0/1/3/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
     tile words: none + none + ABRIR → + none -> none + none + none + FECHAR →
-    progress: matrix(0.191871, 0, 0, 1, 0, 0) -> matrix(0.187311, 0, 0, 1, 0, 0)
+    progress: matrix(0.187993, 0, 0, 1, 0, 0) -> matrix(0.183577, 0, 0, 1, 0, 0)
 - tap kit
     address: 2 index.html#p-tshirt -> 2 index.html#p-kit
     product: T-Shirt Técnica Preta, prod-tshirt -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), prod-kit
@@ -1946,7 +1950,7 @@
     moves #produtos/0/1/3/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
     tile words: none + none + none + ABRIR → -> FECHAR → + none + none + none
-    progress: matrix(0.187311, 0, 0, 1, 0, 0) -> matrix(0.174714, 0, 0, 1, 0, 0)
+    progress: matrix(0.183577, 0, 0, 1, 0, 0) -> matrix(0.17146, 0, 0, 1, 0, 0)
 
 ## 1440 products: from one to the next
 - ready
@@ -1998,7 +2002,7 @@
     product box: 0 -> 784
     tile words: none + none + none + none -> FECHAR → + none + none + none
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.268359, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -2025,7 +2029,7 @@
     moves #produtos/0/1/1/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.231479, 0, 0, 1, 0, 0)
 - tap corta-vento
     address: 2 index.html#p-cintos -> 2 index.html#p-corta-vento
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> Corta Vento Colapsável, prod-corta-vento
@@ -2080,7 +2084,7 @@
     moves #produtos/0/1/3/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
     tile words: none + none + none + ABRIR → -> FECHAR → + none + none + none
-    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.227666, 0, 0, 1, 0, 0)
+    progress: matrix(0.231479, 0, 0, 1, 0, 0) -> matrix(0.224537, 0, 0, 1, 0, 0)
 
 ## 390 products: Fechar, Escape
 - ready
@@ -2118,7 +2122,7 @@
 - after 900 ms
     product box: 0 -> 1676
     tile words: none + none + none + none -> FECHAR → + none + none + none
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.30294, 0, 0, 1, 0, 0)
 - tap Fechar
     scroll: #produtos/0/1/0/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-kit -> 2 index.html
@@ -2145,7 +2149,7 @@
     tile words: ABRIR → + none + none + none -> none + none + none + none
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.141431, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.139324, 0, 0, 1, 0, 0)
     lit panels: #prod-kit -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -2164,7 +2168,7 @@
 - after 900 ms
     product box: 0 -> 1676
     tile words: none + none + none + none -> FECHAR → + none + none + none
-    progress: matrix(0.141431, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0.139324, 0, 0, 1, 0, 0) -> matrix(0.30294, 0, 0, 1, 0, 0)
 - Escape
     scroll: #produtos/0/1/0/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-kit -> 2 index.html
@@ -2186,7 +2190,7 @@
     product at: 878 -> -
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.141431, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.139324, 0, 0, 1, 0, 0)
     lit panels: #prod-kit -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -2206,7 +2210,7 @@
 - after 900 ms
     product box: 0 -> 1066
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.141431, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0.139324, 0, 0, 1, 0, 0) -> matrix(0.30294, 0, 0, 1, 0, 0)
 - tap Fechar
     scroll: #produtos/0/1/1/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-cintos -> 2 index.html
@@ -2236,7 +2240,7 @@
     tile words: none + ABRIR → + none + none -> none + none + none + none
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.155807, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.153279, 0, 0, 1, 0, 0)
     lit panels: #prod-cintos -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -2255,7 +2259,7 @@
 - after 900 ms
     product box: 0 -> 1066
     tile words: none + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.155807, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0.153279, 0, 0, 1, 0, 0) -> matrix(0.30294, 0, 0, 1, 0, 0)
 - Escape
     scroll: #produtos/0/1/1/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-cintos -> 2 index.html
@@ -2277,7 +2281,7 @@
     product at: 878 -> -
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.155807, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.153279, 0, 0, 1, 0, 0)
     lit panels: #prod-cintos -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -2297,7 +2301,7 @@
 - after 900 ms
     product box: 0 -> 985
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.155807, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
+    progress: matrix(0.153279, 0, 0, 1, 0, 0) -> matrix(0.34267, 0, 0, 1, 0, 0)
 - tap Fechar
     scroll: #produtos/0/1/2/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-corta-vento -> 2 index.html
@@ -2327,7 +2331,7 @@
     tile words: none + none + ABRIR → + none -> none + none + none + none
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.20473, 0, 0, 1, 0, 0)
+    progress: matrix(0.34267, 0, 0, 1, 0, 0) -> matrix(0.201329, 0, 0, 1, 0, 0)
     lit panels: #prod-corta-vento -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -2346,7 +2350,7 @@
 - after 900 ms
     product box: 0 -> 985
     tile words: none + none + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.20473, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
+    progress: matrix(0.201329, 0, 0, 1, 0, 0) -> matrix(0.34267, 0, 0, 1, 0, 0)
 - Escape
     address: 2 index.html#p-corta-vento -> 2 index.html
     open tiles: Corta Vento Colapsável -> -
@@ -2361,7 +2365,7 @@
     product at: 88 -> -
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.291385, 0, 0, 1, 0, 0)
+    progress: matrix(0.34267, 0, 0, 1, 0, 0) -> matrix(0.286545, 0, 0, 1, 0, 0)
     lit panels: #prod-corta-vento -> -
 - tap tshirt
     scroll: to 1725, smooth
@@ -2376,7 +2380,7 @@
 - after 900 ms
     product box: 0 -> 1046
     tile words: none + none + ABRIR → + none -> none + none + none + FECHAR →
-    progress: matrix(0.291385, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
+    progress: matrix(0.286545, 0, 0, 1, 0, 0) -> matrix(0.34267, 0, 0, 1, 0, 0)
 - tap Fechar
     scroll: #produtos/0/1/3/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-tshirt -> 2 index.html
@@ -2406,7 +2410,7 @@
     tile words: none + none + none + ABRIR → -> none + none + none + none
     picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.202676, 0, 0, 1, 0, 0)
+    progress: matrix(0.34267, 0, 0, 1, 0, 0) -> matrix(0.199342, 0, 0, 1, 0, 0)
     lit panels: #prod-tshirt -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -2425,7 +2429,7 @@
 - after 900 ms
     product box: 0 -> 1046
     tile words: none + none + none + none -> none + none + none + FECHAR →
-    progress: matrix(0.202676, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
+    progress: matrix(0.199342, 0, 0, 1, 0, 0) -> matrix(0.34267, 0, 0, 1, 0, 0)
 - Escape
     address: 2 index.html#p-tshirt -> 2 index.html
     open tiles: T-Shirt Técnica Preta -> -
@@ -2440,11 +2444,11 @@
     product at: 88 -> -
     picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.288462, 0, 0, 1, 0, 0)
+    progress: matrix(0.34267, 0, 0, 1, 0, 0) -> matrix(0.283717, 0, 0, 1, 0, 0)
     lit panels: #prod-tshirt -> -
 - Escape, nothing is open
 - after 900 ms
-    progress: matrix(0.288462, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
+    progress: matrix(0.283717, 0, 0, 1, 0, 0) -> matrix(0.34267, 0, 0, 1, 0, 0)
 
 ## 1440 products: Fechar, Escape
 - ready
@@ -2482,7 +2486,7 @@
     product box: 0 -> 784
     tile words: none + none + none + none -> FECHAR → + none + none + none
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.268359, 0, 0, 1, 0, 0)
 - tap Fechar
     scroll: #produtos/0/1/0/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-kit -> 2 index.html
@@ -2500,7 +2504,7 @@
     tile words: ABRIR → + none + none + none -> none + none + none + none
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.227666, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.224537, 0, 0, 1, 0, 0)
     lit panels: #prod-kit -> -
 - tap kit
     address: 2 index.html -> 2 index.html#p-kit
@@ -2513,7 +2517,7 @@
 - after 900 ms
     product box: 0 -> 784
     tile words: none + none + none + none -> FECHAR → + none + none + none
-    progress: matrix(0.227666, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.224537, 0, 0, 1, 0, 0) -> matrix(0.268359, 0, 0, 1, 0, 0)
 - Escape
     address: 2 index.html#p-kit -> 2 index.html
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> -
@@ -2528,7 +2532,7 @@
     product at: 703 -> -
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.227666, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.224537, 0, 0, 1, 0, 0)
     lit panels: #prod-kit -> -
 - tap cintos
     address: 2 index.html -> 2 index.html#p-cintos
@@ -2542,7 +2546,7 @@
 - after 900 ms
     product box: 0 -> 640
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.227666, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.224537, 0, 0, 1, 0, 0) -> matrix(0.268359, 0, 0, 1, 0, 0)
 - tap Fechar
     scroll: #produtos/0/1/1/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-cintos -> 2 index.html
@@ -2560,7 +2564,7 @@
     tile words: none + ABRIR → + none + none -> none + none + none + none
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.231479, 0, 0, 1, 0, 0)
     lit panels: #prod-cintos -> -
 - tap cintos
     address: 2 index.html -> 2 index.html#p-cintos
@@ -2573,7 +2577,7 @@
 - after 900 ms
     product box: 0 -> 640
     tile words: none + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.231479, 0, 0, 1, 0, 0) -> matrix(0.268359, 0, 0, 1, 0, 0)
 - Escape
     address: 2 index.html#p-cintos -> 2 index.html
     open tiles: Conjunto 2 Cintos (Aka + Ao) -> -
@@ -2588,7 +2592,7 @@
     product at: 703 -> -
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.231479, 0, 0, 1, 0, 0)
     lit panels: #prod-cintos -> -
 - tap corta-vento
     address: 2 index.html -> 2 index.html#p-corta-vento
@@ -2602,7 +2606,7 @@
 - after 900 ms
     product box: 0 -> 640
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.231479, 0, 0, 1, 0, 0) -> matrix(0.268359, 0, 0, 1, 0, 0)
 - tap Fechar
     scroll: #produtos/0/1/2/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-corta-vento -> 2 index.html
@@ -2620,7 +2624,7 @@
     tile words: none + none + ABRIR → + none -> none + none + none + none
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.231479, 0, 0, 1, 0, 0)
     lit panels: #prod-corta-vento -> -
 - tap corta-vento
     address: 2 index.html -> 2 index.html#p-corta-vento
@@ -2633,7 +2637,7 @@
 - after 900 ms
     product box: 0 -> 640
     tile words: none + none + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.231479, 0, 0, 1, 0, 0) -> matrix(0.268359, 0, 0, 1, 0, 0)
 - Escape
     address: 2 index.html#p-corta-vento -> 2 index.html
     open tiles: Corta Vento Colapsável -> -
@@ -2648,7 +2652,7 @@
     product at: 703 -> -
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.231479, 0, 0, 1, 0, 0)
     lit panels: #prod-corta-vento -> -
 - tap tshirt
     address: 2 index.html -> 2 index.html#p-tshirt
@@ -2662,7 +2666,7 @@
 - after 900 ms
     product box: 0 -> 640
     tile words: none + none + ABRIR → + none -> none + none + none + FECHAR →
-    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.231479, 0, 0, 1, 0, 0) -> matrix(0.268359, 0, 0, 1, 0, 0)
 - tap Fechar
     scroll: #produtos/0/1/3/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-tshirt -> 2 index.html
@@ -2680,7 +2684,7 @@
     tile words: none + none + none + ABRIR → -> none + none + none + none
     picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.231479, 0, 0, 1, 0, 0)
     lit panels: #prod-tshirt -> -
 - tap tshirt
     address: 2 index.html -> 2 index.html#p-tshirt
@@ -2693,7 +2697,7 @@
 - after 900 ms
     product box: 0 -> 640
     tile words: none + none + none + none -> none + none + none + FECHAR →
-    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.231479, 0, 0, 1, 0, 0) -> matrix(0.268359, 0, 0, 1, 0, 0)
 - Escape
     address: 2 index.html#p-tshirt -> 2 index.html
     open tiles: T-Shirt Técnica Preta -> -
@@ -2708,11 +2712,11 @@
     product at: 703 -> -
     picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.231479, 0, 0, 1, 0, 0)
     lit panels: #prod-tshirt -> -
 - Escape, nothing is open
 - after 900 ms
-    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.231479, 0, 0, 1, 0, 0) -> matrix(0.268359, 0, 0, 1, 0, 0)
 
 ## 390 products: fast
 - ready
@@ -2758,7 +2762,7 @@
 - after 100 ms
     product box: 0 -> 766
     tile words: none + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.30294, 0, 0, 1, 0, 0)
 - the same one two times
     scroll: #produtos/0/1/1/0 into view {"block":"center","behavior":"smooth"}
     scroll: to 1525, smooth
@@ -2783,7 +2787,7 @@
     moves #produtos/0/2 grid-template-rows 548.7885663404604ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 100 ms
     product box: 1064 -> 299
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.155885, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.153329, 0, 0, 1, 0, 0)
 - after 100 ms open another
     scroll: to 1725, smooth
     address: 2 index.html -> 2 index.html#p-tshirt
@@ -2804,7 +2808,7 @@
 - after 900 ms
     product box: 293 -> 1046
     tile words: none + ABRIR → + none + none -> none + none + none + FECHAR →
-    progress: matrix(0.155885, 0, 0, 1, 0, 0) -> matrix(0.329954, 0, 0, 1, 0, 0)
+    progress: matrix(0.153329, 0, 0, 1, 0, 0) -> matrix(0.323822, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -2866,7 +2870,7 @@
 - after 100 ms
     product box: 459 -> 638
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 80.6706, 0)
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.244389, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.24084, 0, 0, 1, 0, 0)
 - after 100 ms close it
     address: 2 index.html#p-cintos -> 2 index.html
     open tiles: Conjunto 2 Cintos (Aka + Ao) -> -
@@ -2880,7 +2884,7 @@
 - after 100 ms
     product box: 638 -> 179
     dot: matrix(1, 0, 0, 1, 80.6706, 0) -> matrix(1, 0, 0, 1, 94.9319, 0)
-    progress: matrix(0.244389, 0, 0, 1, 0, 0) -> matrix(0.234858, 0, 0, 1, 0, 0)
+    progress: matrix(0.24084, 0, 0, 1, 0, 0) -> matrix(0.231579, 0, 0, 1, 0, 0)
 - after 100 ms open another
     address: 2 index.html -> 2 index.html#p-tshirt
     product: Conjunto 2 Cintos (Aka + Ao), prod-cintos -> T-Shirt Técnica Preta, prod-tshirt
@@ -2899,7 +2903,7 @@
     product box: 179 -> 640
     tile words: none + ABRIR → + none + none -> none + none + none + FECHAR →
     dot: matrix(1, 0, 0, 1, 94.9319, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.234858, 0, 0, 1, 0, 0) -> matrix(0.260954, 0, 0, 1, 0, 0)
+    progress: matrix(0.231579, 0, 0, 1, 0, 0) -> matrix(0.256911, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -2941,7 +2945,7 @@
     chosen small picture: none -> 1
 - after 900 ms
     product box: 0 -> 1676
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.30294, 0, 0, 1, 0, 0)
 - small picture 2
     page at: 1525 -> 1905
     product at: 288 -> -92
@@ -2949,7 +2953,7 @@
     focus: #produtos/0/1/0/0 -> #prod-kit/1/0/1/1/0
 - after 900 ms
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50%
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.288156, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.283862, 0, 0, 1, 0, 0)
 - Ver galeria completa
     gallery: - -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), 18 pictures, at 0
     page scrolls: visible -> hidden
@@ -2973,7 +2977,7 @@
     chosen small picture: 2 -> 1
     focus: #prod-kit/1/0/2 -> #produtos/0/1/1/0
 - after 900 ms
-    progress: matrix(0.288156, 0, 0, 1, 0, 0) -> matrix(0.254124, 0, 0, 1, 0, 0)
+    progress: matrix(0.283862, 0, 0, 1, 0, 0) -> matrix(0.25, 0, 0, 1, 0, 0)
 - Fechar
     scroll: #produtos/0/1/1/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-cintos -> 2 index.html
@@ -2986,14 +2990,14 @@
     product at: 878 -> -
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.254124, 0, 0, 1, 0, 0) -> matrix(0.155807, 0, 0, 1, 0, 0)
+    progress: matrix(0.25, 0, 0, 1, 0, 0) -> matrix(0.153279, 0, 0, 1, 0, 0)
 - Ler mais
     page at: 935 -> 1750
     more: LER MAIS, 0 high, opacity 0.00 -> LER MENOS, 4 high, opacity 0.00
     focus: #produtos/0/1/1/0 -> #compromisso/0/0/1/0/4
 - after 900 ms
     more: LER MENOS, 4 high, opacity 0.00 -> LER MENOS, 316 high, opacity 1.00
-    progress: matrix(0.155807, 0, 0, 1, 0, 0) -> matrix(0.354323, 0, 0, 1, 0, 0)
+    progress: matrix(0.153279, 0, 0, 1, 0, 0) -> matrix(0.34736, 0, 0, 1, 0, 0)
 
 ## 768 a finger
 - ready
@@ -3029,7 +3033,7 @@
 - after 900 ms
     product box: 0 -> 1676
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.254934, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.248132, 0, 0, 1, 0, 0)
 - small picture 2
     page at: 930 -> 2072
     product at: 747 -> -395
@@ -3037,7 +3041,7 @@
     focus: #produtos/0/1/0/0 -> #prod-kit/1/0/1/1/0
 - after 900 ms
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50%
-    progress: matrix(0.254934, 0, 0, 1, 0, 0) -> matrix(0.389254, 0, 0, 1, 0, 0)
+    progress: matrix(0.248132, 0, 0, 1, 0, 0) -> matrix(0.382006, 0, 0, 1, 0, 0)
 - Ver galeria completa
     gallery: - -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), 18 pictures, at 0
     page scrolls: visible -> hidden
@@ -3062,7 +3066,7 @@
     chosen small picture: 2 -> 1
     focus: #prod-kit/1/0/2 -> #produtos/0/1/1/0
 - after 900 ms
-    progress: matrix(0.389254, 0, 0, 1, 0, 0) -> matrix(0.190168, 0, 0, 1, 0, 0)
+    progress: matrix(0.382006, 0, 0, 1, 0, 0) -> matrix(0.18636, 0, 0, 1, 0, 0)
 - Fechar
     scroll: #produtos/0/1/1/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-cintos -> 2 index.html
@@ -3075,14 +3079,14 @@
     product at: 728 -> -
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.190168, 0, 0, 1, 0, 0) -> matrix(0.188871, 0, 0, 1, 0, 0)
+    progress: matrix(0.18636, 0, 0, 1, 0, 0) -> matrix(0.185111, 0, 0, 1, 0, 0)
 - Ler mais
     page at: 930 -> 1412
     more: LER MAIS, 0 high, opacity 0.00 -> LER MENOS, 4 high, opacity 0.00
     focus: #produtos/0/1/1/0 -> #compromisso/0/0/1/0/4
 - after 900 ms
     more: LER MENOS, 4 high, opacity 0.00 -> LER MENOS, 188 high, opacity 1.00
-    progress: matrix(0.188871, 0, 0, 1, 0, 0) -> matrix(0.388767, 0, 0, 1, 0, 0)
+    progress: matrix(0.185111, 0, 0, 1, 0, 0) -> matrix(0.378248, 0, 0, 1, 0, 0)
 
 ## 390 products: keys
 - ready
@@ -3128,7 +3132,7 @@
 - after 900 ms
     product box: 0 -> 1676
     tile words: none + none + none + none -> FECHAR → + none + none + none
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.30294, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -3155,7 +3159,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.254124, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.25, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -3179,7 +3183,7 @@
     product at: 878 -> -
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.254124, 0, 0, 1, 0, 0) -> matrix(0.155807, 0, 0, 1, 0, 0)
+    progress: matrix(0.25, 0, 0, 1, 0, 0) -> matrix(0.153279, 0, 0, 1, 0, 0)
     lit panels: #prod-cintos -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -3209,7 +3213,7 @@
 - after 900 ms
     product box: 0 -> 985
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.155807, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
+    progress: matrix(0.153279, 0, 0, 1, 0, 0) -> matrix(0.34267, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -3224,12 +3228,12 @@
 - Home on a tile
     product at: 48 -> 1813
 - End on a tile
-    product at: 1813 -> -4107
+    product at: 1813 -> -4207
 - Enter on Fechar
     scroll: #produtos/0/1/2/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-corta-vento -> 2 index.html
-    page at: 5920 -> 1212
-    product at: -4107 -> 601
+    page at: 6020 -> 1212
+    product at: -4207 -> 601
     open tiles: Corta Vento Colapsável -> -
     tile words: none + none + FECHAR → + none -> none + none + ABRIR → + none
     section: Contacto -> Produtos
@@ -3242,7 +3246,7 @@
     product at: 601 -> -
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.20473, 0, 0, 1, 0, 0)
+    progress: matrix(0.34267, 0, 0, 1, 0, 0) -> matrix(0.201329, 0, 0, 1, 0, 0)
     lit panels: #prod-corta-vento -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -3296,7 +3300,7 @@
     product box: 0 -> 784
     tile words: none + none + none + none -> FECHAR → + none + none + none
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.268359, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -3320,7 +3324,7 @@
     moves #produtos/0/1/1/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.231479, 0, 0, 1, 0, 0)
 - Space on cintos
     address: 2 index.html#p-cintos -> 2 index.html
     open tiles: Conjunto 2 Cintos (Aka + Ao) -> -
@@ -3353,7 +3357,7 @@
 - after 900 ms
     product box: 0 -> 640
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.231479, 0, 0, 1, 0, 0) -> matrix(0.268359, 0, 0, 1, 0, 0)
 - ArrowRight on a tile
 - ArrowDown on a tile
     product at: 703 -> 663
@@ -3367,13 +3371,13 @@
     product at: 663 -> 1781
     moves #nav-menu/0/4 transform 450ms cubic-bezier(0.16, 1, 0.3, 1)
 - End on a tile
-    product at: 1781 -> -2810
+    product at: 1781 -> -2876
     moves #nav-menu/0/4 transform 450ms cubic-bezier(0.16, 1, 0.3, 1)
 - Enter on Fechar
     scroll: #produtos/0/1/2/0 into view {"block":"center","behavior":"smooth"}
     address: 2 index.html#p-corta-vento -> 2 index.html
-    page at: 4591 -> 1078
-    product at: -2810 -> 703
+    page at: 4657 -> 1078
+    product at: -2876 -> 703
     open tiles: Corta Vento Colapsável -> -
     tile words: none + none + FECHAR → + none -> none + none + ABRIR → + none
     section: Atletas -> Produtos
@@ -3386,7 +3390,7 @@
     product at: 703 -> -
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.231479, 0, 0, 1, 0, 0)
     lit panels: #prod-corta-vento -> -
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -3462,7 +3466,7 @@
     menu: -, MENU
     section: Produtos
     dot: none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -3508,7 +3512,7 @@
     menu: shows, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -3572,7 +3576,7 @@
 - after 900 ms
     product box: 0 -> 1676
     tile words: none + none + none + none -> FECHAR → + none + none + none
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.30294, 0, 0, 1, 0, 0)
 - small picture 2
     page at: 1525 -> 1905
     product at: 288 -> -92
@@ -3596,7 +3600,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50%
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.288156, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.283862, 0, 0, 1, 0, 0)
     moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -3706,7 +3710,7 @@
     focus: #prod-kit/1/0/1/0/0 -> #produtos/0/1/1/0
 - after 900 ms
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.288156, 0, 0, 1, 0, 0) -> matrix(0.254124, 0, 0, 1, 0, 0)
+    progress: matrix(0.283862, 0, 0, 1, 0, 0) -> matrix(0.25, 0, 0, 1, 0, 0)
 - small picture 2
     page at: 1525 -> 1905
     product at: 288 -> -92
@@ -3730,7 +3734,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> 20250913_1801521-1600.webp "Cinto vermelho Shomen com etiqueta bordada" to 20250913_1801521.jpg, opacity 0.86, at 50% 50%
-    progress: matrix(0.254124, 0, 0, 1, 0, 0) -> matrix(0.317447, 0, 0, 1, 0, 0)
+    progress: matrix(0.25, 0, 0, 1, 0, 0) -> matrix(0.312295, 0, 0, 1, 0, 0)
     moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -3840,7 +3844,7 @@
     focus: #prod-cintos/1/0/1/0/0 -> #produtos/0/1/2/0
 - after 900 ms
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.317447, 0, 0, 1, 0, 0) -> matrix(0.291385, 0, 0, 1, 0, 0)
+    progress: matrix(0.312295, 0, 0, 1, 0, 0) -> matrix(0.286545, 0, 0, 1, 0, 0)
 - small picture 2
     chosen small picture: 1 -> 2
     focus: #produtos/0/1/2/0 -> #prod-corta-vento/1/0/1/1/0
@@ -3961,7 +3965,7 @@
     focus: #prod-corta-vento/1/0/1/0/0 -> #produtos/0/1/3/0
 - after 900 ms
     tile words: none + none + ABRIR → + none -> none + none + none + FECHAR →
-    progress: matrix(0.291385, 0, 0, 1, 0, 0) -> matrix(0.288462, 0, 0, 1, 0, 0)
+    progress: matrix(0.286545, 0, 0, 1, 0, 0) -> matrix(0.283717, 0, 0, 1, 0, 0)
 - small picture 2
     chosen small picture: 1 -> 2
     focus: #produtos/0/1/3/0 -> #prod-tshirt/1/0/1/1/0
@@ -4053,7 +4057,7 @@
     product box: 0 -> 784
     tile words: none + none + none + none -> FECHAR → + none + none + none
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.268359, 0, 0, 1, 0, 0)
 - small picture 2
     page at: 1078 -> 1854
     product at: 703 -> -73
@@ -4079,7 +4083,7 @@
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50%
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.391552, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.38617, 0, 0, 1, 0, 0)
     moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -4190,7 +4194,7 @@
     focus: #prod-kit/1/0/1/0/0 -> #produtos/0/1/1/0
 - after 900 ms
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.391552, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
+    progress: matrix(0.38617, 0, 0, 1, 0, 0) -> matrix(0.231479, 0, 0, 1, 0, 0)
 - small picture 2
     page at: 1078 -> 1854
     product at: 703 -> -73
@@ -4216,7 +4220,7 @@
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> 20250913_1801521-1600.webp "Cinto vermelho Shomen com etiqueta bordada" to 20250913_1801521.jpg, opacity 0.86, at 50% 50%
-    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.403834, 0, 0, 1, 0, 0)
+    progress: matrix(0.231479, 0, 0, 1, 0, 0) -> matrix(0.39811, 0, 0, 1, 0, 0)
     moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -4326,7 +4330,7 @@
     focus: #prod-cintos/1/0/1/0/0 -> #produtos/0/1/2/0
 - after 900 ms
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.403834, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
+    progress: matrix(0.39811, 0, 0, 1, 0, 0) -> matrix(0.231479, 0, 0, 1, 0, 0)
 - small picture 2
     page at: 1078 -> 1854
     product at: 703 -> -73
@@ -4352,7 +4356,7 @@
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> img_5363-1600.webp "Pormenor do logótipo Shomen a vermelho no peito do corta-vento" to img_5363.jpg, opacity 0.86, at 50% 50%
-    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.403834, 0, 0, 1, 0, 0)
+    progress: matrix(0.231479, 0, 0, 1, 0, 0) -> matrix(0.39811, 0, 0, 1, 0, 0)
     moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -4462,7 +4466,7 @@
     focus: #prod-corta-vento/1/0/1/0/0 -> #produtos/0/1/3/0
 - after 900 ms
     tile words: none + none + ABRIR → + none -> none + none + none + FECHAR →
-    progress: matrix(0.403834, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
+    progress: matrix(0.39811, 0, 0, 1, 0, 0) -> matrix(0.231479, 0, 0, 1, 0, 0)
 - small picture 2
     page at: 1078 -> 1854
     product at: 703 -> -73
@@ -4488,7 +4492,7 @@
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
     picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> img_5300-1600.webp "Atleta de frente com a t-shirt técnica preta Shomen" to img_5300.jpg, opacity 0.86, at 50% 50%
-    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.403834, 0, 0, 1, 0, 0)
+    progress: matrix(0.231479, 0, 0, 1, 0, 0) -> matrix(0.39811, 0, 0, 1, 0, 0)
     moves #prod-tshirt/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -4552,7 +4556,7 @@
     menu: -, MENU
     section: Produtos
     dot: none
-    progress: matrix(0.299359, 0, 0, 1, 0, 0)
+    progress: matrix(0.295864, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -4579,7 +4583,7 @@
     menu: -, MENU
     section: Produtos
     dot: none
-    progress: matrix(0.306308, 0, 0, 1, 0, 0)
+    progress: matrix(0.301743, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -4605,7 +4609,7 @@
     menu: shows, behind the page, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.40015, 0, 0, 1, 0, 0)
+    progress: matrix(0.392699, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -4631,7 +4635,7 @@
     menu: shows, behind the page, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.403801, 0, 0, 1, 0, 0)
+    progress: matrix(0.39825, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -4658,7 +4662,7 @@
     menu: -, MENU
     section: Produtos
     dot: none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -4686,7 +4690,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 100 ms
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.14, at 50% 50%
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.288156, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.283862, 0, 0, 1, 0, 0)
 - 100 ms more
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.14, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.02, at 50% 50%
     moves #prod-kit/1/0/0/0/0 opacity 294.63456720902985ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4750,7 +4754,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.288156, 0, 0, 1, 0, 0) -> matrix(0.254124, 0, 0, 1, 0, 0)
+    progress: matrix(0.283862, 0, 0, 1, 0, 0) -> matrix(0.25, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -4778,7 +4782,7 @@
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
     tile words: none + ABRIR → + none + none -> FECHAR → + none + none + none
-    progress: matrix(0.254124, 0, 0, 1, 0, 0) -> matrix(0.230676, 0, 0, 1, 0, 0)
+    progress: matrix(0.25, 0, 0, 1, 0, 0) -> matrix(0.227239, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -4802,7 +4806,7 @@
     menu: shows, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -4832,7 +4836,7 @@
     moves body/3/5 fxBurst 500ms linear
 - after 100 ms
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.14, at 50% 50%
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.391552, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.38617, 0, 0, 1, 0, 0)
 - 100 ms more
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.14, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.02, at 50% 50%
     moves #prod-kit/1/0/0/0/0 opacity 294.63456720902985ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4902,7 +4906,7 @@
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
     tile words: ABRIR → + none + none + none -> none + FECHAR → + none + none
-    progress: matrix(0.391552, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
+    progress: matrix(0.38617, 0, 0, 1, 0, 0) -> matrix(0.231479, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -4930,7 +4934,7 @@
     moves #produtos/0/1/1/0/1/1 color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
     tile words: none + ABRIR → + none + none -> FECHAR → + none + none + none
-    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.227666, 0, 0, 1, 0, 0)
+    progress: matrix(0.231479, 0, 0, 1, 0, 0) -> matrix(0.224537, 0, 0, 1, 0, 0)
 
 ## 390 pictures: keys
 - ready
@@ -4951,7 +4955,7 @@
     menu: -, MENU
     section: Produtos
     dot: none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -5116,7 +5120,7 @@
     menu: shows, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -5286,7 +5290,7 @@
     menu: -, MENU
     section: Produtos
     dot: none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -5304,7 +5308,7 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.306308, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.301743, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -5385,7 +5389,7 @@
     menu: shows, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -5406,7 +5410,7 @@
     moves body/3/4 fxBurst 500ms linear
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.403801, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.39825, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -5496,7 +5500,7 @@
     menu: shows, behind the page, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.403801, 0, 0, 1, 0, 0)
+    progress: matrix(0.39825, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -5524,7 +5528,7 @@
     menu: -, MENU
     section: Produtos
     dot: none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -5548,7 +5552,7 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.306308, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.301743, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -5608,7 +5612,7 @@
     menu: shows, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -5635,7 +5639,7 @@
     moves body/3/4 fxBurst 500ms linear
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.403801, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.39825, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -5716,18 +5720,18 @@
     moves body/3/4 fxBurst 500ms linear
 - after 100 ms
     more: LER MENOS, 4 high, opacity 0.00 -> LER MENOS, 237 high, opacity 0.77
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.354323, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.34736, 0, 0, 1, 0, 0)
 - 200 ms more
     more: LER MENOS, 237 high, opacity 0.77 -> LER MENOS, 312 high, opacity 0.99
 - 300 ms more
     more: LER MENOS, 312 high, opacity 0.99 -> LER MENOS, 316 high, opacity 1.00
-    progress: matrix(0.354323, 0, 0, 1, 0, 0) -> matrix(0.333587, 0, 0, 1, 0, 0)
+    progress: matrix(0.34736, 0, 0, 1, 0, 0) -> matrix(0.327348, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
     moves body/3/4 fxGlitch 10000ms after 4000ms linear for ever
 - 600 ms more
-    progress: matrix(0.333587, 0, 0, 1, 0, 0) -> matrix(0.333333, 0, 0, 1, 0, 0)
+    progress: matrix(0.327348, 0, 0, 1, 0, 0) -> matrix(0.327103, 0, 0, 1, 0, 0)
 - Ler menos
     more: LER MENOS, 316 high, opacity 1.00 -> LER MAIS, 312 high, opacity 1.00
     lit panels: #compromisso/0/0 -> -
@@ -5741,9 +5745,9 @@
     more: LER MAIS, 77 high, opacity 0.23 -> LER MAIS, 4 high, opacity 0.01
 - 300 ms more
     more: LER MAIS, 4 high, opacity 0.01 -> LER MAIS, 0 high, opacity 0.00
-    progress: matrix(0.333333, 0, 0, 1, 0, 0) -> matrix(0.354394, 0, 0, 1, 0, 0)
+    progress: matrix(0.327103, 0, 0, 1, 0, 0) -> matrix(0.34736, 0, 0, 1, 0, 0)
 - 600 ms more
-    progress: matrix(0.354394, 0, 0, 1, 0, 0) -> matrix(0.35461, 0, 0, 1, 0, 0)
+    progress: matrix(0.34736, 0, 0, 1, 0, 0) -> matrix(0.347636, 0, 0, 1, 0, 0)
 - Ler mais
     more: LER MAIS, 0 high, opacity 0.00 -> LER MENOS, 4 high, opacity 0.00
     lit panels: - -> #compromisso/0/0
@@ -5780,10 +5784,10 @@
     moves #compromisso/0/0/1/0/4::after transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
     more: LER MAIS, 312 high, opacity 1.00 -> LER MAIS, 0 high, opacity 0.00
-    progress: matrix(0.35461, 0, 0, 1, 0, 0) -> matrix(0.333587, 0, 0, 1, 0, 0)
+    progress: matrix(0.347636, 0, 0, 1, 0, 0) -> matrix(0.327348, 0, 0, 1, 0, 0)
 - Escape
 - after 900 ms
-    progress: matrix(0.333587, 0, 0, 1, 0, 0) -> matrix(0.35461, 0, 0, 1, 0, 0)
+    progress: matrix(0.327348, 0, 0, 1, 0, 0) -> matrix(0.347636, 0, 0, 1, 0, 0)
 
 ## 1440 more: open and close
 - ready
@@ -5823,12 +5827,12 @@
     moves body/3/5 fxBurst 500ms linear
 - after 100 ms
     more: LER MENOS, 4 high, opacity 0.00 -> LER MENOS, 122 high, opacity 0.77
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.440455, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.433226, 0, 0, 1, 0, 0)
 - 200 ms more
     more: LER MENOS, 122 high, opacity 0.77 -> LER MENOS, 161 high, opacity 0.99
 - 300 ms more
     more: LER MENOS, 161 high, opacity 0.99 -> LER MENOS, 163 high, opacity 1.00
-    progress: matrix(0.440455, 0, 0, 1, 0, 0) -> matrix(0.423638, 0, 0, 1, 0, 0)
+    progress: matrix(0.433226, 0, 0, 1, 0, 0) -> matrix(0.416946, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -5836,7 +5840,7 @@
     moves body/3/4 fxGlitch 10000ms after 4000ms linear for ever
     moves body/3/5 fxGlitch 14000ms after 9000ms linear for ever
 - 600 ms more
-    progress: matrix(0.423638, 0, 0, 1, 0, 0) -> matrix(0.423432, 0, 0, 1, 0, 0)
+    progress: matrix(0.416946, 0, 0, 1, 0, 0) -> matrix(0.416846, 0, 0, 1, 0, 0)
 - Ler menos
     more: LER MENOS, 163 high, opacity 1.00 -> LER MAIS, 159 high, opacity 1.00
     lit panels: #compromisso/0/0 -> -
@@ -5850,9 +5854,9 @@
     more: LER MAIS, 39 high, opacity 0.23 -> LER MAIS, 2 high, opacity 0.01
 - 300 ms more
     more: LER MAIS, 2 high, opacity 0.01 -> LER MAIS, 0 high, opacity 0.00
-    progress: matrix(0.423432, 0, 0, 1, 0, 0) -> matrix(0.440678, 0, 0, 1, 0, 0)
+    progress: matrix(0.416846, 0, 0, 1, 0, 0) -> matrix(0.433441, 0, 0, 1, 0, 0)
 - 600 ms more
-    progress: matrix(0.440678, 0, 0, 1, 0, 0) -> matrix(0.440901, 0, 0, 1, 0, 0)
+    progress: matrix(0.433441, 0, 0, 1, 0, 0) -> matrix(0.433657, 0, 0, 1, 0, 0)
 - Ler mais
     more: LER MAIS, 0 high, opacity 0.00 -> LER MENOS, 4 high, opacity 0.00
     lit panels: - -> #compromisso/0/0
@@ -5889,10 +5893,10 @@
     moves #compromisso/0/0/1/0/4::after transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
     more: LER MAIS, 159 high, opacity 1.00 -> LER MAIS, 0 high, opacity 0.00
-    progress: matrix(0.440901, 0, 0, 1, 0, 0) -> matrix(0.423844, 0, 0, 1, 0, 0)
+    progress: matrix(0.433657, 0, 0, 1, 0, 0) -> matrix(0.417246, 0, 0, 1, 0, 0)
 - Escape
 - after 900 ms
-    progress: matrix(0.423844, 0, 0, 1, 0, 0) -> matrix(0.440901, 0, 0, 1, 0, 0)
+    progress: matrix(0.417246, 0, 0, 1, 0, 0) -> matrix(0.433657, 0, 0, 1, 0, 0)
 
 ## 390 menu: open, four ways out
 - ready
@@ -5961,7 +5965,7 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.163728, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.160509, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -5983,7 +5987,7 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.163728, 0, 0, 1, 0, 0) -> matrix(0.559473, 0, 0, 1, 0, 0)
+    progress: matrix(0.160509, 0, 0, 1, 0, 0) -> matrix(0.54847, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -5995,7 +5999,7 @@
 - after 900 ms
 - Enter on link 4
     address: 4 index.html#atletas -> 5 index.html#contacto
-    page at: 2761 -> 4935
+    page at: 2761 -> 5034
     page scrolls: hidden -> visible
     menu: shows, FECHAR -> -, MENU
     section: Atletas -> Contacto
@@ -6005,7 +6009,7 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.559473, 0, 0, 1, 0, 0) -> matrix(1, 0, 0, 1, 0, 0)
+    progress: matrix(0.54847, 0, 0, 1, 0, 0) -> matrix(1, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -6017,7 +6021,7 @@
 - after 900 ms
 - Enter on link 1
     address: 5 index.html#contacto -> 6 index.html#top
-    page at: 4935 -> 0
+    page at: 5034 -> 0
     page scrolls: hidden -> visible
     menu: shows, FECHAR -> -, MENU
     section: Contacto -> Início
@@ -6049,7 +6053,7 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.559473, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.54847, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -6079,7 +6083,7 @@
 - at 1500
     page at: 0 -> 1500
     section: Início -> Produtos
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.282486, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.278138, 0, 0, 1, 0, 0)
 - tap Menu
     page scrolls: visible -> hidden
     menu: -, MENU -> shows, FECHAR
@@ -6092,10 +6096,10 @@
     menu: shows, FECHAR -> -, MENU
     focus: body/2/0/1 -> nothing
 - after 900 ms
-    progress: matrix(0.282486, 0, 0, 1, 0, 0) -> matrix(0.151789, 0, 0, 1, 0, 0)
+    progress: matrix(0.278138, 0, 0, 1, 0, 0) -> matrix(0.149453, 0, 0, 1, 0, 0)
 - at 1500
     page at: 806 -> 1500
-    progress: matrix(0.151789, 0, 0, 1, 0, 0) -> matrix(0.282486, 0, 0, 1, 0, 0)
+    progress: matrix(0.149453, 0, 0, 1, 0, 0) -> matrix(0.278138, 0, 0, 1, 0, 0)
 - tap Menu
     page scrolls: visible -> hidden
     menu: -, MENU -> shows, FECHAR
@@ -6109,11 +6113,11 @@
     section: Produtos -> Atletas
     focus: body/2/0/1 -> nothing
 - after 900 ms
-    progress: matrix(0.282486, 0, 0, 1, 0, 0) -> matrix(0.54049, 0, 0, 1, 0, 0)
+    progress: matrix(0.278138, 0, 0, 1, 0, 0) -> matrix(0.532171, 0, 0, 1, 0, 0)
 - at 1500
     page at: 2870 -> 1500
     section: Atletas -> Produtos
-    progress: matrix(0.54049, 0, 0, 1, 0, 0) -> matrix(0.282486, 0, 0, 1, 0, 0)
+    progress: matrix(0.532171, 0, 0, 1, 0, 0) -> matrix(0.278138, 0, 0, 1, 0, 0)
 - tap Menu
     page scrolls: visible -> hidden
     menu: -, MENU -> shows, FECHAR
@@ -6121,17 +6125,17 @@
 - after 900 ms
 - tap link 4
     address: 4 index.html#atletas -> 5 index.html#contacto
-    page at: 1500 -> 5275
+    page at: 1500 -> 5358
     page scrolls: hidden -> visible
     menu: shows, FECHAR -> -, MENU
     section: Produtos -> Contacto
     focus: body/2/0/1 -> nothing
 - after 900 ms
-    progress: matrix(0.282486, 0, 0, 1, 0, 0) -> matrix(0.993409, 0, 0, 1, 0, 0)
+    progress: matrix(0.278138, 0, 0, 1, 0, 0) -> matrix(0.99351, 0, 0, 1, 0, 0)
 - at 1500
-    page at: 5275 -> 1500
+    page at: 5358 -> 1500
     section: Contacto -> Produtos
-    progress: matrix(0.993409, 0, 0, 1, 0, 0) -> matrix(0.282486, 0, 0, 1, 0, 0)
+    progress: matrix(0.99351, 0, 0, 1, 0, 0) -> matrix(0.278138, 0, 0, 1, 0, 0)
 - tap Menu
     page scrolls: visible -> hidden
     menu: -, MENU -> shows, FECHAR
@@ -6145,7 +6149,7 @@
     section: Produtos -> Início
     focus: body/2/0/1 -> nothing
 - after 900 ms
-    progress: matrix(0.282486, 0, 0, 1, 0, 0) -> matrix(0, 0, 0, 1, 0, 0)
+    progress: matrix(0.278138, 0, 0, 1, 0, 0) -> matrix(0, 0, 0, 1, 0, 0)
 
 ## 390 menu: down the page, a tap on each link
 - ready
@@ -6171,7 +6175,7 @@
 - at 1500
     page at: 0 -> 1500
     section: Início -> Produtos
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.303951, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.297974, 0, 0, 1, 0, 0)
 - tap Menu
     page scrolls: visible -> hidden
     menu: -, MENU -> shows, FECHAR
@@ -6184,10 +6188,10 @@
     menu: shows, FECHAR -> -, MENU
     focus: body/2/0/1 -> nothing
 - after 900 ms
-    progress: matrix(0.303951, 0, 0, 1, 0, 0) -> matrix(0.163728, 0, 0, 1, 0, 0)
+    progress: matrix(0.297974, 0, 0, 1, 0, 0) -> matrix(0.160509, 0, 0, 1, 0, 0)
 - at 1500
     page at: 808 -> 1500
-    progress: matrix(0.163728, 0, 0, 1, 0, 0) -> matrix(0.303951, 0, 0, 1, 0, 0)
+    progress: matrix(0.160509, 0, 0, 1, 0, 0) -> matrix(0.297974, 0, 0, 1, 0, 0)
 - tap Menu
     page scrolls: visible -> hidden
     menu: -, MENU -> shows, FECHAR
@@ -6201,11 +6205,11 @@
     section: Produtos -> Atletas
     focus: body/2/0/1 -> nothing
 - after 900 ms
-    progress: matrix(0.303951, 0, 0, 1, 0, 0) -> matrix(0.559473, 0, 0, 1, 0, 0)
+    progress: matrix(0.297974, 0, 0, 1, 0, 0) -> matrix(0.54847, 0, 0, 1, 0, 0)
 - at 1500
     page at: 2761 -> 1500
     section: Atletas -> Produtos
-    progress: matrix(0.559473, 0, 0, 1, 0, 0) -> matrix(0.303951, 0, 0, 1, 0, 0)
+    progress: matrix(0.54847, 0, 0, 1, 0, 0) -> matrix(0.297974, 0, 0, 1, 0, 0)
 - tap Menu
     page scrolls: visible -> hidden
     menu: -, MENU -> shows, FECHAR
@@ -6213,17 +6217,17 @@
 - after 900 ms
 - tap link 4
     address: 4 index.html#atletas -> 5 index.html#contacto
-    page at: 1500 -> 4935
+    page at: 1500 -> 5034
     page scrolls: hidden -> visible
     menu: shows, FECHAR -> -, MENU
     section: Produtos -> Contacto
     focus: body/2/0/1 -> nothing
 - after 900 ms
-    progress: matrix(0.303951, 0, 0, 1, 0, 0) -> matrix(1, 0, 0, 1, 0, 0)
+    progress: matrix(0.297974, 0, 0, 1, 0, 0) -> matrix(1, 0, 0, 1, 0, 0)
 - at 1500
-    page at: 4935 -> 1500
+    page at: 5034 -> 1500
     section: Contacto -> Produtos
-    progress: matrix(1, 0, 0, 1, 0, 0) -> matrix(0.303951, 0, 0, 1, 0, 0)
+    progress: matrix(1, 0, 0, 1, 0, 0) -> matrix(0.297974, 0, 0, 1, 0, 0)
 - tap Menu
     page scrolls: visible -> hidden
     menu: -, MENU -> shows, FECHAR
@@ -6237,7 +6241,7 @@
     section: Produtos -> Início
     focus: body/2/0/1 -> nothing
 - after 900 ms
-    progress: matrix(0.303951, 0, 0, 1, 0, 0) -> matrix(0, 0, 0, 1, 0, 0)
+    progress: matrix(0.297974, 0, 0, 1, 0, 0) -> matrix(0, 0, 0, 1, 0, 0)
 
 ## 390 menu: the phone is turned
 - ready
@@ -6295,7 +6299,7 @@
     menu: -, MENU
     section: Produtos
     dot: none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -6310,7 +6314,7 @@
     moves #nav-menu/0/2/0 rise 500ms after 140ms linear
     moves #nav-menu/0/3/0 rise 500ms after 210.00000000000003ms linear
 - after 900 ms
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.230676, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.227239, 0, 0, 1, 0, 0)
 - Escape
     page scrolls: hidden -> visible
     menu: shows, FECHAR -> -, MENU
@@ -6351,7 +6355,7 @@
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.256891, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.249933, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -6371,7 +6375,7 @@
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
     dot: matrix(1, 0, 0, 1, 98.6, 0) -> matrix(1, 0, 0, 1, 212.7, 0)
-    progress: matrix(0.256891, 0, 0, 1, 0, 0) -> matrix(0.650221, 0, 0, 1, 0, 0)
+    progress: matrix(0.249933, 0, 0, 1, 0, 0) -> matrix(0.632609, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -6380,7 +6384,7 @@
     moves body/3/5 fxGlitch 14000ms after 9000ms linear for ever
 - link 4
     address: 4 index.html#atletas -> 5 index.html#contacto
-    page at: 2359 -> 3628
+    page at: 2359 -> 3729
     moves body/3/0 fxBurst 500ms linear
     moves body/3/1 fxBurst 500ms linear
     moves body/3/2 fxBurst 500ms linear
@@ -6388,7 +6392,7 @@
     moves body/3/4 fxBurst 500ms linear
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.650221, 0, 0, 1, 0, 0) -> matrix(1, 0, 0, 1, 0, 0)
+    progress: matrix(0.632609, 0, 0, 1, 0, 0) -> matrix(1, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -6397,7 +6401,7 @@
     moves body/3/5 fxGlitch 14000ms after 9000ms linear for ever
 - link 1
     address: 5 index.html#contacto -> 6 index.html#top
-    page at: 3628 -> 0
+    page at: 3729 -> 0
     section: Atletas -> Início
     moves #nav-menu/0/4 transform 450ms cubic-bezier(0.16, 1, 0.3, 1)
     moves body/3/0 fxBurst 500ms linear
@@ -6450,7 +6454,7 @@
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.217666, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.21409, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -6470,7 +6474,7 @@
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
     dot: matrix(1, 0, 0, 1, 98.6, 0) -> matrix(1, 0, 0, 1, 212.7, 0)
-    progress: matrix(0.217666, 0, 0, 1, 0, 0) -> matrix(0.669198, 0, 0, 1, 0, 0)
+    progress: matrix(0.21409, 0, 0, 1, 0, 0) -> matrix(0.658203, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -6479,7 +6483,7 @@
     moves body/3/5 fxGlitch 14000ms after 9000ms linear for ever
 - link 4
     address: 4 index.html#atletas -> 5 index.html#contacto
-    page at: 2644 -> 3951
+    page at: 2644 -> 4017
     moves body/3/0 fxBurst 500ms linear
     moves body/3/1 fxBurst 500ms linear
     moves body/3/2 fxBurst 500ms linear
@@ -6487,7 +6491,7 @@
     moves body/3/4 fxBurst 500ms linear
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
-    progress: matrix(0.669198, 0, 0, 1, 0, 0) -> matrix(1, 0, 0, 1, 0, 0)
+    progress: matrix(0.658203, 0, 0, 1, 0, 0) -> matrix(1, 0, 0, 1, 0, 0)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -6496,7 +6500,7 @@
     moves body/3/5 fxGlitch 14000ms after 9000ms linear for ever
 - link 1
     address: 5 index.html#contacto -> 6 index.html#top
-    page at: 3951 -> 0
+    page at: 4017 -> 0
     section: Atletas -> Início
     moves #nav-menu/0/4 transform 450ms cubic-bezier(0.16, 1, 0.3, 1)
     moves body/3/0 fxBurst 500ms linear
@@ -6541,22 +6545,22 @@
     page at: 0 -> 808
     section: Início -> Produtos
 - after 900 ms
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.163728, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.160509, 0, 0, 1, 0, 0)
 - link 3
     address: 3 index.html#produtos -> 4 index.html#atletas
     page at: 808 -> 2761
     section: Produtos -> Atletas
 - after 900 ms
-    progress: matrix(0.163728, 0, 0, 1, 0, 0) -> matrix(0.559473, 0, 0, 1, 0, 0)
+    progress: matrix(0.160509, 0, 0, 1, 0, 0) -> matrix(0.54847, 0, 0, 1, 0, 0)
 - link 4
     address: 4 index.html#atletas -> 5 index.html#contacto
-    page at: 2761 -> 4935
+    page at: 2761 -> 5034
     section: Atletas -> Contacto
 - after 900 ms
-    progress: matrix(0.559473, 0, 0, 1, 0, 0) -> matrix(1, 0, 0, 1, 0, 0)
+    progress: matrix(0.54847, 0, 0, 1, 0, 0) -> matrix(1, 0, 0, 1, 0, 0)
 - link 1
     address: 5 index.html#contacto -> 6 index.html#top
-    page at: 4935 -> 0
+    page at: 5034 -> 0
     section: Contacto -> Início
 - after 900 ms
     progress: matrix(1, 0, 0, 1, 0, 0) -> matrix(0, 0, 0, 1, 0, 0)
@@ -6588,22 +6592,22 @@
     section: Início -> Produtos
 - after 900 ms
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.217666, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.21409, 0, 0, 1, 0, 0)
 - link 3
     address: 3 index.html#produtos -> 4 index.html#atletas
     page at: 860 -> 2644
     section: Produtos -> Atletas
 - after 900 ms
     dot: matrix(1, 0, 0, 1, 98.6, 0) -> matrix(1, 0, 0, 1, 212.7, 0)
-    progress: matrix(0.217666, 0, 0, 1, 0, 0) -> matrix(0.669198, 0, 0, 1, 0, 0)
+    progress: matrix(0.21409, 0, 0, 1, 0, 0) -> matrix(0.658203, 0, 0, 1, 0, 0)
 - link 4
     address: 4 index.html#atletas -> 5 index.html#contacto
-    page at: 2644 -> 3951
+    page at: 2644 -> 4017
 - after 900 ms
-    progress: matrix(0.669198, 0, 0, 1, 0, 0) -> matrix(1, 0, 0, 1, 0, 0)
+    progress: matrix(0.658203, 0, 0, 1, 0, 0) -> matrix(1, 0, 0, 1, 0, 0)
 - link 1
     address: 5 index.html#contacto -> 6 index.html#top
-    page at: 3951 -> 0
+    page at: 4017 -> 0
     section: Atletas -> Início
 - after 900 ms
     dot: matrix(1, 0, 0, 1, 212.7, 0) -> matrix(1, 0, 0, 1, 14, 0)
@@ -6628,7 +6632,7 @@
     menu: -, MENU
     section: Produtos
     dot: none
-    progress: matrix(0.283804, 0, 0, 1, 0, 0)
+    progress: matrix(0.279436, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -6655,7 +6659,7 @@
     menu: shows, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -6726,7 +6730,7 @@
     menu: -, MENU
     section: Produtos
     dot: none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -6785,8 +6789,8 @@
     lit panels: -
     focus: nothing
 - at leonor-goncalves, turned: leonor-goncalves, turned: leonor-goncalves
-- at martim-sa, turned: martim-sa, turned: martim-sa
 - at santiago-goncalves, turned: santiago-goncalves, turned: santiago-goncalves
+- at martim-sa, turned: martim-sa, turned: martim-sa
 
 ## 390 menu: down the page, Tab all round, Escape
 - ready
@@ -6812,7 +6816,7 @@
 - at 1500
     page at: 0 -> 1500
     section: Início -> Produtos
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.303951, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.297974, 0, 0, 1, 0, 0)
 - tap Menu
     page scrolls: visible -> hidden
     menu: -, MENU -> shows, FECHAR
@@ -6831,7 +6835,7 @@
     page at: 1500 -> 1072
     focus: body/2/0/1 -> body/2/0/0 (ring)
 - after 900 ms
-    progress: matrix(0.303951, 0, 0, 1, 0, 0) -> matrix(0.217224, 0, 0, 1, 0, 0)
+    progress: matrix(0.297974, 0, 0, 1, 0, 0) -> matrix(0.212952, 0, 0, 1, 0, 0)
 - Escape
     page scrolls: hidden -> visible
     menu: shows, FECHAR -> -, MENU
@@ -6877,7 +6881,7 @@
     product box: 0 -> 546
     tile words: none + none + none + none -> none + FECHAR → + none + none
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.302114, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.295627, 0, 0, 1, 0, 0)
 
 ## 390 products: Escape far down in one
 - ready
@@ -6898,7 +6902,7 @@
     menu: -, MENU
     section: Produtos
     dot: none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -6918,7 +6922,7 @@
     product at: 878 -> -
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.141431, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.139324, 0, 0, 1, 0, 0)
     lit panels: #prod-kit -> -
 - the tile is in sight
 
@@ -6940,7 +6944,7 @@
     menu: shows, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -6958,7 +6962,7 @@
     product at: 703 -> -
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.227666, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.224537, 0, 0, 1, 0, 0)
     lit panels: #prod-kit -> -
 - the tile is in sight
 
@@ -6981,7 +6985,7 @@
     menu: -, MENU
     section: Produtos
     dot: none
-    progress: matrix(0.260929, 0, 0, 1, 0, 0)
+    progress: matrix(0.257041, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 16
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -7013,7 +7017,7 @@
     menu: shows, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.35755, 0, 0, 1, 0, 0)
+    progress: matrix(0.352635, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 14
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -7045,7 +7049,7 @@
     menu: -, MENU
     section: Produtos
     dot: none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -7074,7 +7078,7 @@
     menu: shows, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -7104,7 +7108,7 @@
     menu: -, MENU
     section: Produtos
     dot: none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/1 + #prod-cintos
@@ -7124,7 +7128,7 @@
     focus: #produtos/0/1/1/0 -> #produtos/0/1/2/0
 - after 900 ms
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.291385, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.286545, 0, 0, 1, 0, 0)
 - Back: text/plain /robots.txt
 - Forward: text/html /index.html#p-corta-vento
 - the page is
@@ -7193,7 +7197,7 @@
     menu: shows, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/1 + #prod-cintos
@@ -7209,7 +7213,7 @@
     focus: #produtos/0/1/1/0 -> #produtos/0/1/2/0
 - after 900 ms
     tile words: none + ABRIR → + none + none -> none + none + FECHAR → + none
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.231479, 0, 0, 1, 0, 0)
 - Back: text/plain /robots.txt
 - Forward: text/html /index.html#p-corta-vento
 - the page is
@@ -7280,7 +7284,7 @@
     menu: -, MENU
     section: Produtos
     dot: none
-    progress: matrix(0.309017, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -7292,14 +7296,14 @@
     section: Produtos -> Atletas
     focus: #produtos/0/1/0/0 -> nothing
 - after 900 ms
-    progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0.671154, 0, 0, 1, 0, 0)
+    progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.661153, 0, 0, 1, 0, 0)
 - Back
     address: 3 index.html#atletas -> 3 index.html#p-kit
     page at: 4437 -> 75
     product at: -2624 -> 1738
     section: Atletas -> Início
 - after 900 ms
-    progress: matrix(0.671154, 0, 0, 1, 0, 0) -> matrix(0.0113447, 0, 0, 1, 0, 0)
+    progress: matrix(0.661153, 0, 0, 1, 0, 0) -> matrix(0.0111757, 0, 0, 1, 0, 0)
 
 ## 1440 address: a link inside the page, then Back
 - ready
@@ -7319,7 +7323,7 @@
     menu: shows, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -7332,7 +7336,7 @@
     focus: #produtos/0/1/0/0 -> nothing
 - after 900 ms
     dot: matrix(1, 0, 0, 1, 98.6, 0) -> matrix(1, 0, 0, 1, 212.7, 0)
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.72397, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.714018, 0, 0, 1, 0, 0)
 - Back
     address: 3 index.html#atletas -> 3 index.html#p-kit
     page at: 3428 -> 145
@@ -7340,7 +7344,7 @@
     section: Atletas -> Início
 - after 900 ms
     dot: matrix(1, 0, 0, 1, 212.7, 0) -> matrix(1, 0, 0, 1, 14, 0)
-    progress: matrix(0.72397, 0, 0, 1, 0, 0) -> matrix(0.030623, 0, 0, 1, 0, 0)
+    progress: matrix(0.714018, 0, 0, 1, 0, 0) -> matrix(0.030202, 0, 0, 1, 0, 0)
 
 ## 390 address: written while the page is open
 - ready
@@ -7378,7 +7382,7 @@
     product box: 0 -> 1046
     tile words: none + none + none + none -> none + none + none + FECHAR →
     section: Início -> Produtos
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.349544, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.34267, 0, 0, 1, 0, 0)
 - #p-kit
     scroll: to 1725, instant
     address: 3 index.html#p-tshirt -> 4 index.html#p-kit
@@ -7391,7 +7395,7 @@
     focus: #prod-tshirt (ring) -> #prod-kit (ring)
 - after 900 ms
     tile words: none + none + none + ABRIR → -> FECHAR → + none + none + none
-    progress: matrix(0.349544, 0, 0, 1, 0, 0) -> matrix(0.260929, 0, 0, 1, 0, 0)
+    progress: matrix(0.34267, 0, 0, 1, 0, 0) -> matrix(0.257041, 0, 0, 1, 0, 0)
 - #p-nada
     address: 4 index.html#p-kit -> 5 index.html
 - after 900 ms
@@ -7402,14 +7406,14 @@
     section: Produtos -> Atletas
     focus: #prod-kit (ring) -> nothing
 - after 900 ms
-    progress: matrix(0.260929, 0, 0, 1, 0, 0) -> matrix(0.671154, 0, 0, 1, 0, 0)
+    progress: matrix(0.257041, 0, 0, 1, 0, 0) -> matrix(0.661153, 0, 0, 1, 0, 0)
 - Back
     address: 6 index.html#atletas -> 6 index.html
     page at: 4437 -> 1725
     product at: -2624 -> 88
     section: Atletas -> Produtos
 - after 900 ms
-    progress: matrix(0.671154, 0, 0, 1, 0, 0) -> matrix(0.260929, 0, 0, 1, 0, 0)
+    progress: matrix(0.661153, 0, 0, 1, 0, 0) -> matrix(0.257041, 0, 0, 1, 0, 0)
 
 ## 1440 address: written while the page is open
 - ready
@@ -7447,7 +7451,7 @@
     product box: 0 -> 640
     tile words: none + none + none + none -> none + none + none + FECHAR →
     section: Início -> Produtos
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.428499, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.421459, 0, 0, 1, 0, 0)
 - #p-kit
     scroll: to 1693, instant
     address: 3 index.html#p-tshirt -> 4 index.html#p-kit
@@ -7461,7 +7465,7 @@
 - after 900 ms
     tile words: none + none + none + ABRIR → -> FECHAR → + none + none + none
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.428499, 0, 0, 1, 0, 0) -> matrix(0.35755, 0, 0, 1, 0, 0)
+    progress: matrix(0.421459, 0, 0, 1, 0, 0) -> matrix(0.352635, 0, 0, 1, 0, 0)
 - #p-nada
     address: 4 index.html#p-kit -> 5 index.html
 - after 900 ms
@@ -7473,7 +7477,7 @@
     focus: #prod-kit (ring) -> nothing
 - after 900 ms
     dot: matrix(1, 0, 0, 1, 98.6, 0) -> matrix(1, 0, 0, 1, 212.7, 0)
-    progress: matrix(0.35755, 0, 0, 1, 0, 0) -> matrix(0.72397, 0, 0, 1, 0, 0)
+    progress: matrix(0.352635, 0, 0, 1, 0, 0) -> matrix(0.714018, 0, 0, 1, 0, 0)
 - Back
     address: 6 index.html#atletas -> 6 index.html
     page at: 3428 -> 1693
@@ -7481,7 +7485,7 @@
     section: Atletas -> Produtos
 - after 900 ms
     dot: matrix(1, 0, 0, 1, 212.7, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.72397, 0, 0, 1, 0, 0) -> matrix(0.35755, 0, 0, 1, 0, 0)
+    progress: matrix(0.714018, 0, 0, 1, 0, 0) -> matrix(0.352635, 0, 0, 1, 0, 0)
 
 ## 390 address: comes in at kit
 - the page is open
@@ -7508,7 +7512,7 @@
     lit panels: #produtos/0/1/0 + #prod-kit
     focus: #prod-kit (ring)
 - after 900 ms
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.260929, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.257041, 0, 0, 1, 0, 0)
     still to come: 19 -> 16
 - Escape
     scroll: #produtos/0/1/0/0 into view {"block":"center","behavior":"smooth"}
@@ -7525,7 +7529,7 @@
     tile words: none + none + none + none -> ABRIR → + none + none + none
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.260929, 0, 0, 1, 0, 0) -> matrix(0.143549, 0, 0, 1, 0, 0)
+    progress: matrix(0.257041, 0, 0, 1, 0, 0) -> matrix(0.14141, 0, 0, 1, 0, 0)
     still to come: 16 -> 13
     lit panels: #prod-kit -> -
 
@@ -7556,7 +7560,7 @@
 - after 900 ms
     tile words: none + none + none + none -> FECHAR → + none + none + none
     dot: matrix(1, 0, 0, 1, 14, 0) -> matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.35755, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.352635, 0, 0, 1, 0, 0)
     still to come: 19 -> 14
 - Escape
     address: 2 index.html#p-kit -> 2 index.html
@@ -7572,7 +7576,7 @@
     product at: 703 -> -
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.35755, 0, 0, 1, 0, 0) -> matrix(0.227666, 0, 0, 1, 0, 0)
+    progress: matrix(0.352635, 0, 0, 1, 0, 0) -> matrix(0.224537, 0, 0, 1, 0, 0)
     still to come: 14 -> 13
     lit panels: #prod-kit -> -
 
@@ -7601,7 +7605,7 @@
     lit panels: #produtos/0/1/1 + #prod-cintos
     focus: #prod-cintos (ring)
 - after 900 ms
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.287452, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.282787, 0, 0, 1, 0, 0)
     still to come: 19 -> 16
 - Escape
     scroll: #produtos/0/1/1/0 into view {"block":"center","behavior":"smooth"}
@@ -7618,7 +7622,7 @@
     tile words: none + none + none + none -> none + ABRIR → + none + none
     picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.287452, 0, 0, 1, 0, 0) -> matrix(0.15814, 0, 0, 1, 0, 0)
+    progress: matrix(0.282787, 0, 0, 1, 0, 0) -> matrix(0.155574, 0, 0, 1, 0, 0)
     still to come: 16 -> 13
     lit panels: #prod-cintos -> -
 
@@ -7648,7 +7652,7 @@
     focus: #prod-corta-vento (ring)
 - after 900 ms
     tile words: none + none + none + none -> none + none + FECHAR → + none
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.291385, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.286545, 0, 0, 1, 0, 0)
     still to come: 19 -> 16
 - Escape
     address: 2 index.html#p-corta-vento -> 2 index.html
@@ -7664,7 +7668,7 @@
     product at: 601 -> -
     picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.291385, 0, 0, 1, 0, 0) -> matrix(0.20473, 0, 0, 1, 0, 0)
+    progress: matrix(0.286545, 0, 0, 1, 0, 0) -> matrix(0.201329, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04 -> 04 + 04 + 2025 + 01
     still to come: 16 -> 14
     lit panels: #prod-corta-vento -> -
@@ -7695,7 +7699,7 @@
     focus: #prod-tshirt (ring)
 - after 900 ms
     tile words: none + none + none + none -> none + none + none + FECHAR →
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.288462, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.283717, 0, 0, 1, 0, 0)
     still to come: 19 -> 16
 - Escape
     address: 2 index.html#p-tshirt -> 2 index.html
@@ -7711,7 +7715,7 @@
     product at: 601 -> -
     picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> none
     chosen small picture: 1 -> none
-    progress: matrix(0.288462, 0, 0, 1, 0, 0) -> matrix(0.202676, 0, 0, 1, 0, 0)
+    progress: matrix(0.283717, 0, 0, 1, 0, 0) -> matrix(0.199342, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04 -> 04 + 04 + 2025 + 01
     still to come: 16 -> 14
     lit panels: #prod-tshirt -> -
@@ -7762,7 +7766,7 @@
     menu: shows, behind the page, no button
     section: Produtos
     dot: matrix(1, 0, 0, 1, 98.6, 0)
-    progress: matrix(0.403801, 0, 0, 1, 0, 0)
+    progress: matrix(0.39825, 0, 0, 1, 0, 0)
     numbers: 04 + 04 + 2025 + 04
     still to come: 0
     lit panels: #produtos/0/1/0 + #prod-kit
@@ -8160,7 +8164,7 @@
     picture: none -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
     chosen small picture: none -> 1
 - after 900 ms
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.230676, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.227239, 0, 0, 1, 0, 0)
 - small picture 3
     page at: 1525 -> 1905
     product at: 288 -> -92
@@ -8169,7 +8173,7 @@
     moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 1.00, at 50% 50%
-    progress: matrix(0.230676, 0, 0, 1, 0, 0) -> matrix(0.288156, 0, 0, 1, 0, 0)
+    progress: matrix(0.227239, 0, 0, 1, 0, 0) -> matrix(0.283862, 0, 0, 1, 0, 0)
     moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - the next product
     scroll: to 1525, auto
@@ -8185,7 +8189,7 @@
     lit panels: #produtos/0/1/0 + #prod-kit -> #produtos/0/1/1 + #prod-cintos
     focus: #prod-kit/1/0/1/2/0 -> #produtos/0/1/1/0
 - after 900 ms
-    progress: matrix(0.288156, 0, 0, 1, 0, 0) -> matrix(0.254124, 0, 0, 1, 0, 0)
+    progress: matrix(0.283862, 0, 0, 1, 0, 0) -> matrix(0.25, 0, 0, 1, 0, 0)
 - Fechar
     scroll: #produtos/0/1/1/0 into view {"block":"center","behavior":"auto"}
     address: 2 index.html#p-cintos -> 2 index.html
@@ -8199,7 +8203,7 @@
     chosen small picture: 1 -> none
     lit panels: #produtos/0/1/1 + #prod-cintos -> -
 - after 900 ms
-    progress: matrix(0.254124, 0, 0, 1, 0, 0) -> matrix(0.189463, 0, 0, 1, 0, 0)
+    progress: matrix(0.25, 0, 0, 1, 0, 0) -> matrix(0.185737, 0, 0, 1, 0, 0)
 - tap kit
     scroll: to 1525, auto
     address: 2 index.html -> 2 index.html#p-kit
@@ -8214,7 +8218,7 @@
     picture: none -> img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 1.00, at 50% 50%
     chosen small picture: none -> 3
 - after 900 ms
-    progress: matrix(0.189463, 0, 0, 1, 0, 0) -> matrix(0.230676, 0, 0, 1, 0, 0)
+    progress: matrix(0.185737, 0, 0, 1, 0, 0) -> matrix(0.227239, 0, 0, 1, 0, 0)
 - Ver galeria completa
     page at: 1525 -> 2025
     product at: 288 -> -212
@@ -8222,7 +8226,7 @@
     page scrolls: visible -> hidden
     focus: #produtos/0/1/0/0 -> #galeria/0/0/1
 - after 900 ms
-    progress: matrix(0.230676, 0, 0, 1, 0, 0) -> matrix(0.306308, 0, 0, 1, 0, 0)
+    progress: matrix(0.227239, 0, 0, 1, 0, 0) -> matrix(0.301743, 0, 0, 1, 0, 0)
 - Escape
     gallery: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), 18 pictures, at 0 -> -
     page scrolls: hidden -> visible
@@ -8241,7 +8245,7 @@
     lit panels: #produtos/0/1/0 + #prod-kit -> -
     focus: #prod-kit/1/0/2 (ring) -> #produtos/0/1/0/0 (ring)
 - after 900 ms
-    progress: matrix(0.306308, 0, 0, 1, 0, 0) -> matrix(0.189463, 0, 0, 1, 0, 0)
+    progress: matrix(0.301743, 0, 0, 1, 0, 0) -> matrix(0.185737, 0, 0, 1, 0, 0)
 - Ler mais
     page at: 935 -> 1750
     tile words: ABRIR → + none + none + none -> none + none + none + none
@@ -8249,7 +8253,7 @@
     lit panels: - -> #compromisso/0/0
     focus: #produtos/0/1/0/0 (ring) -> #compromisso/0/0/1/0/4
 - after 900 ms
-    progress: matrix(0.189463, 0, 0, 1, 0, 0) -> matrix(0.333333, 0, 0, 1, 0, 0)
+    progress: matrix(0.185737, 0, 0, 1, 0, 0) -> matrix(0.327103, 0, 0, 1, 0, 0)
 - Ler menos
     more: LER MENOS, 316 high, opacity 1.00 -> LER MAIS, 0 high, opacity 0.00
     lit panels: #compromisso/0/0 -> -
@@ -8302,7 +8306,7 @@
     picture: none -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
     chosen small picture: none -> 1
 - after 900 ms
-    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.227666, 0, 0, 1, 0, 0)
+    progress: matrix(0, 0, 0, 1, 0, 0) -> matrix(0.224537, 0, 0, 1, 0, 0)
 - small picture 3
     page at: 1078 -> 1854
     product at: 703 -> -73
@@ -8311,7 +8315,7 @@
     moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 1.00, at 50% 50%
-    progress: matrix(0.227666, 0, 0, 1, 0, 0) -> matrix(0.391552, 0, 0, 1, 0, 0)
+    progress: matrix(0.224537, 0, 0, 1, 0, 0) -> matrix(0.38617, 0, 0, 1, 0, 0)
     moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - the next product
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
@@ -8326,7 +8330,7 @@
     lit panels: #produtos/0/1/0 + #prod-kit -> #produtos/0/1/1 + #prod-cintos
     focus: #prod-kit/1/0/1/2/0 -> #produtos/0/1/1/0
 - after 900 ms
-    progress: matrix(0.391552, 0, 0, 1, 0, 0) -> matrix(0.234807, 0, 0, 1, 0, 0)
+    progress: matrix(0.38617, 0, 0, 1, 0, 0) -> matrix(0.231479, 0, 0, 1, 0, 0)
 - Fechar
     scroll: #produtos/0/1/1/0 into view {"block":"center","behavior":"auto"}
     address: 2 index.html#p-cintos -> 2 index.html
@@ -8359,7 +8363,7 @@
     menu: shows, no button -> shows, behind the page, no button
     focus: #produtos/0/1/0/0 -> #galeria/0/0/1
 - after 900 ms
-    progress: matrix(0.234807, 0, 0, 1, 0, 0) -> matrix(0.403801, 0, 0, 1, 0, 0)
+    progress: matrix(0.231479, 0, 0, 1, 0, 0) -> matrix(0.39825, 0, 0, 1, 0, 0)
 - Escape
     gallery: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), 18 pictures, at 0 -> -
     page scrolls: hidden -> visible
@@ -8379,7 +8383,7 @@
     lit panels: #produtos/0/1/0 + #prod-kit -> -
     focus: #prod-kit/1/0/2 (ring) -> #produtos/0/1/0/0 (ring)
 - after 900 ms
-    progress: matrix(0.403801, 0, 0, 1, 0, 0) -> matrix(0.272842, 0, 0, 1, 0, 0)
+    progress: matrix(0.39825, 0, 0, 1, 0, 0) -> matrix(0.268359, 0, 0, 1, 0, 0)
 - Ler mais
     page at: 1078 -> 1742
     tile words: ABRIR → + none + none + none -> none + none + none + none
@@ -8387,7 +8391,7 @@
     lit panels: - -> #compromisso/0/0
     focus: #produtos/0/1/0/0 (ring) -> #compromisso/0/0/1/0/4
 - after 900 ms
-    progress: matrix(0.272842, 0, 0, 1, 0, 0) -> matrix(0.423432, 0, 0, 1, 0, 0)
+    progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.416846, 0, 0, 1, 0, 0)
 - Ler menos
     more: LER MENOS, 163 high, opacity 1.00 -> LER MAIS, 0 high, opacity 0.00
     lit panels: #compromisso/0/0 -> -
@@ -8689,8 +8693,17 @@
               link "@leonordsgonc" focusable=True
                 StaticText "@leonordsgonc"
               StaticText "PALMARÉS"
-              StaticText "// 06"
+              StaticText "// 07"
               list ""
+                listitem "" level=2
+                  StaticText "3º"
+                  StaticText "LUGAR CAMPEONATO DO MUNDO WKF"
+                listitem "" level=2
+                  StaticText "2º"
+                  StaticText "LUGAR CAMPEONATO DA EUROPA EKF"
+                listitem "" level=2
+                  StaticText "8x"
+                  StaticText "VENCEDORA KARATE1 YOUTH LEAGUE"
                 listitem "" level=2
                   StaticText "#1"
                   StaticText "WKF RANKING JUNIOR "
@@ -8700,13 +8713,7 @@
                   StaticText "WKF RANKING ALL TIME CADETE "
                   StaticText "-54KG"
                 listitem "" level=2
-                  StaticText "7x"
-                  StaticText "VENCEDORA KARATE1 YOUTH LEAGUE"
-                listitem "" level=2
-                  StaticText "5º"
-                  StaticText "LUGAR CAMPEONATO DO MUNDO WKF"
-                listitem "" level=2
-                  StaticText "7x"
+                  StaticText "8x"
                   StaticText "CAMPEÃ NACIONAL FNK-P"
                 listitem "" level=2
                   StaticText "2x"
@@ -8751,32 +8758,20 @@
                   StaticText "1x"
                   StaticText "VENCEDOR TAÇA DA LIGA FNK-P"
             listitem "" level=1
-              image "Martim Sá em cima do tatami, com o corta-vento Shomen e o punho levantado"
-              StaticText "ATLETA //"
-              StaticText "03"
-              heading "MARTIM SÁ" level=3
-                StaticText "MARTIM"
-                StaticText "  "
-                StaticText "SÁ"
-              StaticText "PALMARÉS"
-              StaticText "// 01"
-              list ""
-                listitem "" level=2
-                  StaticText "5º"
-                  StaticText "LUGAR OPEN DE LISBOA "
-                  StaticText "2025"
-            listitem "" level=1
               image "Santiago Gonçalves em pé no pavilhão, com kimono Shomen, cinto azul e luvas de kumite"
               StaticText "ATLETA //"
-              StaticText "04"
+              StaticText "03"
               StaticText "WKF // KUMITE"
               heading "SANTIAGO GONÇALVES" level=3
                 StaticText "SANTIAGO"
                 StaticText "  "
                 StaticText "GONÇALVES"
               StaticText "PALMARÉS"
-              StaticText "// 07"
+              StaticText "// 08"
               list ""
+                listitem "" level=2
+                  StaticText "1x"
+                  StaticText "CAMPEÃO NACIONAL FNK-P"
                 listitem "" level=2
                   StaticText "1x"
                   StaticText "CAMPEÃO NACIONAL DE EQUIPAS FNK-P"
@@ -8798,6 +8793,21 @@
                 listitem "" level=2
                   StaticText "3x"
                   StaticText "VENCEDOR OPEN DE MONÇÃO, ENTRONCAMENTO E LOURINHÃ"
+            listitem "" level=1
+              image "Martim Sá em cima do tatami, com o corta-vento Shomen e o punho levantado"
+              StaticText "ATLETA //"
+              StaticText "04"
+              heading "MARTIM SÁ" level=3
+                StaticText "MARTIM"
+                StaticText "  "
+                StaticText "SÁ"
+              StaticText "PALMARÉS"
+              StaticText "// 01"
+              list ""
+                listitem "" level=2
+                  StaticText "5º"
+                  StaticText "LUGAR OPEN DE LISBOA "
+                  StaticText "2025"
         sectionfooter "CONTACTA-NOS"
           StaticText "CONTACTO // ENCOMENDAS E PARCERIAS"
           heading "CONTACTA-NOS" level=2
@@ -9140,8 +9150,17 @@
               link "@leonordsgonc" focusable=True
                 StaticText "@leonordsgonc"
               StaticText "PALMARÉS"
-              StaticText "// 06"
+              StaticText "// 07"
               list ""
+                listitem "" level=2
+                  StaticText "3º"
+                  StaticText "LUGAR CAMPEONATO DO MUNDO WKF"
+                listitem "" level=2
+                  StaticText "2º"
+                  StaticText "LUGAR CAMPEONATO DA EUROPA EKF"
+                listitem "" level=2
+                  StaticText "8x"
+                  StaticText "VENCEDORA KARATE1 YOUTH LEAGUE"
                 listitem "" level=2
                   StaticText "#1"
                   StaticText "WKF RANKING JUNIOR "
@@ -9151,13 +9170,7 @@
                   StaticText "WKF RANKING ALL TIME CADETE "
                   StaticText "-54KG"
                 listitem "" level=2
-                  StaticText "7x"
-                  StaticText "VENCEDORA KARATE1 YOUTH LEAGUE"
-                listitem "" level=2
-                  StaticText "5º"
-                  StaticText "LUGAR CAMPEONATO DO MUNDO WKF"
-                listitem "" level=2
-                  StaticText "7x"
+                  StaticText "8x"
                   StaticText "CAMPEÃ NACIONAL FNK-P"
                 listitem "" level=2
                   StaticText "2x"
@@ -9202,32 +9215,20 @@
                   StaticText "1x"
                   StaticText "VENCEDOR TAÇA DA LIGA FNK-P"
             listitem "" level=1
-              image "Martim Sá em cima do tatami, com o corta-vento Shomen e o punho levantado"
-              StaticText "ATLETA //"
-              StaticText "03"
-              heading "MARTIM SÁ" level=3
-                StaticText "MARTIM"
-                StaticText "  "
-                StaticText "SÁ"
-              StaticText "PALMARÉS"
-              StaticText "// 01"
-              list ""
-                listitem "" level=2
-                  StaticText "5º"
-                  StaticText "LUGAR OPEN DE LISBOA "
-                  StaticText "2025"
-            listitem "" level=1
               image "Santiago Gonçalves em pé no pavilhão, com kimono Shomen, cinto azul e luvas de kumite"
               StaticText "ATLETA //"
-              StaticText "04"
+              StaticText "03"
               StaticText "WKF // KUMITE"
               heading "SANTIAGO GONÇALVES" level=3
                 StaticText "SANTIAGO"
                 StaticText "  "
                 StaticText "GONÇALVES"
               StaticText "PALMARÉS"
-              StaticText "// 07"
+              StaticText "// 08"
               list ""
+                listitem "" level=2
+                  StaticText "1x"
+                  StaticText "CAMPEÃO NACIONAL FNK-P"
                 listitem "" level=2
                   StaticText "1x"
                   StaticText "CAMPEÃO NACIONAL DE EQUIPAS FNK-P"
@@ -9249,6 +9250,21 @@
                 listitem "" level=2
                   StaticText "3x"
                   StaticText "VENCEDOR OPEN DE MONÇÃO, ENTRONCAMENTO E LOURINHÃ"
+            listitem "" level=1
+              image "Martim Sá em cima do tatami, com o corta-vento Shomen e o punho levantado"
+              StaticText "ATLETA //"
+              StaticText "04"
+              heading "MARTIM SÁ" level=3
+                StaticText "MARTIM"
+                StaticText "  "
+                StaticText "SÁ"
+              StaticText "PALMARÉS"
+              StaticText "// 01"
+              list ""
+                listitem "" level=2
+                  StaticText "5º"
+                  StaticText "LUGAR OPEN DE LISBOA "
+                  StaticText "2025"
         sectionfooter "CONTACTA-NOS"
           StaticText "CONTACTO // ENCOMENDAS E PARCERIAS"
           heading "CONTACTA-NOS" level=2
@@ -9310,14 +9326,14 @@
 - at 600: matrix(1.21109, 0, 0, 1.21109, 0, 168) matrix(1.14, 0, 0, 1.14, 0, 0) matrix(1.14, 0, 0, 1.14, 0, 2.30926e-15) fx is-scrolling
 - at 1500: matrix(1.24, 0, 0, 1.24, 0, 236.32) matrix(1.14, 0, 0, 1.14, 0, 0) matrix(1.14, 0, 0, 1.14, 0, 2.30926e-15) fx is-scrolling
 - at 3000: matrix(1.24, 0, 0, 1.24, 0, 236.32) matrix(1.14, 0, 0, 1.14, 0, 0) matrix(1.14, 0, 0, 1.14, 0, 2.30926e-15) fx is-scrolling
-- the mouse at 100: matrix(1.14, 0, 0, 1.14, 0, 0) matrix(1.14, 0, 0, 1.14, 0, 0) matrix(1.14, 0, 0, 1.14, 0, 2.30926e-15) fx is-scrolling
-- the mouse at 1300: matrix(1.14, 0, 0, 1.14, 0, 0) matrix(1.14, 0, 0, 1.14, 0, 0) matrix(1.14, 0, 0, 1.14, 0, 2.30926e-15) fx is-scrolling
+- the mouse at 100: matrix(1.14, 0, 0, 1.14, 0, 0) matrix(1.14, 0, 0, 1.14, 0, 0) matrix(1.14, 0, 0, 1.14, 0, 2.30926e-15) fx
+- the mouse at 1300: matrix(1.14, 0, 0, 1.14, 0, 0) matrix(1.14, 0, 0, 1.14, 0, 0) matrix(1.14, 0, 0, 1.14, 0, 2.30926e-15) fx
 
 ## 1440 hero: the picture follows the page and the mouse
-- at 0: matrix(1.14, 0, 0, 1.14, 0, 0) matrix(1.14, 0, 0, 1.14, 0, -2.13163e-15) matrix(1.14, 0, 0, 1.14, 0, 0) fx
-- at 200: matrix(1.16222, 0, 0, 1.16222, 0, 56) matrix(1.14, 0, 0, 1.14, 0, -2.13163e-15) matrix(1.14, 0, 0, 1.14, 0, 0) fx is-scrolling
-- at 600: matrix(1.20667, 0, 0, 1.20667, 0, 168) matrix(1.14, 0, 0, 1.14, 0, -2.13163e-15) matrix(1.14, 0, 0, 1.14, 0, 0) fx is-scrolling
-- at 1500: matrix(1.24, 0, 0, 1.24, 0, 252) matrix(1.14, 0, 0, 1.14, 0, -2.13163e-15) matrix(1.14, 0, 0, 1.14, 0, 0) fx is-scrolling
-- at 3000: matrix(1.24, 0, 0, 1.24, 0, 252) matrix(1.14, 0, 0, 1.14, 0, -2.13163e-15) matrix(1.14, 0, 0, 1.14, 0, 0) fx is-scrolling
-- the mouse at 100: matrix(1.14, 0, 0, 1.14, 6, 2.1) matrix(1.14, 0, 0, 1.14, 0, -2.13163e-15) matrix(1.14, 0, 0, 1.14, 0, 0) fx is-scrolling
-- the mouse at 1300: matrix(1.14, 0, 0, 1.14, -5.6, 2.1) matrix(1.14, 0, 0, 1.14, 0, -2.13163e-15) matrix(1.14, 0, 0, 1.14, 0, 0) fx is-scrolling
+- at 0: matrix(1.14, 0, 0, 1.14, 0, 0) matrix(1.14, 0, 0, 1.14, 0, -2.13163e-15) matrix(1.14, 0, 0, 1.14, 0, 0.0009375) fx
+- at 200: matrix(1.16222, 0, 0, 1.16222, 0, 56) matrix(1.14, 0, 0, 1.14, 0, -2.13163e-15) matrix(1.14, 0, 0, 1.14, 0, 0.0009375) fx is-scrolling
+- at 600: matrix(1.20667, 0, 0, 1.20667, 0, 168) matrix(1.14, 0, 0, 1.14, 0, -2.13163e-15) matrix(1.14, 0, 0, 1.14, 0, 0.0009375) fx is-scrolling
+- at 1500: matrix(1.24, 0, 0, 1.24, 0, 252) matrix(1.14, 0, 0, 1.14, 0, -2.13163e-15) matrix(1.14, 0, 0, 1.14, 0, 0.0009375) fx is-scrolling
+- at 3000: matrix(1.24, 0, 0, 1.24, 0, 252) matrix(1.14, 0, 0, 1.14, 0, -2.13163e-15) matrix(1.14, 0, 0, 1.14, 0, 0.0009375) fx is-scrolling
+- the mouse at 100: matrix(1.14, 0, 0, 1.14, 6, 2.1) matrix(1.14, 0, 0, 1.14, 0, -2.13163e-15) matrix(1.14, 0, 0, 1.14, 0, 0.0009375) fx
+- the mouse at 1300: matrix(1.14, 0, 0, 1.14, -5.6, 2.1) matrix(1.14, 0, 0, 1.14, 0, -2.13163e-15) matrix(1.14, 0, 0, 1.14, 0, 0.0009375) fx
