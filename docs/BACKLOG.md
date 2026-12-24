@@ -63,6 +63,51 @@ The national results in that row are FNK-P: yes. (Or name the federation.)
 You see: a pull request on GitHub with the change
 Minutes: 2
 
+### 06-menu-behind-page · The phone menu opens behind the page (S · needs Pedro)
+
+On a phone a tap on Menu stops the page and shows nothing: the menu lies behind it. The top bar scrolls away. One CSS line is the cause. Faults 1 and 2 of docs/plans/sport-1/faults.md.
+
+#### For Pedro
+Device: phone
+App: Claude, a new session on shomen-sports
+Button: Send
+Paste:
+```
+Repair faults 1 and 2 of docs/plans/sport-1/faults.md. The bar stays at the top.
+```
+You see: a pull request on GitHub with pictures of the open menu
+Minutes: 2
+
+### 07-small-faults · Nine small faults of the page (S · needs Pedro)
+
+Named by the proof of 2026-12-24, not repaired. The list is docs/plans/sport-1/faults.md.
+
+#### For Pedro
+Device: phone
+App: Claude, a new session on shomen-sports
+Button: Send
+Paste:
+```
+Repair these faults of docs/plans/sport-1/faults.md: 3, 5, 6, 7, 9. (Or other numbers.)
+```
+You see: a pull request on GitHub with the change
+Minutes: 5
+
+### 08-archive-leaves-main · archive/ leaves main and stays whole on a branch (S · needs Pedro)
+
+The plan with its test is docs/plans/sport-1/archive.md. It makes the folder and the deploy smaller, not a clone. Nothing breaks without it.
+
+#### For Pedro
+Device: phone
+App: Claude, a new session on shomen-sports
+Button: Send
+Paste:
+```
+archive/: yes. Do docs/plans/sport-1/archive.md, part 4.
+```
+You see: a pull request on GitHub, and a branch archive-2026-12-24
+Minutes: 5
+
 ## Done
 
 ### 02-product-text-typo · Corta Vento text: Level or Leve (S · closed 2026-12-22)
