@@ -299,14 +299,14 @@ async def _(p):
         p.lines += ["- in the open menu", *[f"    {x}" for x in await p.do(how, ".nav a, .nav button")]]
 
 
-@case("width: no part is wider than the phone", "390")
+@case("width: no part is wider than the screen", "390")
 async def _(p):
     await ready(p)
-    for w in (320, 344, 360, 375, 390, 412):
+    for w in (320, 344, 360, 375, 390, 412, 600, 719, 720, 744, 768, 820, 899, 900, 1024, 1280):
         await p.size(w, 740)
         size = (await p.cdp.send("Page.getLayoutMetrics"))["cssContentSize"]["width"]
         words = await p.do("""() => { const range = document.createRange(), out = []; for (const h of document.querySelectorAll('h1, h2, h3, .tile__name')) if (h.checkVisibility()) { range.selectNodeContents(h);
-          const box = h.closest('.panel') ?? document.body, over = range.getBoundingClientRect().right - box.getBoundingClientRect().right; if (over > 0) out.push(`${h.textContent.slice(0, 20)} ${Math.round(over)} px out of its box`); } return out.join('; ') || 'no heading leaves its box'; }""")
+          const box = h.closest('.panel') ?? document.body, over = range.getBoundingClientRect().right - Math.min(innerWidth, box.getBoundingClientRect().right); if (over > 0) out.push(`${h.textContent.slice(0, 20)} ${Math.round(over)} px out of its box`); } return out.join('; ') || 'no heading leaves its box'; }""")
         p.lines.append(f"- {w}: the page is {round(size)}; {words}")
 
 

@@ -7,6 +7,14 @@ const isOpen = tile => tile.getAttribute('aria-expanded') === 'true';
 const valueOf = tile => tile.getAttribute('value') || tile.getAttribute('aria-controls');
 const panelOf = (tile, root) => root.getElementById(tile?.getAttribute('aria-controls'));
 
+// A front end can fold the place shut. The last panel stays in it until that has ended, else an empty box folds. `inert`: nobody can use it any more
+function shut(panel, place) {
+  const folds = panel.hidden || !place ? [] : place.getAnimations();
+  panel.inert = folds.length > 0;
+  if (!folds.length) { if (!panel.hidden) panel.hidden = true; return; }
+  Promise.allSettled(folds.map(fold => fold.finished)).then(() => panel.inert && !place.hasAttribute('data-open') && shut(panel, place));
+}
+
 // by: 'tile', 'close' or 'key'. A panel that closes gives the focus to its tile
 function turn(el, tile, root, by) {
   const value = valueOf(tile), open = !isOpen(tile), id = el.id, focused = !open || tile === root.activeElement;
@@ -21,13 +29,16 @@ function turn(el, tile, root, by) {
 
 define('tiles', {
   sync(el, root) {
-    const tiles = all(el, TILE), open = tiles.find(isOpen), shown = panelOf(open, root);
+    const tiles = all(el, TILE), open = tiles.find(isOpen), shown = panelOf(open, root), place = named(el, 'place');
+    place?.toggleAttribute('data-open', !!open);
     for (const tile of tiles) {
       set(tile, 'aria-expanded', tile === open);
       const panel = panelOf(tile, root);
-      if (panel && panel.hidden !== (panel !== shown)) panel.hidden = panel !== shown;
+      if (!panel) continue;
+      if (panel === shown) { panel.inert = false; if (panel.hidden) panel.hidden = false; }
+      else if (shown) { panel.inert = false; if (!panel.hidden) panel.hidden = true; }
+      else shut(panel, place);
     }
-    named(el, 'place')?.toggleAttribute('data-open', !!open);
   },
   on: {
     click(e, root) {

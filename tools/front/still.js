@@ -36,9 +36,10 @@
   const words = a => { const x = a.effect.getTiming(), forever = x.iterations === Infinity;
     return `${name(a.effect.target)}${a.effect.pseudoElement ?? ''} ${a.transitionProperty ?? a.animationName} ${x.duration}ms${x.delay ? ` after ${x.delay}ms` : ''} ${x.easing}${forever ? ' for ever' : ''}`; };
   function adopt() { for (const a of document.getAnimations()) if (!seen.has(a) && a.timeline === document.timeline) { a.pause(); a.currentTime = 0; seen.set(a, 0); say('motion', words(a)); } }
+  // One that has ended and fills forwards is drawn as it was some frames before, with the clock at 0: it is let go, and the element has its own look
   function move(ms) { for (const [a, at] of [...seen]) { const end = a.effect ? a.effect.getComputedTiming().endTime : 0;
     if (a.playState === 'idle' || a.playState === 'finished') seen.delete(a);
-    else if (at + ms >= end) { seen.delete(a); a.finish(); } else { seen.set(a, at + ms); a.currentTime = at + ms; } } }
+    else if (at + ms >= end) { seen.delete(a); a.finish(); if (a instanceof CSSAnimation) a.effect.updateTiming({ fill: 'backwards' }); } else { seen.set(a, at + ms); a.currentTime = at + ms; } } }
   // `.tile` has a transition, and the class `js` moves it: if the browser painted before the script ran, that move is seen, else not. It is chance, so it is over here.
   addEventListener('DOMContentLoaded', () => { for (const a of document.getAnimations()) if (a instanceof CSSTransition) a.finish(); });
   const turn = async () => { for (let i = 0; i < 12; i++) await null; };

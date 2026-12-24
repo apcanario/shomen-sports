@@ -5824,10 +5824,6 @@
     moves #nav-menu/0/2/0 rise 500ms after 140ms linear
     moves #nav-menu/0/3/0 rise 500ms after 210.00000000000003ms linear
 - after 900 ms
-    moves #nav-menu/0/0/0 rise 500ms linear
-    moves #nav-menu/0/1/0 rise 500ms after 70ms linear
-    moves #nav-menu/0/2/0 rise 500ms after 140ms linear
-    moves #nav-menu/0/3/0 rise 500ms after 210.00000000000003ms linear
 - Tab, 8 times
     #nav-menu/0/0/0
     #nav-menu/0/1/0
@@ -5959,10 +5955,6 @@
 - tap where link 3 is
     focus: #top/0/1 -> nothing
 - after 900 ms
-    moves #nav-menu/0/0/0 rise 500ms linear
-    moves #nav-menu/0/1/0 rise 500ms after 70ms linear
-    moves #nav-menu/0/2/0 rise 500ms after 140ms linear
-    moves #nav-menu/0/3/0 rise 500ms after 210.00000000000003ms linear
 
 ## 360 menu: down the page, a tap on each link
 - ready
@@ -6135,10 +6127,6 @@
     moves body/3/4 fxBurst 500ms after 4000ms linear
 - after 900 ms
     progress: matrix(0.309017, 0, 0, 1, 0, 0) -> matrix(0, 0, 0, 1, 0, 0)
-    moves #nav-menu/0/0/0 rise 500ms linear
-    moves #nav-menu/0/1/0 rise 500ms after 70ms linear
-    moves #nav-menu/0/2/0 rise 500ms after 140ms linear
-    moves #nav-menu/0/3/0 rise 500ms after 210.00000000000003ms linear
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -6560,7 +6548,7 @@
     #contacto/0/1/2/0/0/0 "@shomen_sports" 40
     #contacto/0/1/2/0/1/0 "INFO@SHOMEN-SPORTS.COM" 40
 
-## 390 width: no part is wider than the phone
+## 390 width: no part is wider than the screen
 - ready
     address: 2 index.html
     page at: 0
@@ -6588,6 +6576,16 @@
 - 375: the page is 375; no heading leaves its box
 - 390: the page is 390; no heading leaves its box
 - 412: the page is 412; no heading leaves its box
+- 600: the page is 600; no heading leaves its box
+- 719: the page is 719; no heading leaves its box
+- 720: the page is 759; no heading leaves its box
+- 744: the page is 763; no heading leaves its box
+- 768: the page is 768; no heading leaves its box
+- 820: the page is 820; no heading leaves its box
+- 899: the page is 899; no heading leaves its box
+- 900: the page is 900; no heading leaves its box
+- 1024: the page is 1024; no heading leaves its box
+- 1280: the page is 1280; no heading leaves its box
 
 ## 390 address: Back, forward, again
 - ready

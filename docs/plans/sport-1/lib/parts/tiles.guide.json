@@ -31,7 +31,6 @@
   "limits": [
     "with no script no panel opens: an app that must work then puts links in the place of the buttons",
     "nothing says to a screen reader that the panel came after the last tile, and not after this one",
-    "the closing is at once: a fold on the way back has no content in it",
     "no person has tested it with a screen reader"
   ],
   "related": ["disclosure", "tabs", "sheet", "card"],

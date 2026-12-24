@@ -134,6 +134,18 @@ def main():
         check("tiles: an app that draws the part again", page.evaluate(OPEN), "tent | tile-tent | true | tent")
         page.context.close()
 
+        # a place that folds: the panel stays in it until the fold has ended, and nobody can use it any more
+        page = page_of('<style>[data-el=place] { opacity: 1; transition: opacity .4s; } [data-el=place]:not([data-open]) { opacity: 0; }</style>' + bare, ["tiles"])
+        there = "(p => `${p.checkVisibility()} ${p.inert}`)(document.querySelector('#tile-stove'))"
+        fold = lambda *more: page.evaluate("async ([there, more]) => { const t = document.querySelector('[value=stove]'), out = []; t.click(); out.push(eval(there)); for (const m of more) { document.querySelector(`[value=${m}]`).click(); out.push(eval(there)); }"
+                                           " await new Promise(done => setTimeout(done, 700)); return [...out, eval(there)]; }", [there, list(more)])
+        check("tiles: a place that folds keeps its panel until the end", fold(), ["true true", "false false"])
+        page.evaluate("document.querySelector('[value=stove]').click()")
+        page.wait_for_timeout(500)
+        check("tiles: opened again in the fold, it stays", fold("stove"), ["true true", "true false", "true false"])
+        check("tiles: another one in the fold takes its place at once", fold("tent"), ["true true", "false false", "false false"])
+        page.close()
+
         # ---- gallery ----
         bare = (OWN / "parts/gallery.html").read_text("utf-8")
         seen = "(() => { const g = document.querySelector('[data-part=gallery]'), i = g.querySelector('[data-el=picture]'), f = g.querySelector('[data-el=full]'), n = [...g.querySelectorAll('[data-el=item]')].findIndex(b => b.value === i.getAttribute('src')); return `${n} ${i.alt} ${f.getAttribute('href') === i.getAttribute('src')} ${g.hasAttribute('data-changing')}`; })()"
