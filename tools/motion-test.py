@@ -81,7 +81,7 @@ def motion(page, width):
     page.locator("#prod-kit .thumbs button").nth(2).click()
     page.wait_for_timeout(900)
     check(f"{width}: thumbnail swaps the main photo", page.evaluate("document.querySelector('#prod-kit [data-main] img').src.includes('img_5612')"))
-    page.locator("#prod-kit [data-gallery]").click()
+    page.locator("#prod-kit [data-opens=galeria]").click()
     page.wait_for_timeout(500)
     check(f"{width}: gallery dialog opens with the full set", page.evaluate("document.getElementById('galeria').open && document.querySelectorAll('#galeria .modal__grid li').length") == 18)
     page.keyboard.press("Escape")

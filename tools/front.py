@@ -382,7 +382,7 @@ def lines_of(found):
     for id, all in found.items():
         for place, what, a, b in all:
             by.setdefault(f"{place} | {what} | {a} -> {b}", []).append(id)
-    return sorted(f"look {k}   ({len(ids)} states: {', '.join(sorted(set(ids)))})" for k, ids in by.items())
+    return sorted(f"look {k}   ({len(ids)} states: {'; '.join(sorted(set(ids)))})" for k, ids in by.items())
 
 
 def kind(line):
@@ -394,29 +394,44 @@ def said_lines(id, was, now):
     return [f"said {id} | {line}" for line in difflib.unified_diff(was.split("\n"), now.split("\n"), lineterm="", n=0) if not line.startswith(("+++", "---", "@@"))]
 
 
-async def against(browser, site, states, cases):
-    """The page of `site` against the record; what differs, against the page of the record drawn here. Gives back lines."""
+def meant():
+    return [line for line in MEANT.read_text("utf-8").split("\n") if line]
+
+
+async def against(browser, site, states, cases, may=()):
+    """The page of `site` against the record; what differs, against the page of the record drawn here. Gives back lines.
+    may: lines that are meant. A state or a case with no other difference than those is not drawn again."""
     commit, was = unpack(LOOKS.read_bytes())
     said = {c.split("\n")[0][3:]: c for c in SAID.read_text("utf-8").rstrip("\n").split("\n\n")}
     got, told = await asyncio.gather(look_all(site, states), say_all(site, cases))
-    far = [i for i in states if i not in was or sha(got[i]["png"]) != was[i]["sha"] or differ(was[i], got[i])]
-    odd = [i for i in cases if told[i] != said.get(i)]
+    fine = {kind(m): m.split(" states: ")[-1][:-1].split("; ") for m in may if m.startswith("look ")}
+    found, far, odd, lines = {}, [], [], []
+    for i in states:
+        d = differ(was[i], got[i]) if i in was and sha(got[i]["png"]) == was[i]["sha"] else None
+        if d is None or any(i not in fine.get(kind(line), ()) for line in lines_of({i: d})):
+            far.append(i)
+        elif d:
+            found[i] = d
+    for i in cases:
+        d = said_lines(i, said.get(i, ""), told[i])
+        if any(line not in may for line in d) or i not in said:
+            odd.append(i)
+        else:
+            lines += d
     if not far and not odd:
-        return [], got, told, (0, 0)
+        return lines_of(found) + lines, got, told, (0, 0)
     old = Site(f"git:{commit}")
     here, heard = await asyncio.gather(look_all(old, far), say_all(old, odd))
     old.close()
-    found = {}
     for i in far:
         d = differ(here[i], got[i])
         if here[i]["png"] != got[i]["png"] and (n := await same_picture(browser, here[i]["png"], got[i]["png"])) not in SPECKS:
             d.append(("picture", "pixels", "the picture", "another picture" if n > 0 else "a picture of another size"))
         if d:
             found[i] = d
-    lines = lines_of(found)
     for i in odd:
         lines += said_lines(i, heard[i], told[i])
-    return lines, got, told, (len(far), len(odd))
+    return lines_of(found) + lines, got, told, (len(far), len(odd))
 
 
 async def main(args):
@@ -474,7 +489,7 @@ async def main(args):
             print(f"{len(some_states)} states and {len(some_cases)} cases two times: {bad} differences; {took()}")
         elif command == "plant":
             told = {c.split("\n")[0][3:] for c in SAID.read_text("utf-8").rstrip("\n").split("\n\n")}
-            may = {kind(line) for line in MEANT.read_text("utf-8").split("\n")}
+            may = {kind(line) for line in meant()}
             chosen = [x for x in PLANTS if wanted(x[0])]
             sites = []
             for name, plant, see in chosen:
@@ -488,8 +503,11 @@ async def main(args):
             async def look_for(job):
                 site, (name, _, see) = job
                 try:
-                    lines, *_ = await against(browser, site, [i for i in see if i in states], [i for i in see if i in cases])
+                    lines, *_ = await against(browser, site, [i for i in see if i in states], [i for i in see if i in cases], meant())
+                    got = {kind(line) for line in lines}
                     lines = [line for line in lines if kind(line) not in may]
+                    # a repair that is lost again: a line that is meant for this case, and not there
+                    lines += [f"lost: {m}" for m in meant() if m not in got and any(m.startswith(f"said {i} |") for i in see)]
                 except RuntimeError as e:
                     lines = [str(e)]
                 site.close()
@@ -505,8 +523,8 @@ async def main(args):
             print(f"{n} of {len(chosen)} planted faults found; {took()}")
         elif command in ("check", "meant"):
             site = Site()
-            lines, _, _, again = await against(browser, site, some_states, some_cases)
-            may = [line for line in MEANT.read_text("utf-8").split("\n") if line]
+            may = meant()
+            lines, _, _, again = await against(browser, site, some_states, some_cases, may if command == "check" else ())
             if command == "meant":
                 MEANT.write_text("".join(f"{line}\n" for line in lines), "utf-8")
                 print(f"{len(lines)} lines in {MEANT.relative_to(ROOT)}: read each one")
@@ -514,7 +532,7 @@ async def main(args):
                 kinds = {kind(x) for x in may}  # with --only the list of the states is a shorter one
                 new, gone = [x for x in lines if x not in may and not (only and kind(x) in kinds)], [x for x in may if x not in lines] if not only else []
                 bad = len(new) + len(gone)
-                print("\n".join([f"DIFFERENT {x[:600]}" for x in new[:60]] + [f"MEANT, AND NOT THERE {x[:300]}" for x in gone[:20]]))
+                print("\n".join([f"DIFFERENT {x[:600]}" for x in new[:int(os.environ.get("FRONT_LINES", 60))]] + [f"MEANT, AND NOT THERE {x[:300]}" for x in gone[:20]]))
                 print(f"front: {'DIFFERENT, ' + str(bad) + ' lines' if bad else 'EQUAL'}: {len(some_states)} states with picture, words, names and styles, {len(some_cases)} cases of behaviour; "
                       f"{again[0]} states and {again[1]} cases drawn again from the commit of the record; {len(may)} differences are meant; {took()}; Chromium {browser.version}")
                 if not some_states and not some_cases:

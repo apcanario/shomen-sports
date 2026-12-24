@@ -1,0 +1,2 @@
+# lib/lock.json has the sha256 of each file: git must not change a line end there (on Windows it would)
+lib/* -text

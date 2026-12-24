@@ -74,11 +74,21 @@
 [data-key="red"] { --key: var(--red); --alt: var(--blue); }
 [data-key="blue"] { --key: var(--blue); --alt: var(--red); }
 
+/* made from lib/lib.css */
+/* The whole of the library's CSS. No look: a rule is here only when a part does not work without it. :where() has no weight, so one class of a front end wins. */
+/* hidden-is-hidden: a front end's `display` must not show what the app hid */
+[hidden] { display: none !important; }
+/* scroll-lock: the page stays where it is behind a modal sheet. A page whose sheets are in a shadow root writes this rule itself. */
+:where(html:has([data-part="sheet"]:modal)) { overflow: hidden; }
+/* no-zoom: iOS zooms the page into a text field under 16 px */
+:where(input:not([type="range"], [type="checkbox"], [type="radio"]), textarea, select) { font-size: max(16px, 1em); }
+/* end of lib/lib.css */
+
 /* ---------- base ---------- */
 *, *::before, *::after { box-sizing: border-box; border-radius: 0; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--nav-h) + 12px); scroll-behavior: smooth; }
 body { margin: 0; background: var(--bg); color: var(--white); font-family: var(--font-sans); font-weight: 300; font-size: var(--fs-body); line-height: 1.5; overflow-wrap: anywhere; overflow-x: clip; }
-html.menu-open, html.menu-open body, html.modal-open, html.modal-open body { overflow: hidden; }
+html.menu-open, html.menu-open body { overflow: hidden; }
 img { display: block; max-width: 100%; height: auto; }
 figure { margin: 0; }
 address { font-style: normal; }
@@ -286,7 +296,7 @@ img.pos-20 { object-position: 50% 20%; }
 .product__ref { font-family: var(--font-mono); font-size: 14px; color: var(--grey); }
 .thumbs { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
 .thumbs button { display: block; width: 56px; padding: 0; border: 1px solid transparent; background: none; cursor: pointer; opacity: .6; transition: opacity .25s var(--ease), border-color .25s var(--ease), transform .3s var(--ease-out); }
-.thumbs button:hover, .thumbs button:focus-visible, .thumbs button[aria-current="true"] { opacity: 1; border-color: var(--key); }
+.thumbs button:hover, .thumbs button:focus-visible, .thumbs button[aria-checked="true"] { opacity: 1; border-color: var(--key); }
 .thumbs button:hover { transform: translateY(-2px); }
 .thumbs .photo { aspect-ratio: 1; }
 .thumbs img { object-position: 50% 20%; }
@@ -349,7 +359,7 @@ html.js .thumbs--short li:nth-child(n+7) { display: none; }
 .footer__nav a:hover, .footer__links a:hover { text-decoration: underline; }
 @media (min-width: 720px) { .footer__meta { grid-template-columns: auto 1fr auto auto; } }
 
-/* ---------- gallery dialog (fallback: full thumbnail set) ---------- */
+/* ---------- gallery dialog (the full thumbnail set) ---------- */
 .modal { border: 0; padding: 0; margin: auto; background: transparent; color: var(--white); width: min(1040px, calc(100vw - 24px)); max-width: none; max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px); overflow: auto; overscroll-behavior: contain; }
 .modal::backdrop { background: rgba(9, 10, 14, .82); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); animation: fadeIn .3s var(--ease); }
 .modal[open] { animation: modalIn .45s var(--ease-out); }
@@ -584,27 +594,27 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
               <a class="product__main-link" href="assets/img/originals/img_5415.jpg" data-main-link>
                 <figure class="photo product__main" data-main><img src="assets/img/img_5415-1600.webp" width="800" height="1200" loading="lazy" alt="Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente"></figure>
               </a>
-              <ul class="thumbs thumbs--short" role="list">
-              <li><button type="button" aria-current="true" data-src="assets/img/img_5415-1600.webp" data-full="assets/img/originals/img_5415.jpg" data-alt="Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente"><span class="photo"><img src="assets/img/img_5415-800.webp" width="800" height="1200" loading="lazy" alt=""></span></button></li>
-              <li><button type="button" data-src="assets/img/processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp" data-full="assets/img/originals/processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg" data-alt="Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas"><span class="photo"><img src="assets/img/processed_dc9eaefadaf14dd7a26b86563fd0d076-800.webp" width="800" height="1161" loading="lazy" alt="Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5612-1600.webp" data-full="assets/img/originals/img_5612.jpg" data-alt="Atleta de costas com o kimono de kumite Shomen e cinto vermelho"><span class="photo"><img src="assets/img/img_5612-800.webp" width="800" height="1200" loading="lazy" alt="Atleta de costas com o kimono de kumite Shomen e cinto vermelho"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5550-1600.webp" data-full="assets/img/originals/img_5550.jpg" data-alt="Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas"><span class="photo"><img src="assets/img/img_5550-800.webp" width="800" height="1200" loading="lazy" alt="Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5796-1600.webp" data-full="assets/img/originals/img_5796.jpg" data-alt="Kimonos Shomen com as letras bordadas a vermelho e a azul, com cintos vermelho e azul"><span class="photo"><img src="assets/img/img_5796-800.webp" width="800" height="1200" loading="lazy" alt="Kimonos Shomen com as letras bordadas a vermelho e a azul, com cintos vermelho e azul"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5570-1600.webp" data-full="assets/img/originals/img_5570.jpg" data-alt="Atleta a executar um pontapé com o kimono de kumite Shomen"><span class="photo"><img src="assets/img/img_5570-800.webp" width="800" height="1200" loading="lazy" alt="Atleta a executar um pontapé com o kimono de kumite Shomen"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5632-1600.webp" data-full="assets/img/originals/img_5632.jpg" data-alt="Pormenor das letras Shomen bordadas a azul no ombro do casaco"><span class="photo"><img src="assets/img/img_5632-800.webp" width="800" height="1200" loading="lazy" alt="Pormenor das letras Shomen bordadas a azul no ombro do casaco"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5512-1600.webp" data-full="assets/img/originals/img_5512.jpg" data-alt="Pormenor do cinto vermelho e da luva vermelha sobre o kimono Shomen"><span class="photo"><img src="assets/img/img_5512-800.webp" width="800" height="533" loading="lazy" alt="Pormenor do cinto vermelho e da luva vermelha sobre o kimono Shomen"></span></button></li>
-              <li><button type="button" data-src="assets/img/processed_8f9180724d1d467d9e040940591ac946-1600.webp" data-full="assets/img/originals/processed_8f9180724d1d467d9e040940591ac946.jpeg" data-alt="Casaco de kimono Shomen com cinto azul e letras bordadas a azul no ombro"><span class="photo"><img src="assets/img/processed_8f9180724d1d467d9e040940591ac946-800.webp" width="800" height="1200" loading="lazy" alt="Casaco de kimono Shomen com cinto azul e letras bordadas a azul no ombro"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5536-1600.webp" data-full="assets/img/originals/img_5536.jpg" data-alt="Pormenor do ombro do casaco com as letras Shomen bordadas a vermelho"><span class="photo"><img src="assets/img/img_5536-800.webp" width="800" height="533" loading="lazy" alt="Pormenor do ombro do casaco com as letras Shomen bordadas a vermelho"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5495-1600.webp" data-full="assets/img/originals/img_5495.jpg" data-alt="Pormenor das calças do kimono Shomen e de uma proteção de pé vermelha"><span class="photo"><img src="assets/img/img_5495-800.webp" width="800" height="533" loading="lazy" alt="Pormenor das calças do kimono Shomen e de uma proteção de pé vermelha"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5480-1600.webp" data-full="assets/img/originals/img_5480.jpg" data-alt="Costas do casaco de kimono Shomen com o logótipo bordado a vermelho na nuca"><span class="photo"><img src="assets/img/img_5480-800.webp" width="800" height="533" loading="lazy" alt="Costas do casaco de kimono Shomen com o logótipo bordado a vermelho na nuca"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5820-1600.webp" data-full="assets/img/originals/img_5820.jpg" data-alt="Pormenor do logótipo Shomen bordado a azul no tecido do kimono"><span class="photo"><img src="assets/img/img_5820-800.webp" width="800" height="1200" loading="lazy" alt="Pormenor do logótipo Shomen bordado a azul no tecido do kimono"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5811-1600.webp" data-full="assets/img/originals/img_5811.jpg" data-alt="Pormenor das letras Shomen bordadas a azul na manga do kimono"><span class="photo"><img src="assets/img/img_5811-800.webp" width="800" height="1200" loading="lazy" alt="Pormenor das letras Shomen bordadas a azul na manga do kimono"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5721-1600.webp" data-full="assets/img/originals/img_5721.jpg" data-alt="Pormenor do logótipo Shomen bordado a vermelho no tecido do kimono"><span class="photo"><img src="assets/img/img_5721-800.webp" width="800" height="1200" loading="lazy" alt="Pormenor do logótipo Shomen bordado a vermelho no tecido do kimono"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5526-1600.webp" data-full="assets/img/originals/img_5526.jpg" data-alt="Atleta com o kimono Shomen a segurar uma luva vermelha"><span class="photo"><img src="assets/img/img_5526-800.webp" width="800" height="533" loading="lazy" alt="Atleta com o kimono Shomen a segurar uma luva vermelha"></span></button></li>
-              <li><button type="button" data-src="assets/img/processed_02af34c87ba34c368e00a2afd5454093-1600.webp" data-full="assets/img/originals/processed_02af34c87ba34c368e00a2afd5454093.jpeg" data-alt="Casaco de kimono Shomen com cinto azul, visto de frente"><span class="photo"><img src="assets/img/processed_02af34c87ba34c368e00a2afd5454093-800.webp" width="800" height="1067" loading="lazy" alt="Casaco de kimono Shomen com cinto azul, visto de frente"></span></button></li>
-              <li><button type="button" data-src="assets/img/processed_c76006b78dc3481c9e852b006b37e263-1600.webp" data-full="assets/img/originals/processed_c76006b78dc3481c9e852b006b37e263.jpeg" data-alt="Pormenor da gola e do logótipo Shomen bordado a azul nas costas do casaco"><span class="photo"><img src="assets/img/processed_c76006b78dc3481c9e852b006b37e263-800.webp" width="800" height="1200" loading="lazy" alt="Pormenor da gola e do logótipo Shomen bordado a azul nas costas do casaco"></span></button></li>
+              <ul class="thumbs thumbs--short" data-part="choice" role="radiogroup" aria-labelledby="prod-kit-title">
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="true" value="assets/img/img_5415-1600.webp" data-full="assets/img/originals/img_5415.jpg" data-alt="Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente"><span class="photo"><img src="assets/img/img_5415-800.webp" width="800" height="1200" loading="lazy" alt=""></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp" data-full="assets/img/originals/processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg" data-alt="Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas"><span class="photo"><img src="assets/img/processed_dc9eaefadaf14dd7a26b86563fd0d076-800.webp" width="800" height="1161" loading="lazy" alt="Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5612-1600.webp" data-full="assets/img/originals/img_5612.jpg" data-alt="Atleta de costas com o kimono de kumite Shomen e cinto vermelho"><span class="photo"><img src="assets/img/img_5612-800.webp" width="800" height="1200" loading="lazy" alt="Atleta de costas com o kimono de kumite Shomen e cinto vermelho"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5550-1600.webp" data-full="assets/img/originals/img_5550.jpg" data-alt="Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas"><span class="photo"><img src="assets/img/img_5550-800.webp" width="800" height="1200" loading="lazy" alt="Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5796-1600.webp" data-full="assets/img/originals/img_5796.jpg" data-alt="Kimonos Shomen com as letras bordadas a vermelho e a azul, com cintos vermelho e azul"><span class="photo"><img src="assets/img/img_5796-800.webp" width="800" height="1200" loading="lazy" alt="Kimonos Shomen com as letras bordadas a vermelho e a azul, com cintos vermelho e azul"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5570-1600.webp" data-full="assets/img/originals/img_5570.jpg" data-alt="Atleta a executar um pontapé com o kimono de kumite Shomen"><span class="photo"><img src="assets/img/img_5570-800.webp" width="800" height="1200" loading="lazy" alt="Atleta a executar um pontapé com o kimono de kumite Shomen"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5632-1600.webp" data-full="assets/img/originals/img_5632.jpg" data-alt="Pormenor das letras Shomen bordadas a azul no ombro do casaco"><span class="photo"><img src="assets/img/img_5632-800.webp" width="800" height="1200" loading="lazy" alt="Pormenor das letras Shomen bordadas a azul no ombro do casaco"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5512-1600.webp" data-full="assets/img/originals/img_5512.jpg" data-alt="Pormenor do cinto vermelho e da luva vermelha sobre o kimono Shomen"><span class="photo"><img src="assets/img/img_5512-800.webp" width="800" height="533" loading="lazy" alt="Pormenor do cinto vermelho e da luva vermelha sobre o kimono Shomen"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/processed_8f9180724d1d467d9e040940591ac946-1600.webp" data-full="assets/img/originals/processed_8f9180724d1d467d9e040940591ac946.jpeg" data-alt="Casaco de kimono Shomen com cinto azul e letras bordadas a azul no ombro"><span class="photo"><img src="assets/img/processed_8f9180724d1d467d9e040940591ac946-800.webp" width="800" height="1200" loading="lazy" alt="Casaco de kimono Shomen com cinto azul e letras bordadas a azul no ombro"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5536-1600.webp" data-full="assets/img/originals/img_5536.jpg" data-alt="Pormenor do ombro do casaco com as letras Shomen bordadas a vermelho"><span class="photo"><img src="assets/img/img_5536-800.webp" width="800" height="533" loading="lazy" alt="Pormenor do ombro do casaco com as letras Shomen bordadas a vermelho"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5495-1600.webp" data-full="assets/img/originals/img_5495.jpg" data-alt="Pormenor das calças do kimono Shomen e de uma proteção de pé vermelha"><span class="photo"><img src="assets/img/img_5495-800.webp" width="800" height="533" loading="lazy" alt="Pormenor das calças do kimono Shomen e de uma proteção de pé vermelha"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5480-1600.webp" data-full="assets/img/originals/img_5480.jpg" data-alt="Costas do casaco de kimono Shomen com o logótipo bordado a vermelho na nuca"><span class="photo"><img src="assets/img/img_5480-800.webp" width="800" height="533" loading="lazy" alt="Costas do casaco de kimono Shomen com o logótipo bordado a vermelho na nuca"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5820-1600.webp" data-full="assets/img/originals/img_5820.jpg" data-alt="Pormenor do logótipo Shomen bordado a azul no tecido do kimono"><span class="photo"><img src="assets/img/img_5820-800.webp" width="800" height="1200" loading="lazy" alt="Pormenor do logótipo Shomen bordado a azul no tecido do kimono"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5811-1600.webp" data-full="assets/img/originals/img_5811.jpg" data-alt="Pormenor das letras Shomen bordadas a azul na manga do kimono"><span class="photo"><img src="assets/img/img_5811-800.webp" width="800" height="1200" loading="lazy" alt="Pormenor das letras Shomen bordadas a azul na manga do kimono"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5721-1600.webp" data-full="assets/img/originals/img_5721.jpg" data-alt="Pormenor do logótipo Shomen bordado a vermelho no tecido do kimono"><span class="photo"><img src="assets/img/img_5721-800.webp" width="800" height="1200" loading="lazy" alt="Pormenor do logótipo Shomen bordado a vermelho no tecido do kimono"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5526-1600.webp" data-full="assets/img/originals/img_5526.jpg" data-alt="Atleta com o kimono Shomen a segurar uma luva vermelha"><span class="photo"><img src="assets/img/img_5526-800.webp" width="800" height="533" loading="lazy" alt="Atleta com o kimono Shomen a segurar uma luva vermelha"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/processed_02af34c87ba34c368e00a2afd5454093-1600.webp" data-full="assets/img/originals/processed_02af34c87ba34c368e00a2afd5454093.jpeg" data-alt="Casaco de kimono Shomen com cinto azul, visto de frente"><span class="photo"><img src="assets/img/processed_02af34c87ba34c368e00a2afd5454093-800.webp" width="800" height="1067" loading="lazy" alt="Casaco de kimono Shomen com cinto azul, visto de frente"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/processed_c76006b78dc3481c9e852b006b37e263-1600.webp" data-full="assets/img/originals/processed_c76006b78dc3481c9e852b006b37e263.jpeg" data-alt="Pormenor da gola e do logótipo Shomen bordado a azul nas costas do casaco"><span class="photo"><img src="assets/img/processed_c76006b78dc3481c9e852b006b37e263-800.webp" width="800" height="1200" loading="lazy" alt="Pormenor da gola e do logótipo Shomen bordado a azul nas costas do casaco"></span></button></li>
               </ul>
-            <button class="link-btn" type="button" data-gallery><span>Ver galeria completa (<span class="mono">18</span>)</span></button>
+            <button class="link-btn" type="button" data-opens="galeria"><span>Ver galeria completa (<span class="mono">18</span>)</span></button>
             </div>
             <div class="product__info">
               
@@ -633,13 +643,13 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
               <a class="product__main-link" href="assets/img/originals/img_5771.jpg" data-main-link>
                 <figure class="photo product__main" data-main><img src="assets/img/img_5771-1600.webp" width="800" height="1200" loading="lazy" alt="Cintos de kumite azul e vermelho Shomen sobre um kimono branco"></figure>
               </a>
-              <ul class="thumbs thumbs--short" role="list">
-              <li><button type="button" aria-current="true" data-src="assets/img/img_5771-1600.webp" data-full="assets/img/originals/img_5771.jpg" data-alt="Cintos de kumite azul e vermelho Shomen sobre um kimono branco"><span class="photo"><img src="assets/img/img_5771-800.webp" width="800" height="1200" loading="lazy" alt=""></span></button></li>
-              <li><button type="button" data-src="assets/img/20250913_1801521-1600.webp" data-full="assets/img/originals/20250913_1801521.jpg" data-alt="Cinto vermelho Shomen com etiqueta bordada"><span class="photo"><img src="assets/img/20250913_1801521-800.webp" width="765" height="765" loading="lazy" alt="Cinto vermelho Shomen com etiqueta bordada"></span></button></li>
-              <li><button type="button" data-src="assets/img/20250913_1801181-min-1600.webp" data-full="assets/img/originals/20250913_1801181-min.jpg" data-alt="Cinto azul Shomen com etiqueta bordada"><span class="photo"><img src="assets/img/20250913_1801181-min-800.webp" width="800" height="800" loading="lazy" alt="Cinto azul Shomen com etiqueta bordada"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5651-1600.webp" data-full="assets/img/originals/img_5651.jpg" data-alt="Cinto azul Shomen atado sobre o kimono, com a etiqueta visível"><span class="photo"><img src="assets/img/img_5651-800.webp" width="800" height="1200" loading="lazy" alt="Cinto azul Shomen atado sobre o kimono, com a etiqueta visível"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5423-1600.webp" data-full="assets/img/originals/img_5423.jpg" data-alt="Cinto vermelho atado sobre o kimono Shomen, com a etiqueta Shomen Portugal"><span class="photo"><img src="assets/img/img_5423-800.webp" width="800" height="1200" loading="lazy" alt="Cinto vermelho atado sobre o kimono Shomen, com a etiqueta Shomen Portugal"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5769-1600.webp" data-full="assets/img/originals/img_5769.jpg" data-alt="Cintos azul e vermelho Shomen com etiquetas bordadas, sobre um kimono"><span class="photo"><img src="assets/img/img_5769-800.webp" width="800" height="1200" loading="lazy" alt="Cintos azul e vermelho Shomen com etiquetas bordadas, sobre um kimono"></span></button></li>
+              <ul class="thumbs thumbs--short" data-part="choice" role="radiogroup" aria-labelledby="prod-cintos-title">
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="true" value="assets/img/img_5771-1600.webp" data-full="assets/img/originals/img_5771.jpg" data-alt="Cintos de kumite azul e vermelho Shomen sobre um kimono branco"><span class="photo"><img src="assets/img/img_5771-800.webp" width="800" height="1200" loading="lazy" alt=""></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/20250913_1801521-1600.webp" data-full="assets/img/originals/20250913_1801521.jpg" data-alt="Cinto vermelho Shomen com etiqueta bordada"><span class="photo"><img src="assets/img/20250913_1801521-800.webp" width="765" height="765" loading="lazy" alt="Cinto vermelho Shomen com etiqueta bordada"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/20250913_1801181-min-1600.webp" data-full="assets/img/originals/20250913_1801181-min.jpg" data-alt="Cinto azul Shomen com etiqueta bordada"><span class="photo"><img src="assets/img/20250913_1801181-min-800.webp" width="800" height="800" loading="lazy" alt="Cinto azul Shomen com etiqueta bordada"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5651-1600.webp" data-full="assets/img/originals/img_5651.jpg" data-alt="Cinto azul Shomen atado sobre o kimono, com a etiqueta visível"><span class="photo"><img src="assets/img/img_5651-800.webp" width="800" height="1200" loading="lazy" alt="Cinto azul Shomen atado sobre o kimono, com a etiqueta visível"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5423-1600.webp" data-full="assets/img/originals/img_5423.jpg" data-alt="Cinto vermelho atado sobre o kimono Shomen, com a etiqueta Shomen Portugal"><span class="photo"><img src="assets/img/img_5423-800.webp" width="800" height="1200" loading="lazy" alt="Cinto vermelho atado sobre o kimono Shomen, com a etiqueta Shomen Portugal"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5769-1600.webp" data-full="assets/img/originals/img_5769.jpg" data-alt="Cintos azul e vermelho Shomen com etiquetas bordadas, sobre um kimono"><span class="photo"><img src="assets/img/img_5769-800.webp" width="800" height="1200" loading="lazy" alt="Cintos azul e vermelho Shomen com etiquetas bordadas, sobre um kimono"></span></button></li>
               </ul>
             </div>
             <div class="product__info">
@@ -669,13 +679,13 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
               <a class="product__main-link" href="assets/img/originals/img_5352.jpg" data-main-link>
                 <figure class="photo product__main" data-main><img class="pos-top" src="assets/img/img_5352-1600.webp" width="800" height="1200" loading="lazy" alt="Atleta com o corta-vento preto Shomen com capuz, visto de frente"></figure>
               </a>
-              <ul class="thumbs thumbs--short" role="list">
-              <li><button type="button" aria-current="true" data-src="assets/img/img_5352-1600.webp" data-full="assets/img/originals/img_5352.jpg" data-alt="Atleta com o corta-vento preto Shomen com capuz, visto de frente"><span class="photo"><img class="pos-top" src="assets/img/img_5352-800.webp" width="800" height="1200" loading="lazy" alt=""></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5363-1600.webp" data-full="assets/img/originals/img_5363.jpg" data-alt="Pormenor do logótipo Shomen a vermelho no peito do corta-vento"><span class="photo"><img src="assets/img/img_5363-800.webp" width="800" height="533" loading="lazy" alt="Pormenor do logótipo Shomen a vermelho no peito do corta-vento"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5377-1600.webp" data-full="assets/img/originals/img_5377.jpg" data-alt="Atleta a executar um pontapé com o corta-vento Shomen e luvas vermelhas"><span class="photo"><img src="assets/img/img_5377-800.webp" width="800" height="1200" loading="lazy" alt="Atleta a executar um pontapé com o corta-vento Shomen e luvas vermelhas"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5349-1600.webp" data-full="assets/img/originals/img_5349.jpg" data-alt="Pormenor do logótipo e da palavra Shomen a vermelho no corta-vento preto"><span class="photo"><img src="assets/img/img_5349-800.webp" width="800" height="533" loading="lazy" alt="Pormenor do logótipo e da palavra Shomen a vermelho no corta-vento preto"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5386-1600.webp" data-full="assets/img/originals/img_5386.jpg" data-alt="Atleta em posição de guarda com o corta-vento Shomen e luvas vermelhas"><span class="photo"><img src="assets/img/img_5386-800.webp" width="800" height="1200" loading="lazy" alt="Atleta em posição de guarda com o corta-vento Shomen e luvas vermelhas"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5389-1600.webp" data-full="assets/img/originals/img_5389.jpg" data-alt="Pormenor do tecido preto do corta-vento Shomen"><span class="photo"><img src="assets/img/img_5389-800.webp" width="800" height="533" loading="lazy" alt="Pormenor do tecido preto do corta-vento Shomen"></span></button></li>
+              <ul class="thumbs thumbs--short" data-part="choice" role="radiogroup" aria-labelledby="prod-corta-vento-title">
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="true" value="assets/img/img_5352-1600.webp" data-full="assets/img/originals/img_5352.jpg" data-alt="Atleta com o corta-vento preto Shomen com capuz, visto de frente"><span class="photo"><img class="pos-top" src="assets/img/img_5352-800.webp" width="800" height="1200" loading="lazy" alt=""></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5363-1600.webp" data-full="assets/img/originals/img_5363.jpg" data-alt="Pormenor do logótipo Shomen a vermelho no peito do corta-vento"><span class="photo"><img src="assets/img/img_5363-800.webp" width="800" height="533" loading="lazy" alt="Pormenor do logótipo Shomen a vermelho no peito do corta-vento"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5377-1600.webp" data-full="assets/img/originals/img_5377.jpg" data-alt="Atleta a executar um pontapé com o corta-vento Shomen e luvas vermelhas"><span class="photo"><img src="assets/img/img_5377-800.webp" width="800" height="1200" loading="lazy" alt="Atleta a executar um pontapé com o corta-vento Shomen e luvas vermelhas"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5349-1600.webp" data-full="assets/img/originals/img_5349.jpg" data-alt="Pormenor do logótipo e da palavra Shomen a vermelho no corta-vento preto"><span class="photo"><img src="assets/img/img_5349-800.webp" width="800" height="533" loading="lazy" alt="Pormenor do logótipo e da palavra Shomen a vermelho no corta-vento preto"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5386-1600.webp" data-full="assets/img/originals/img_5386.jpg" data-alt="Atleta em posição de guarda com o corta-vento Shomen e luvas vermelhas"><span class="photo"><img src="assets/img/img_5386-800.webp" width="800" height="1200" loading="lazy" alt="Atleta em posição de guarda com o corta-vento Shomen e luvas vermelhas"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5389-1600.webp" data-full="assets/img/originals/img_5389.jpg" data-alt="Pormenor do tecido preto do corta-vento Shomen"><span class="photo"><img src="assets/img/img_5389-800.webp" width="800" height="533" loading="lazy" alt="Pormenor do tecido preto do corta-vento Shomen"></span></button></li>
               </ul>
             </div>
             <div class="product__info">
@@ -705,10 +715,10 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
               <a class="product__main-link" href="assets/img/originals/img_5312.jpg" data-main-link>
                 <figure class="photo product__main" data-main><img class="pos-top" src="assets/img/img_5312-1600.webp" width="800" height="1200" loading="lazy" alt="Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito"></figure>
               </a>
-              <ul class="thumbs thumbs--short" role="list">
-              <li><button type="button" aria-current="true" data-src="assets/img/img_5312-1600.webp" data-full="assets/img/originals/img_5312.jpg" data-alt="Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito"><span class="photo"><img class="pos-top" src="assets/img/img_5312-800.webp" width="800" height="1200" loading="lazy" alt=""></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5300-1600.webp" data-full="assets/img/originals/img_5300.jpg" data-alt="Atleta de frente com a t-shirt técnica preta Shomen"><span class="photo"><img src="assets/img/img_5300-800.webp" width="800" height="1200" loading="lazy" alt="Atleta de frente com a t-shirt técnica preta Shomen"></span></button></li>
-              <li><button type="button" data-src="assets/img/img_5321-1600.webp" data-full="assets/img/originals/img_5321.jpg" data-alt="Atleta de costas com a t-shirt técnica preta Shomen"><span class="photo"><img src="assets/img/img_5321-800.webp" width="800" height="1200" loading="lazy" alt="Atleta de costas com a t-shirt técnica preta Shomen"></span></button></li>
+              <ul class="thumbs thumbs--short" data-part="choice" role="radiogroup" aria-labelledby="prod-tshirt-title">
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="true" value="assets/img/img_5312-1600.webp" data-full="assets/img/originals/img_5312.jpg" data-alt="Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito"><span class="photo"><img class="pos-top" src="assets/img/img_5312-800.webp" width="800" height="1200" loading="lazy" alt=""></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5300-1600.webp" data-full="assets/img/originals/img_5300.jpg" data-alt="Atleta de frente com a t-shirt técnica preta Shomen"><span class="photo"><img src="assets/img/img_5300-800.webp" width="800" height="1200" loading="lazy" alt="Atleta de frente com a t-shirt técnica preta Shomen"></span></button></li>
+              <li role="none"><button type="button" data-el="item" role="radio" aria-checked="false" value="assets/img/img_5321-1600.webp" data-full="assets/img/originals/img_5321.jpg" data-alt="Atleta de costas com a t-shirt técnica preta Shomen"><span class="photo"><img src="assets/img/img_5321-800.webp" width="800" height="1200" loading="lazy" alt="Atleta de costas com a t-shirt técnica preta Shomen"></span></button></li>
               </ul>
             </div>
             <div class="product__info">
@@ -743,7 +753,7 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
               <h2 id="compromisso-title" class="h2--band">Equipamento de competição para a próxima geração de campeões</h2>
               <hr class="rule rule--key">
               <p>A Shomen Sports nasceu em 2025, em Portugal, criada por atletas para atletas.</p>
-              <div class="more" id="compromisso-more" hidden>
+              <div class="more" id="compromisso-more">
                 <div>
                   <p>O nosso compromisso é produzir equipamento de kumite de alta qualidade, aprovado para competição, para que cada jovem atleta suba ao tatami com o material que o seu talento merece.</p>
                   <p>Apoiamos uma equipa de jovens atletas de nível de seleção nacional e trabalhamos para envolver e fazer crescer a próxima geração de campeões do karate português.</p>
@@ -874,21 +884,226 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
       </div>
     </footer>
   </main>
-  <dialog class="modal" id="galeria" data-key="blue" aria-labelledby="galeria-title">
+  <dialog class="modal" id="galeria" data-part="sheet" data-key="blue" aria-labelledby="galeria-title">
     <div class="panel modal__panel">
       <div class="modal__head">
-        <div class="stack"><p class="micro micro--dot">Galeria completa</p><h2 class="h3" id="galeria-title" data-gallery-title>Produto</h2></div>
-        <button class="btn btn--ghost modal__close" type="button" data-close>Fechar</button>
+        <div class="stack"><p class="micro micro--dot">Galeria completa</p><h2 class="h3" id="galeria-title" data-el="heading">Produto</h2></div>
+        <button class="btn btn--ghost modal__close" type="button" data-el="close">Fechar</button>
       </div>
       <ul class="modal__grid"></ul>
     </div>
   </dialog>
-  <script>
+  <script data-made-from="lib">
+/* The shared parts of apcanario/toolkit. Made by tools/inline-assets.py from lib/: change nothing here. */
+var parts = (function () {
+'use strict';
+// toolkit parts, core 1: finds parts by data-part, elements by data-el, and puts the listeners of each part on one root.
+// It makes no element, sets no class, reads no token. State is in ARIA and native attributes.
+// data-controlled on a part: the app draws the state. The library then writes nothing there; it sends partchange and moves the focus.
+//   import './button.js'; import { mount } from './core.js'; mount(document);
+const PARTS = new Map(), KEY = Symbol.for('toolkit.lib.roots');
+const EACH = '[data-part]';
+const STATE = ['aria-checked', 'aria-pressed', 'aria-selected', 'aria-controls', 'disabled', 'hidden', 'min', 'max', 'data-text', 'data-at', 'data-count', 'data-controlled'];
+let ids = 0;
+
+/** A part file calls this one time. sync(el, root): bring one part in line with its markup. on: {event: handler(e, root)}; opens(el, root): more to sync in el. */
+function define(name, part) { PARTS.set(name, part); }
+
+const all = (el, selector) => [...el.querySelectorAll(selector)];
+// all in el, and el itself
+const within = (el, selector) => [...el.matches?.(selector) ? [el] : [], ...all(el, selector)];
+const named = (el, name) => el.querySelector(`[data-el="${name}"]`);
+const set = (el, name, value) => { if (el.getAttribute(name) !== String(value)) el.setAttribute(name, value); };
+const give = (el, name, value) => { if (!el.hasAttribute(name)) el.setAttribute(name, value); };
+// the part of this kind that holds the target of an event
+const partOf = (e, name) => e.target.closest?.(`[data-part="${name}"]`);
+const idOf = (el, root) => { while (!el.id) { const id = `part-${++ids}`; if (!root.getElementById(id)) el.id = id; } return el.id; };
+const is = (el, name) => el.getAttribute(name) === 'true';
+const isOff = el => el.disabled || is(el, 'aria-disabled');
+const isControlled = el => el.hasAttribute('data-controlled');
+/** Sent before the state changes; false: the app keeps the state for itself (preventDefault, or data-controlled). */
+const send = (el, detail) => el.dispatchEvent(new CustomEvent('partchange', { bubbles: true, cancelable: true, detail })) && !isControlled(el);
+// the characters of the text that is there change; no node does
+const write = (el, text) => {
+  const node = [...el?.childNodes ?? []].find(n => n.nodeType === 3);
+  if (node && node.data !== text) node.data = text;
+};
+/** A tap on a button that is on or off. */
+function turn(el, state) {
+  if (!el || isOff(el)) return;
+  const on = !is(el, state);
+  if (send(el, { on })) set(el, state, on);
+}
+
+// A listener of the app can draw the part again: then what it drew is the state, and only the focus went with the old element.
+// Gives back true when that is so. find(part): the element that takes the focus.
+function redrawn(el, item, id, root, focused, find) {
+  const now = el.isConnected ? el : id && root.getElementById(id);
+  if (now === el && el.contains(item)) return false;
+  if (now) {
+    sync(now);
+    if (focused && (!root.activeElement || root.activeElement === document.body)) find(now)?.focus();
+  }
+  return true;
+}
+
+// Items of which one is chosen, or many: choice and tabs. kind: {items: selector, state: attribute, many, upDown: the vertical arrows move too}
+const free = item => !isOff(item) && !item.hidden;
+const chosen = (items, state) => items.find(i => is(i, state));
+/** One tab stop per group: the chosen item, or the first that can take the focus. */
+function rove(items, on) {
+  const stop = on && free(on) ? on : items.find(free);
+  for (const item of items) set(item, 'tabindex', item === stop ? 0 : -1);
+}
+const valueOf = item => item.getAttribute('value') ?? item.dataset.value ?? (item.id || item.textContent.trim());
+function pick(group, item, root, { items, state, many = false }) {
+  if (isOff(item) || (!many && is(item, state))) return;
+  const value = valueOf(item), on = !many || !is(item, state), focused = item === root.activeElement, id = group.id, go = send(group, { value, on, item });
+  if (redrawn(group, item, id, root, focused, now => all(now, items).find(i => valueOf(i) === value)) || !go) return;
+  if (many) set(item, state, on);
+  else for (const other of all(group, items)) set(other, state, other === item);
+  sync(group);
+}
+function arrows(e, group, root, kind) {
+  const item = e.target.closest?.(kind.items);
+  if (!item || e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+  const list = all(group, kind.items).filter(free), at = list.indexOf(item), next = getComputedStyle(group).direction === 'rtl' ? -1 : 1;
+  const to = { ArrowRight: at + next, ArrowLeft: at - next, Home: 0, End: list.length - 1, ...kind.upDown && { ArrowDown: at + 1, ArrowUp: at - 1 } }[e.key];
+  if (to === undefined || !list.length) return;
+  e.preventDefault();
+  const goal = list[(to + list.length) % list.length];
+  goal.focus();
+  if (!kind.many) pick(group, goal, root, kind);
+}
+
+const look = (el, root) => { if (!isControlled(el)) PARTS.get(el.dataset.part)?.sync?.(el, root); };
+/** Bring `el`, and every part in it, in line with its markup. An app calls it after it sets the value of a range in code. */
+function sync(el) {
+  const root = el.getRootNode();
+  for (const one of within(el, EACH)) look(one, root);
+  for (const part of PARTS.values()) part.opens?.(el, root);
+}
+
+/** Put the listeners on a root: the document or a shadow root. Gives back stop(). A second mount on the same root throws, also from another copy of this file. */
+function mount(root = document) {
+  const roots = globalThis[KEY] ??= new Set();
+  if (roots.has(root)) throw new Error('toolkit parts: this root is mounted already (are two copies of the library in the page?)');
+  roots.add(root);
+  const off = new AbortController();
+  for (const part of PARTS.values()) for (const [type, handler] of Object.entries(part.on ?? {})) {
+    // these do not bubble: they are heard on the way down
+    root.addEventListener(type, e => handler(e, root), { signal: off.signal, capture: ['close', 'cancel', 'invalid'].includes(type) });
+  }
+  sync(root);
+  // markup that comes later, and state that the app writes
+  const seen = new MutationObserver(records => {
+    // `added` is new with all that is in it. Of `changed`, the parts round a change, only the part itself is looked at: an app may write a word for each step of a drag
+    const added = new Set(), changed = new Set();
+    const round = el => { for (let up = el?.closest(EACH); up; up = up.parentElement?.closest(EACH)) changed.add(up); };
+    // an output outside the part: its words are of the part that has its `for`
+    const spoken = out => { if (out) round(root.getElementById(out.getAttribute('for'))); };
+    for (const r of records) {
+      const at = /** @type {any} */ (r.target.nodeType === 1 ? r.target : r.target.parentElement);
+      round(at);
+      spoken(at?.closest('output[for]'));
+      for (const node of r.addedNodes) if (node.nodeType === 1) { added.add(node); within(node, 'output[for]').forEach(spoken); }
+    }
+    // sync goes down: what is in an added element is done with it
+    const inAdded = el => { for (let up = el; up; up = up.parentElement) if (added.has(up)) return true; return false; };
+    for (const el of added) if (el.isConnected && !inAdded(el.parentElement)) sync(el);
+    for (const el of changed) if (el.isConnected && !inAdded(el)) look(el, root);
+  });
+  seen.observe(root, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: STATE });
+  return () => { off.abort(); seen.disconnect(); roots.delete(root); };
+}
+{ // lib/choice.js
+// Choice: native buttons, one of many (radios) or many (data-many: pressed buttons).
+// One of many has one tab stop, and an arrow key selects. With many, each item is a tab stop, and an arrow key only moves.
+
+const ITEMS = '[data-el="item"]';
+const kind = el => { const many = el.hasAttribute('data-many'); return { items: ITEMS, state: many ? 'aria-pressed' : 'aria-checked', many, upDown: true }; };
+
+define('choice', {
+  sync(el) {
+    const { state, many } = kind(el), items = all(el, ITEMS);
+    give(el, 'role', many ? 'group' : 'radiogroup');
+    for (const item of items) { if (!many) give(item, 'role', 'radio'); give(item, state, false); }
+    if (!many) rove(items, chosen(items, state));
+  },
+  on: {
+    click(e, root) { const el = partOf(e, 'choice'), item = el && e.target.closest(ITEMS); if (item) pick(el, item, root, kind(el)); },
+    keydown(e, root) { const el = partOf(e, 'choice'); if (el) arrows(e, el, root, kind(el)); },
+  },
+});
+}
+{ // lib/sheet.js
+// Sheet: a native modal dialog. The library opens it, names it, keeps the focus inside and gives it back.
+// Escape and a tap on the scrim take one path: requestClose(), so `cancel` comes first and the app can refuse.
+
+const LIGHT = 'closedBy' in (globalThis.HTMLDialogElement?.prototype ?? {});
+const FOCUS = 'a[href], button, input, select, textarea, summary, iframe, audio[controls], video[controls], [contenteditable], [tabindex]';
+// what the Tab key can reach: of the radios of one name, the browser stops at the checked one only
+const stopsIn = sheet => {
+  const list = all(sheet, FOCUS).filter(x => x.tabIndex >= 0 && !x.matches(':disabled') && !x.closest('[inert]') && x.checkVisibility({ visibilityProperty: true }));
+  return list.filter(x => x.type !== 'radio' || x.checked || !list.some(y => y.type === 'radio' && y.checked && y.name === x.name && y.form === x.form));
+};
+const onScrim = e => {
+  if (!e.target.matches?.('[data-part="sheet"]:modal')) return false;
+  const r = e.target.getBoundingClientRect();
+  return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+};
+const ask = sheet => { if (isControlled(sheet)) send(sheet, { open: false }); else if (sheet.requestClose) sheet.requestClose(); else sheet.close(); };
+let down = false;
+// iOS sends a click only to an element that listens for one, or to a control; the document does not count. The one on the root does the work.
+const listens = () => {};
+
+define('sheet', {
+  sync(el, root) {
+    if (LIGHT) give(el, 'closedby', 'any');
+    const head = named(el, 'heading'), known = (el.getAttribute('aria-labelledby') ?? '').split(/\s+/).some(id => id && root.getElementById(id));
+    if (head && !known && !el.hasAttribute('aria-label')) set(el, 'aria-labelledby', idOf(head, root));
+  },
+  opens(el) {
+    for (const opener of within(el, '[data-opens]')) give(opener, 'aria-haspopup', 'dialog');
+    for (const sheet of within(el, '[data-part="sheet"]')) sheet.addEventListener('click', listens);
+  },
+  on: {
+    pointerdown(e) { down = !(LIGHT && e.target.closedBy === 'any') && onScrim(e); },
+    click(e, root) {
+      // a press that began inside and ended on the scrim is not a tap on the scrim
+      if (down && onScrim(e)) return ask(e.target);
+      const opener = e.target.closest?.('[data-opens]'), sheet = opener && root.getElementById(opener.dataset.opens);
+      if (sheet && !sheet.open) { if (isControlled(sheet)) send(sheet, { open: true }); else sheet.showModal(); }
+      // a toast in the sheet has a close button of its own
+      const close = e.target.closest?.('[data-el="close"]'), own = close?.closest('[data-part="sheet"], [data-part="toast"]');
+      if (own?.matches('dialog')) { if (isControlled(own)) ask(own); else own.close(close.value); }
+    },
+    // the app draws `open`: Escape asks it. A second Escape with no tap between is not refused by the browser: then `close` tells the app
+    cancel(e) { if (e.target.dataset?.part === 'sheet' && isControlled(e.target)) { e.preventDefault(); send(e.target, { open: false }); } },
+    keydown(e, root) {
+      const sheet = partOf(e, 'sheet');
+      if (e.key !== 'Tab' || e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || !sheet?.matches(':modal')) return;
+      const stops = stopsIn(sheet), at = root.activeElement;
+      if (stops.length && at !== (e.shiftKey ? stops[0] : stops.at(-1)) && !(e.shiftKey && at === sheet)) return;
+      e.preventDefault();
+      (e.shiftKey ? stops.at(-1) : stops[0])?.focus();
+    },
+    // the browser gives the focus back to the opener; when the app drew the opener again, that one is gone
+    close(e, root) {
+      const sheet = e.target, at = root.activeElement;
+      if (sheet.dataset?.part === 'sheet' && (!at || at === document.body || sheet.contains(at))) root.querySelector(`[data-opens="${CSS.escape(sheet.id)}"]`)?.focus();
+    },
+  },
+});
+}
+return { mount: mount, sync: sync };
+})();
+</script><script>
 /* SHOMEN — Phase 4 script.
    nav overlay + scroll spy with a sliding dot + progress bar, reveal (IntersectionObserver) with
    type-on micro-labels, readout settle and tick flash, parallax fallback when scroll-driven
-   animations are unsupported, inline product sheet (accordion or tabs), "ler mais" toggles,
-   gallery dialog fallback. prefers-reduced-motion turns the motion off; everything still works. */
+   animations are unsupported, inline product sheet (accordion or tabs), "ler mais" toggles.
+   The small pictures and the gallery are shared parts (the script above). prefers-reduced-motion turns the motion off; everything still works. */
 (function () {
   'use strict';
   var root = document.documentElement;
@@ -1137,7 +1352,7 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
       var open = b.getAttribute('aria-expanded') !== 'true';
       b.setAttribute('aria-expanded', String(open));
       target.classList.toggle('is-open', open);
-      if (open) { target.removeAttribute('hidden'); settle(target); } else { window.setTimeout(function () { if (!target.classList.contains('is-open')) { target.setAttribute('hidden', ''); } }, reduce ? 0 : 500); }
+      if (open) { settle(target); }
       if (labels.length === 2 && b.querySelector('span')) { b.querySelector('span').textContent = open ? labels[1] : labels[0]; }
       var row = b.closest('.panel');
       if (row) { row.classList.toggle('is-active', open); }
@@ -1207,28 +1422,28 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
         focusBtn(id);
       }
     });
-    /* thumbnails crossfade the main image */
+    /* the small pictures are a `choice`: a tap or an arrow key picks one, and the main image crossfades to it */
     products.forEach(function (p) {
       var main = p.querySelector('[data-main] img');
       var link = p.querySelector('[data-main-link]');
-      var thumbs = p.querySelectorAll('.thumbs button');
-      thumbs.forEach(function (b) {
-        b.addEventListener('click', function () {
-          if (!main) { return; }
-          thumbs.forEach(function (o) { o.removeAttribute('aria-current'); });
-          b.setAttribute('aria-current', 'true');
-          var fig = main.parentNode;
-          fig.classList.add('is-swapping');
-          window.setTimeout(function () {
-            main.src = b.getAttribute('data-src');
-            main.alt = b.getAttribute('data-alt') || '';
-            main.classList.toggle('pos-top', b.querySelector('img').classList.contains('pos-top'));
-            if (link) { link.href = b.getAttribute('data-full'); }
-            main.addEventListener('load', function done() { fig.classList.remove('is-swapping'); main.removeEventListener('load', done); });
-            window.setTimeout(function () { fig.classList.remove('is-swapping'); }, 600);
-          }, reduce ? 0 : 200);
-        });
-      });
+      var thumbs = p.querySelector('.thumbs');
+      /* only the first six show (.thumbs--short). The others are for the gallery: an arrow key must not reach them */
+      thumbs.querySelectorAll('li:nth-child(n+7) button').forEach(function (b) { b.hidden = true; });
+      function swap(b) {
+        var fig = main.parentNode;
+        fig.classList.add('is-swapping');
+        window.setTimeout(function () {
+          main.src = b.value;
+          main.alt = b.getAttribute('data-alt') || '';
+          main.classList.toggle('pos-top', b.querySelector('img').classList.contains('pos-top'));
+          if (link) { link.href = b.getAttribute('data-full'); }
+          main.addEventListener('load', function done() { fig.classList.remove('is-swapping'); main.removeEventListener('load', done); });
+          window.setTimeout(function () { fig.classList.remove('is-swapping'); }, 600);
+        }, reduce ? 0 : 200);
+      }
+      thumbs.addEventListener('partchange', function (e) { swap(e.detail.item); });
+      /* a tap on the chosen one is no change for the part; here the picture fades and comes again */
+      thumbs.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b && b.getAttribute('aria-checked') === 'true') { swap(b); } });
     });
     /* initial state: deep link #p-kit, else tabs open the first item, accordion stays closed */
     var deep = /^#p-(.+)$/.exec(window.location.hash);
@@ -1241,46 +1456,28 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
   }
   document.querySelectorAll('.sheet').forEach(initSheet);
 
-  /* ---------- gallery dialog: "ver galeria completa" clones the product's full thumbnail set ---------- */
-  var gallery = document.getElementById('galeria');
-  var supportsDialog = typeof HTMLDialogElement === 'function';
-  var lastTrigger = null;
-  function closeGallery() {
-    if (!gallery) { return; }
-    if (supportsDialog && gallery.open) { gallery.close(); } else { gallery.removeAttribute('open'); }
-  }
-  if (gallery) {
-    var grid = gallery.querySelector('.modal__grid');
-    var title = gallery.querySelector('[data-gallery-title]');
-    document.querySelectorAll('[data-gallery]').forEach(function (b) {
-      b.addEventListener('click', function () {
-        var p = b.closest('.product');
-        if (!p || !grid) { return; }
-        grid.innerHTML = '';
-        p.querySelectorAll('.thumbs button').forEach(function (t) {
-          var li = document.createElement('li');
-          var a = document.createElement('a');
-          a.href = t.getAttribute('data-full');
-          a.setAttribute('rel', 'noopener');
-          var f = document.createElement('span'); f.className = 'photo';
-          var im = t.querySelector('img').cloneNode(false);
-          im.alt = t.getAttribute('data-alt') || '';
-          im.loading = 'lazy';
-          f.appendChild(im); a.appendChild(f); li.appendChild(a); grid.appendChild(li);
-        });
-        if (title) { title.textContent = p.querySelector('.product__name').textContent; }
-        lastTrigger = b;
-        if (supportsDialog) { gallery.showModal(); } else { gallery.setAttribute('open', ''); }
-        root.classList.add('modal-open');
-        gallery.scrollTop = 0;
-        var first = gallery.querySelector('[data-close]');
-        if (first) { first.focus({ preventScroll: true }); }
+  /* ---------- gallery: the part `sheet` opens and closes it. Before that, the product's whole set of pictures goes in ---------- */
+  document.querySelectorAll('[data-opens="galeria"]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var p = b.closest('.product'), gallery = document.getElementById('galeria'), grid = gallery.querySelector('.modal__grid');
+      grid.innerHTML = '';
+      p.querySelectorAll('.thumbs button').forEach(function (t) {
+        var li = document.createElement('li');
+        var a = document.createElement('a');
+        a.href = t.getAttribute('data-full');
+        a.setAttribute('rel', 'noopener');
+        var f = document.createElement('span'); f.className = 'photo';
+        var im = t.querySelector('img').cloneNode(false);
+        im.alt = t.getAttribute('data-alt') || '';
+        im.loading = 'lazy';
+        f.appendChild(im); a.appendChild(f); li.appendChild(a); grid.appendChild(li);
       });
+      gallery.querySelector('[data-el="heading"]').textContent = p.querySelector('.product__name').textContent;
     });
-    gallery.querySelectorAll('[data-close]').forEach(function (b) { b.addEventListener('click', closeGallery); });
-    gallery.addEventListener('click', function (e) { if (e.target === gallery) { closeGallery(); } });
-    gallery.addEventListener('close', function () { root.classList.remove('modal-open'); if (lastTrigger) { lastTrigger.focus({ preventScroll: true }); lastTrigger = null; } });
-  }
+  });
+
+  /* ---------- the shared parts listen from here on ---------- */
+  if (window.parts) { window.parts.mount(document); }
 })();
   </script>
 </body>

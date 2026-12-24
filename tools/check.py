@@ -38,6 +38,8 @@ class Refs(HTMLParser):
         if a.get("rel") == "canonical":
             self.canonical = a.get("href", "")
         self.urls += [a[k] for k in URL_ATTRS if k in a]
+        if a.get("value", "").startswith("assets/"):  # a small picture: the value of its button is the large one
+            self.urls.append(a["value"])
         if "srcset" in a:
             self.urls += [part.split()[0] for part in a["srcset"].split(",") if part.split()]
 
@@ -76,6 +78,9 @@ def static():
     domain = (ROOT / "CNAME").read_text(encoding="utf-8").strip()
     if urllib.parse.urlsplit(refs.canonical).netloc not in (domain, f"www.{domain}"):
         bad.append(f"CNAME ({domain}) does not match the canonical address of {PAGE} ({refs.canonical})")
+    made = subprocess.run([sys.executable, str(ROOT / "tools/inline-assets.py"), "--check"], capture_output=True, text=True)
+    if made.returncode:
+        bad += (made.stdout + made.stderr).strip().split("\n")
     print(f"static: {len(set(refs.urls))} references of {PAGE}, {len(bad)} failure(s)")
     return bad
 
