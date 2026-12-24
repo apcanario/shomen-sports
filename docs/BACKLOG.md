@@ -80,6 +80,10 @@ Minutes: 5
 
 ## Done
 
+### 12-santiago-is-athlete-03-martim-is-athlete-04 · Santiago is athlete 03, Martim is athlete 04 (S · closed 2026-12-24)
+
+
+
 ### 11-the-results-of-leonor-and-santiago-as-pedro-gave · The results of Leonor and Santiago as Pedro gave them (S · closed 2026-12-24)
 
 

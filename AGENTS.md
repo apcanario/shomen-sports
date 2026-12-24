@@ -28,7 +28,7 @@ Static site, **one file**: `index.html` at the repo root contains all markup, CS
 - **Phase 2** (HUD brand system, multi-page) → `archive/phase-2/`
 - **Phase 3** (single self-contained `index.html`, red + blue only, products as modals) → `archive/phase-3/`
 - **Phase 4** (branch `phase-4-onepager`, merged) → `archive/phase-4/`: truly one page, more compact, more motion. Products open **inline** in an expanding sheet under the tiles, Compromisso folds behind "Ler mais", the two bands became one statement strip, athletes are a roster with the **full palmarés as a grid of readouts** (Pedro's review: no "+ n"), the hero ends in a stats bar (CTAs + three settling numbers), contact lives in the footer band. Ambient HUD shapes drift behind the content and glitch (slice offsets); photos without faces get the same slice glitch. Layout is **Variant A "Directo"** of `docs/explorations/phase-4/` (products before Compromisso, full-bleed hero, accordion sheet, roster, top bar): chosen because it is the shortest path from hero to contact with nothing hidden behind a horizontal gesture. See the README there for the other two variants and the verdicts.
-- **Phase 5** (this, branch `phase-5`): content and polish on top of Phase 4. Santiago Gonçalves is the fourth roster row (blue), André opens with his `#6` WKF Junior +76kg ranking, every single result is `1x` (the `—` fallback for an empty `.val` is gone), event names follow one convention (see below), and the label styles were unified (`--track-label`, 13 px micro everywhere, no 11/12 px text, no `--dim` text). WCAG 2.1 AA checked: white 18.3:1, grey 7.2:1, red 5.4:1, blue 10.4:1 on `--bg`; `--bg` on the key colour (primary button) 5.4:1 / 10.4:1.
+- **Phase 5** (this, branch `phase-5`): content and polish on top of Phase 4. Santiago Gonçalves is the fourth roster row (blue; the third and red since 24 December 2026), André opens with his `#6` WKF Junior +76kg ranking, every single result is `1x` (the `—` fallback for an empty `.val` is gone), event names follow one convention (see below), and the label styles were unified (`--track-label`, 13 px micro everywhere, no 11/12 px text, no `--dim` text). WCAG 2.1 AA checked: white 18.3:1, grey 7.2:1, red 5.4:1, blue 10.4:1 on `--bg`; `--bg` on the key colour (primary button) 5.4:1 / 10.4:1.
 - **Before starting any new phase**, copy everything in the repo (except `.git` and the contents of `archive/`) into a new versioned folder `archive/phase-N/` and commit that snapshot first. Pedro's rule, no exceptions.
 
 ## Compactness targets (Phase 4)
@@ -107,7 +107,7 @@ CNAME, .nojekyll, robots.txt, sitemap.xml, favicon.ico, apple-touch-icon.png
 |---|---|
 | `<body>`, hero, Compromisso, strip, footer band | red |
 | `#produtos` section (tiles, sheet) and the gallery `<dialog>` | blue |
-| Roster rows | Leonor red, André blue, Martim red, Santiago blue (alternate; Guilherme would be red) |
+| Roster rows | Leonor red, André blue, Santiago red, Martim blue (alternate; Guilherme would be red) |
 
 `--dim` fails contrast on `--bg` (2.3:1): graphics only, never text. Key colour covers ≤ 4 % of any viewport (measured); keep it under 10 %.
 
