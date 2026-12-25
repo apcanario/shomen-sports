@@ -22,7 +22,7 @@ from html.parser import HTMLParser
 from playwright.sync_api import Error, sync_playwright
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-PAGE = "index.html"  # the one page of the site; archive/ and docs/explorations/ are frozen records
+PAGE = "index.html"  # the one page of the site; docs/explorations/ is a frozen record
 URL_ATTRS = ("href", "src", "data-src", "data-full", "poster")
 
 

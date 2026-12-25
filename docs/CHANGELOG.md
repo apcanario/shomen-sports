@@ -2,6 +2,18 @@
 
 Newest first. One entry for each session or change: what was done and why.
 
+## 2026-12-25 · archive/ leaves main (row SPORT-4)
+
+Board item 08. Pedro, 25 December 2026: "Take them offline". The way of `docs/plans/sport-1/archive.md`.
+
+- The folder `archive/` (692 files, 234.2 MB) is out of `main`. After the merge its addresses on the site, `/archive/phase-1/` to `/archive/phase-4/`, answer "not found".
+- **Each file is still there**: commit `55c596624c32a49a8d625bce559248855405baf2` of `main`. The test read all 692 back from a fresh clone and says WHOLE. It is now `tools/archive-check.py`.
+- **The live site is the same to the byte**: `index.html`, `assets/`, `lib/`, `sitemap.xml`, `robots.txt`, `CNAME` and every other `.html` file have the git hash that they had. No page, script, sitemap or test points into the folder.
+- `AGENTS.md`: a new phase notes a commit or a tag, and copies nothing. `README.md` and a comment in `tools/check.py` say the same.
+- Items 01 and 05 are closed. 01: Pedro keeps the text of Compromisso ("Yes, keep it"). 05: he approved the list of Santiago word for word on 24 December, with FNK-P in its lines. Item 04 is parked ("Not now"). Item 03 stays open.
+- Ruling: no branch `archive-2026-12-24`, which the plan wanted as a second name for the commit. This row may push to one branch only, and the commit is in the history of `main`. Cost if wrong: one `git push` of that commit to a branch.
+- Ruling: the TODO comments of 01 and 05 stay in `index.html`, because no byte of the page may change here. Item 14 takes them out. Cost if wrong: two lines.
+
 ## 2026-12-25 · the record of the page is new (row SPORT-3)
 
 - `tools/front.py write` from `8105fa5`, which is `main` after pull request 18: 145 states, 94 cases. `meant.txt` is empty. No case is drawn again from the old commit any more; before, ten were.
