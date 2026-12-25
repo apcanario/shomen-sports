@@ -1,6 +1,6 @@
 # A plan for `archive/`
 
-2026-12-24, row SPORT-1. A plan only: nothing is moved and nothing is deleted. Pedro decides. The numbers are of `main` at `0722cd5`.
+2026-12-24, row SPORT-1. **Done on 2026-12-25 (row SPORT-4): Pedro answered "Take them offline".** One difference: no branch `archive-2026-12-24` was made (part 4, steps 1 and 3). The files are at commit `55c596624c32a49a8d625bce559248855405baf2` of `main`, and the test read them from there. The test is now `tools/archive-check.py`. The text below is the plan as it was. The numbers are of `main` at `0722cd5`.
 
 ## 1. What is in it
 

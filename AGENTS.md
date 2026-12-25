@@ -24,12 +24,14 @@ Static site, **one file**: `index.html` at the repo root contains all markup, CS
 
 ## Phases and the archive rule
 
-- **Phase 1** (content + basic dark layout) → `archive/phase-1/`
-- **Phase 2** (HUD brand system, multi-page) → `archive/phase-2/`
-- **Phase 3** (single self-contained `index.html`, red + blue only, products as modals) → `archive/phase-3/`
-- **Phase 4** (branch `phase-4-onepager`, merged) → `archive/phase-4/`: truly one page, more compact, more motion. Products open **inline** in an expanding sheet under the tiles, Compromisso folds behind "Ler mais", the two bands became one statement strip, athletes are a roster with the **full palmarés as a grid of readouts** (Pedro's review: no "+ n"), the hero ends in a stats bar (CTAs + three settling numbers), contact lives in the footer band. Ambient HUD shapes drift behind the content and glitch (slice offsets); photos without faces get the same slice glitch. Layout is **Variant A "Directo"** of `docs/explorations/phase-4/` (products before Compromisso, full-bleed hero, accordion sheet, roster, top bar): chosen because it is the shortest path from hero to contact with nothing hidden behind a horizontal gesture. See the README there for the other two variants and the verdicts.
+The pages of phases 1 to 4 are not in `main` since 25 December 2026, and have no address on the site. The git history keeps each file: commit `55c596624c32a49a8d625bce559248855405baf2`, folder `archive/phase-N/`. To look at one: `git worktree add ../old-phases 55c5966`, then open `archive/phase-2/index.html` there. `python3 tools/archive-check.py 55c5966` reads each file back.
+
+- **Phase 1** (content + basic dark layout)
+- **Phase 2** (HUD brand system, multi-page)
+- **Phase 3** (single self-contained `index.html`, red + blue only, products as modals)
+- **Phase 4** (branch `phase-4-onepager`, merged): truly one page, more compact, more motion. Products open **inline** in an expanding sheet under the tiles, Compromisso folds behind "Ler mais", the two bands became one statement strip, athletes are a roster with the **full palmarés as a grid of readouts** (Pedro's review: no "+ n"), the hero ends in a stats bar (CTAs + three settling numbers), contact lives in the footer band. Ambient HUD shapes drift behind the content and glitch (slice offsets); photos without faces get the same slice glitch. Layout is **Variant A "Directo"** of `docs/explorations/phase-4/` (products before Compromisso, full-bleed hero, accordion sheet, roster, top bar): chosen because it is the shortest path from hero to contact with nothing hidden behind a horizontal gesture. See the README there for the other two variants and the verdicts.
 - **Phase 5** (this, branch `phase-5`): content and polish on top of Phase 4. Santiago Gonçalves is the fourth roster row (blue; the third and red since 24 December 2026), André opens with his `#6` WKF Junior +76kg ranking, every single result is `1x` (the `—` fallback for an empty `.val` is gone), event names follow one convention (see below), and the label styles were unified (`--track-label`, 13 px micro everywhere, no 11/12 px text, no `--dim` text). WCAG 2.1 AA checked: white 18.3:1, grey 7.2:1, red 5.4:1, blue 10.4:1 on `--bg`; `--bg` on the key colour (primary button) 5.4:1 / 10.4:1.
-- **Before starting any new phase**, copy everything in the repo (except `.git` and the contents of `archive/`) into a new versioned folder `archive/phase-N/` and commit that snapshot first. Pedro's rule, no exceptions.
+- **Before starting any new phase**, write here the full commit of `main` that is the last of the old phase, or give it a tag. Never a copy in the repo: GitHub Pages would serve it, and the history has it already.
 
 ## Compactness targets (Phase 4)
 
@@ -65,7 +67,7 @@ assets/img/grain.png       200×200 greyscale noise. Source for inline-assets.py
 assets/img/originals/      Full-resolution photos and logo PNGs (never edit, never mirror)
 assets/img/*-1600.webp, *-800.webp   Generated renditions
 assets/img/SOURCES.md      Where every original came from
-docs/plans/sport-1/        The faults of the page of 2026-12-24, the plan for archive/
+docs/plans/sport-1/        The faults of the page of 2026-12-24, the plan by which archive/ left main
 docs/plans/sport-3/        What the site takes from the toolkit, what it does not, and the change that the toolkit needs for it
 docs/explorations/phase-4/ The three skeleton variants (_build.py + _base.css/_base.js → variant-a/b/c.html) and README with verdicts
 docs/screenshots/phase-4/  Phase 4 review screenshots (390 + 1280, closed and with the sheet / reveals open) + explorations/
@@ -79,10 +81,10 @@ tools/optimise-images.py   WebP renditions
 tools/check.py             The check of the gate: parse, links, the shared parts, clean load, then motion-test.py, parts-test.py and front.py
 tools/front.py, front/     The proof: the page against its record; `plant` puts faults in and looks if each is found
 tools/parts-test.py        The parts tiles and gallery of lib/ on their bare markup (tools/parts/, files of the toolkit at the commit of the lock)
+tools/archive-check.py     Is the old archive/ whole at a commit? Reads each file back
 tools/screenshots.py       Full-page screenshots + overflow/console check (Playwright)
 tools/motion-test.py       Headless behaviour test: reveals, parallax, keyboard open/close, scroll-spy, menu, reduced motion
 backlog/                   The board, one file per item (docs/BACKLOG.md is made from it)
-archive/                   Frozen phases
 CNAME, .nojekyll, robots.txt, sitemap.xml, favicon.ico, apple-touch-icon.png
 ```
 
@@ -180,7 +182,7 @@ Glitch is allowed since Pedro's Phase 4 review, **only** as horizontal slice off
 ## Content rules (short version)
 
 - Product and athlete copy from the old site is verbatim, including quirks (`CONTACTa-NOS`, `pÓDIO`, `FIca`). Flag typos with `<!-- TODO: typo? -->`, never fix silently.
-- Compromisso copy (Phase 3 draft, pending Pedro's review): commitment to high-quality competition equipment and to the next generation of champions. **Do not mention prize money.**
+- Compromisso copy (approved by Pedro on 25 December 2026): commitment to high-quality competition equipment and to the next generation of champions. **Do not mention prize money.**
 - No prices. Purchase path is contact only: `info@shomen-sports.com`, `@shomen_sports`.
 - Never mirror or flip a photo; use `object-position` instead of tighter crops. Check every crop at 390px.
 - Only outbound links: Instagram and `mailto:`. No analytics, no CDN, no external fonts.
@@ -190,9 +192,8 @@ Glitch is allowed since Pedro's Phase 4 review, **only** as horizontal slice off
 
 Each one is an item in `backlog/`, which holds its state. This list holds the detail.
 
-- Compromisso copy is a Phase 3 draft for Pedro's review.
-- Martim Sá's and Santiago Gonçalves's Instagram handles are missing; André Aguiar's handle differs between the old site (`_aguiar05._`) and the rebuild brief (`aguiar05.`); Guilherme Gonçalves's row is not in the page yet (photo + achievements pending; the Phase 3 skeleton is in `archive/phase-3/index.html`).
-- Santiago's national results were supplied without a federation; `FNK-P` was added for consistency with Leonor and André and must be confirmed (`<!-- TODO -->` in the row).
+- Martim Sá's and Santiago Gonçalves's Instagram handles are missing; André Aguiar's handle differs between the old site (`_aguiar05._`) and the rebuild brief (`aguiar05.`); Guilherme Gonçalves's row is not in the page (Pedro, 25 December 2026: not now; the Phase 3 skeleton is `archive/phase-3/index.html` at commit `55c5966`).
+- Two comments in `index.html` are out of date, for Compromisso and for the federation in Santiago's row: both are settled (board items 01 and 05). They go with the next change of the page (item 14).
 
 ## Checks before pushing
 

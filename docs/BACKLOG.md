@@ -3,21 +3,6 @@
 
 ## Waiting
 
-### 01-compromisso-copy · Approve the Compromisso text (S · needs Pedro)
-
-The text is a Phase 3 draft. It says nothing about prize money, and must not.
-
-#### For Pedro
-Device: phone
-App: Claude, a new session on shomen-sports
-Button: Send
-Paste:
-```
-Compromisso text: approved. (Or write the changes.)
-```
-You see: a pull request on GitHub with the change
-Minutes: 5
-
 ### 03-athlete-handles · Athlete Instagram handles (S · needs Pedro)
 
 Two are missing and one differs between two sources. The detail is in AGENTS.md, Open TODOs.
@@ -33,9 +18,11 @@ Handles (athlete row number and handle): ...
 You see: a pull request on GitHub with the change
 Minutes: 5
 
-### 04-pending-athlete-row · Add the pending athlete row (S · needs Pedro)
+### 04-pending-athlete-row · Add the pending athlete row (S · waits for shomen-sports: a word from Pedro that he wants the row, with the photo and the results)
 
 The steps are in AGENTS.md, How to add or edit an athlete.
+
+Pedro, 25 December 2026: "Not now". Parked: nobody asks him again.
 
 #### For Pedro
 Device: phone
@@ -48,35 +35,11 @@ Here are the results for the pending athlete row: ... (attach the photo)
 You see: a pull request on GitHub with the change
 Minutes: 10
 
-### 05-results-federation · Confirm the federation of one results list (S · needs Pedro)
+## Ready
 
-FNK-P was added to match the other rows. The results came with no federation.
+### 14-two-old-todo-comments-leave-index-html · Two old TODO comments leave index.html (S)
 
-#### For Pedro
-Device: phone
-App: Claude, a new session on shomen-sports
-Button: Send
-Paste:
-```
-The national results in that row are FNK-P: yes. (Or name the federation.)
-```
-You see: a pull request on GitHub with the change
-Minutes: 2
 
-### 08-archive-leaves-main · archive/ leaves main and stays whole on a branch (S · needs Pedro)
-
-The plan with its test is docs/plans/sport-1/archive.md. It makes the folder and the deploy smaller, not a clone. Nothing breaks without it.
-
-#### For Pedro
-Device: phone
-App: Claude, a new session on shomen-sports
-Button: Send
-Paste:
-```
-archive/: yes. Do docs/plans/sport-1/archive.md, part 4.
-```
-You see: a pull request on GitHub, and a branch archive-2026-12-24
-Minutes: 5
 
 ## Done
 
@@ -127,6 +90,23 @@ Board item 09, square pictures: A. (Or B, or C.)
 You see: a pull request on GitHub with pictures before and after
 Minutes: 2
 
+### 08-archive-leaves-main · archive/ leaves main and stays whole in the history (S · closed 2026-12-25)
+
+The plan with its test is docs/plans/sport-1/archive.md. It makes the folder and the deploy smaller, not a clone. Nothing breaks without it.
+
+Pedro, 25 December 2026: "Take them offline". The files stay at commit 55c5966 in the history of main; no extra branch was made.
+
+#### For Pedro
+Device: phone
+App: Claude, a new session on shomen-sports
+Button: Send
+Paste:
+```
+archive/: yes. Do docs/plans/sport-1/archive.md, part 4.
+```
+You see: a pull request on GitHub, and a branch archive-2026-12-24
+Minutes: 5
+
 ### 07-small-faults · Nine small faults of the page (S · closed 2026-12-24)
 
 Named by the proof of 2026-12-24, not repaired. The list is docs/plans/sport-1/faults.md.
@@ -157,6 +137,23 @@ Repair faults 1 and 2 of docs/plans/sport-1/faults.md. The bar stays at the top.
 You see: a pull request on GitHub with pictures of the open menu
 Minutes: 2
 
+### 05-results-federation · Confirm the federation of one results list (S · closed 2026-12-25)
+
+FNK-P was added to match the other rows. The results came with no federation.
+
+Closed on 25 December 2026: Pedro approved this list word for word on 24 December, and its lines name FNK-P (docs/CHANGELOG.md). He was not asked about the federation apart from that. The TODO comment in index.html is item 14.
+
+#### For Pedro
+Device: phone
+App: Claude, a new session on shomen-sports
+Button: Send
+Paste:
+```
+The national results in that row are FNK-P: yes. (Or name the federation.)
+```
+You see: a pull request on GitHub with the change
+Minutes: 2
+
 ### 02-product-text-typo · Corta Vento text: Level or Leve (S · closed 2026-12-22)
 
 Old-site copy is kept word for word unless you say so.
@@ -171,3 +168,20 @@ Corta Vento: change "Ultra Level" to "Ultra Leve". (Or: keep it.)
 ```
 You see: a pull request on GitHub with the change
 Minutes: 2
+
+### 01-compromisso-copy · Approve the Compromisso text (S · closed 2026-12-25)
+
+The text is a Phase 3 draft. It says nothing about prize money, and must not.
+
+Pedro, 25 December 2026: "Yes, keep it". The text did not change. Its TODO comment in index.html is item 14.
+
+#### For Pedro
+Device: phone
+App: Claude, a new session on shomen-sports
+Button: Send
+Paste:
+```
+Compromisso text: approved. (Or write the changes.)
+```
+You see: a pull request on GitHub with the change
+Minutes: 5
