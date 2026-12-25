@@ -30,8 +30,13 @@
 
   // ---- what the page asks the browser to scroll. show() is for the test itself ----
   const go = window.scrollTo.bind(window), into = Element.prototype.scrollIntoView;
-  window.scrollTo = (...a) => { say('scroll', typeof a[0] === 'object' ? `to ${Math.round(a[0].top)}, ${a[0].behavior}` : a.join()); go(...a); };
-  Element.prototype.scrollIntoView = function (how) { say('scroll', `${name(this)} into view ${JSON.stringify(how ?? '')}`); into.call(this, how); };
+  // A smooth scroll that the page asks for can begin some frames late on a slow machine. `aim`: where it goes to. calm() waits for it, or the page is read before it moves,
+  // with the pointer still on what goes away from under it
+  let aim = null;
+  const goes = (how, y) => { aim = how?.behavior === 'smooth' ? y : null; };
+  const under = () => aim !== null && Math.abs(scrollY - Math.max(0, Math.min(aim, document.documentElement.scrollHeight - innerHeight))) > 1;
+  window.scrollTo = (...a) => { goes(a[0], a[0]?.top); say('scroll', typeof a[0] === 'object' ? `to ${Math.round(a[0].top)}, ${a[0].behavior}` : a.join()); go(...a); };
+  Element.prototype.scrollIntoView = function (how) { const r = this.getBoundingClientRect(); goes(how, scrollY + r.top + r.height / 2 - innerHeight / 2); say('scroll', `${name(this)} into view ${JSON.stringify(how ?? '')}`); into.call(this, how); };
   // The top bar is where it is: a visitor taps it there.
   const show = el => { const r = el.getBoundingClientRect(); if (el.closest('.nav') && r.top >= 0 && r.bottom <= innerHeight) return; if (r.top < 70 || r.bottom > innerHeight - 10) into.call(el, { block: 'center', behavior: 'instant' }); };
 
@@ -80,8 +85,9 @@
   const waits = () => unheard > 0 || document.fonts.status !== 'loaded' || [...document.images].some(i => !i.complete && (i.loading !== 'lazy' || near(i)));
   const near = i => { const r = i.getBoundingClientRect(); return i.checkVisibility() && r.bottom > 0 && r.top < innerHeight && r.right > 0 && r.left < innerWidth; };
   async function calm() {
-    let at = '', same = 0;
-    for (let i = 0; i < 400 && same < 3; i++) { await new Promise(done => frame(done)); const now = `${scrollX} ${scrollY} ${document.querySelector('dialog')?.scrollTop} ${waits()}`; same = now === at && !waits() ? same + 1 : 0; at = now; }
+    let at = '', same = 0, late = 0; // 60 frames with no move: it does not come, for the visitor or the browser ended it
+    for (let i = 0; i < 400 && same < 3; i++) { await new Promise(done => frame(done)); const now = `${scrollX} ${scrollY} ${document.querySelector('dialog')?.scrollTop} ${waits()}`; late = now === at ? late + 1 : 0; same = now === at && !waits() && (late > 60 || !under()) ? same + 1 : 0; at = now; }
+    aim = null;
     await new Promise(done => real(done, 0)); await turn(); adopt();
   }
   // Calm, and then once more when the page itself did something in it
@@ -134,6 +140,6 @@
     out.focus = a && a !== document.body ? `${name(a)}${a.matches(':focus-visible') ? ' (ring)' : ''}` : 'nothing';
     return out;
   }
-  window.__still = { show, to: y => go({ top: y, behavior: 'instant' }), run, rest, pictures, frames, look, state, name, photo: on => { photo = on; }, log: () => log.splice(0) };
+  window.__still = { show, to: y => { aim = null; go({ top: y, behavior: 'instant' }); }, run, rest, pictures, frames, look, state, name, photo: on => { photo = on; }, log: () => log.splice(0) };
   addEventListener('error', e => say('error', e.message)); addEventListener('unhandledrejection', e => say('error', String(e.reason)));
 })();
