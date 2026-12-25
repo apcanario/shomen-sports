@@ -2,6 +2,12 @@
 
 Newest first. One entry for each session or change: what was done and why.
 
+## 2026-12-25 · the record of the page is new (row SPORT-3)
+
+- `tools/front.py write` from `8105fa5`, which is `main` after pull request 18: 145 states, 94 cases. `meant.txt` is empty. No case is drawn again from the old commit any more; before, ten were.
+- `tools/front/still.js`: the proof waits until a smooth scroll that the page asked for has arrived. On a slow machine the scroll began late, the page was read before it moved, and the photo of the tile under the pointer was told as zoomed: three lines, and the first check of pull request 19 was red. With a scroll that begins 120 ms late, 40 lines of 39 cases differed, and now 3, all in the case "products: fast". The cause of those 3 is not proved: the test makes the calls late, and a browser only the motion.
+- No change to the page.
+
 ## 2026-12-25 · the products and the gallery run on the shared library (row SPORT-3)
 
 - `tiles` and `gallery` come from `apcanario/toolkit` at `82ddcaf`, with `choice` and `sheet` at the same commit. The site's own two parts are deleted. The look, the words and the CSS of the site did not change.
