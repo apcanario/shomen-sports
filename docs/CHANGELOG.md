@@ -2,6 +2,18 @@
 
 Newest first. One entry for each session or change: what was done and why.
 
+## 2026-12-25 · the products and the gallery run on the shared library (row SPORT-3)
+
+- `tiles` and `gallery` come from `apcanario/toolkit` at `82ddcaf`, with `choice` and `sheet` at the same commit. The site's own two parts are deleted. The look, the words and the CSS of the site did not change.
+- **The proof** (`tools/front.py`, old page against new): no difference in 145 states and 94 cases at 360, 390, 768 and 1440 px, keys and focus too. `meant.txt` is empty.
+- **Three things a visitor can meet, each the repair of a fault.** Escape held down in the whole gallery, or in the menu, closes that and not the product behind it too. The focus is not lost when a product takes the place of the one that held it. On a slow line, when the file of a small picture takes longer than 0.6 s, the old picture came back under the new words. Now the place is empty until the new one is there. Pictures and all numbers: `docs/plans/sport-3/README.md`.
+- The page is 2.8 kB heavier (gzip, 1.8 %), because `core.js` of the library grew. No request more, and no difference in time that can be told on a slow line.
+- `tools/front/still.js`: time stands still while a picture that the page changes is on its way. Before, the test gave its file no time, and only a timer of the old part hid that. The old page gives the same words with it.
+- `tools/motion-test.py`: four new checks at each width: a slow line (two), Escape held down, the focus of another product. Three of them are red on the old page. `tools/parts-test.py` runs on the files of the library: the test of the 0.6 s timer is now three (late, there, never comes). `tools/front/plants.py`: five faults have the new text of the parts, one is new.
+- Not taken: `drawer` for the menu, `contents` for the mark in the bar, `disclosure` for "Ler mais". The same README has the reason and the change that the library needs.
+- Ruling: the empty place stays, and no sign of waiting is drawn: that is a new look. Cost if wrong: one line of CSS on `[data-changing]`.
+- Ruling: no copy in `archive/`: no new phase.
+
 ## 2026-12-24 · the record of the page is new, and the hero case waits (row SPORT-3)
 
 - `tools/front.py write` from `3534e09`, which is `main` after pull request 16: the new results and the new order of the athletes. `meant.txt` is empty.

@@ -82,6 +82,8 @@
 :where(html:has([data-part="sheet"]:modal)) { overflow: hidden; }
 /* no-zoom: iOS zooms the page into a text field under 16 px */
 :where(input:not([type="range"], [type="checkbox"], [type="radio"]), textarea, select) { font-size: max(16px, 1em); }
+/* one-clear: the browser's own sign to empty a search stands beside the button of the part */
+[data-part="search"] input::-webkit-search-cancel-button { display: none; }
 /* end of lib/lib.css */
 
 /* ---------- base ---------- */
@@ -946,9 +948,10 @@ var parts = (function () {
 const PARTS = new Map(), KEY = Symbol.for('toolkit.lib.roots');
 const EACH = '[data-part]';
 const STATE = ['aria-checked', 'aria-pressed', 'aria-selected', 'aria-controls', 'disabled', 'hidden', 'min', 'max', 'data-text', 'data-at', 'data-count', 'data-controlled'];
+const drawnOn = new WeakMap(); // part -> where a stroke begins on it: [{ what, side }]
 let ids = 0;
 
-/** A part file calls this one time. sync(el, root): bring one part in line with its markup. on: {event: handler(e, root)}; opens(el, root): more to sync in el. */
+/** A part file calls this one time. sync(el, root): bring one part in line with its markup. strokes(el): a finger draws on it, so it calls noThrow(); this runs with data-controlled too. on: {event: handler(e, root)}; opens(el, root): more to sync in el. */
 function define(name, part) { PARTS.set(name, part); }
 
 const all = (el, selector) => [...el.querySelectorAll(selector)];
@@ -970,6 +973,51 @@ const write = (el, text) => {
   const node = [...el?.childNodes ?? []].find(n => n.nodeType === 3);
   if (node && node.data !== text) node.data = text;
 };
+/** A finger that leaves the glass while it still moves is a throw for the browser, also where nothing scrolls, and the next tap on the page only ends it, with no click.
+ *  So a part that a finger draws on uses that way itself. what: where a stroke begins, the elements with touch-action: none.
+ *  side: only the way to the side counts, for elements with touch-action: pan-y; with pinch-zoom, two fingers stay with the browser.
+ *  A second call, from an app too, adds a place; the same call again adds nothing. Where the app has touch-action: none round the part, all of it counts. */
+function noThrow(part, what, side = false) {
+  const places = drawnOn.get(part) ?? [], heard = places.length;
+  if (!places.some(o => o.what === what && o.side === side)) places.push({ what, side });
+  if (heard) return;
+  drawnOn.set(part, places);
+  const from = new Map(); // finger -> where it came down, and in which places
+  const placesAt = el => places.filter(o => el.closest(o.what)), isMany = e => e.touches.length > 1;
+  const move = e => {
+    const two = isMany(e);
+    // far: it went anywhere; side: to the side, alone; both stay until it lifts. pair: it is to the side now, one of two that may not zoom (shut)
+    // One finger alone may tremble by 5 px in a tap. With a second one the first px counts: when that is let through, the browser asks no more
+    for (const t of e.changedTouches) {
+      const at = from.get(t.identifier), x = t.clientX - at?.x, y = t.clientY - at?.y;
+      if (!at || Math.hypot(x, y) <= (at.many || two ? 0 : 5)) continue;
+      at.far = true;
+      const lead = Math.abs(x) - Math.abs(y);
+      if (two) at.pair = at.shut && (lead > 0 || at.pair && lead > -5); else if (lead > 0) at.side = true;
+    }
+    if (!e.cancelable || e.defaultPrevented) return;
+    const goes = side => [...e.changedTouches].some(t => { const at = from.get(t.identifier) ?? { far: true, side: true }; return side ? two ? at.pair : at.side : at.far; });
+    if ((from.get(e.changedTouches[0].identifier)?.held ?? placesAt(e.target)).some(o => goes(o.side)) || goes(false) && isStuck(e.target.isConnected ? e.target : part)) e.preventDefault();
+  };
+  const second = e => { if (isMany(e)) for (const at of from.values()) at.many = true; }; // anywhere on the page
+  const leave = e => {
+    for (const t of e.changedTouches) from.delete(t.identifier);
+    if (!from.size) part.ownerDocument.removeEventListener('touchstart', second, true);
+    if (e.target === part || e.targetTouches.length) return;
+    hears(e.target, 'removeEventListener');
+  };
+  const hears = (el, how = 'addEventListener') => { el[how]('touchmove', move, { passive: false }); for (const end of ['touchend', 'touchcancel']) el[how](end, leave, { passive: true }); };
+  part.addEventListener('touchstart', e => {
+    const { target } = e, held = placesAt(target), shut = held.some(o => o.side) && isStuck(target, /^(none|pan[^z]*)$/);
+    for (const t of e.changedTouches) from.set(t.identifier, { x: t.clientX, y: t.clientY, held, many: isMany(e), shut });
+    part.ownerDocument.addEventListener('touchstart', second, { capture: true, passive: true });
+    // an app can draw the part anew under a finger, which still belongs to the old element
+    if (target !== part) hears(target);
+  }, { passive: true });
+  hears(part);
+}
+// this element, or one round it, has touch-action: none (or what `no` says)
+const isStuck = (el, no = /none/) => el?.nodeType === 1 && (no.test(getComputedStyle(el).touchAction) || isStuck(el.parentElement ?? el.getRootNode().host, no));
 /** A tap on a button that is on or off. */
 function turn(el, state) {
   if (!el || isOff(el)) return;
@@ -977,8 +1025,7 @@ function turn(el, state) {
   if (send(el, { on })) set(el, state, on);
 }
 
-// A listener of the app can draw the part again: then what it drew is the state, and only the focus went with the old element.
-// Gives back true when that is so. find(part): the element that takes the focus.
+// True when a listener of the app drew the part again: then that is the state, and only the focus went with the old element. find(part): the element that takes it.
 function redrawn(el, item, id, root, focused, find) {
   const now = el.isConnected ? el : id && root.getElementById(id);
   if (now === el && el.contains(item)) return false;
@@ -1018,7 +1065,38 @@ function arrows(e, group, root, kind) {
   if (!kind.many) pick(group, goal, root, kind);
 }
 
-const look = (el, root) => { if (!isControlled(el)) PARTS.get(el.dataset.part)?.sync?.(el, root); };
+// One input with a label, a hint and an error: field and select
+const judge = (el, late) => {
+  const input = el && named(el, 'input'), error = el && named(el, 'error');
+  if (!input || !error) return;
+  const valid = input.validity.valid;
+  // a person who still types is not told of an error; one that is there goes when it is repaired
+  if (valid !== error.hidden && (valid || late) && send(el, { valid })) error.hidden = valid;
+};
+
+/** `name`: the data-part. */
+const entry = name => ({
+  sync(el, root) {
+    const input = named(el, 'input'), label = named(el, 'label'), error = named(el, 'error');
+    if (!input) return;
+    if (label?.localName === 'label' && !label.contains(input)) give(label, 'for', idOf(input, root));
+    const wrong = !!error && !error.hidden && error.textContent.trim() !== '';
+    if (error) give(error, 'role', 'alert');
+    // words that the app tied to the input itself stay
+    const own = [named(el, 'hint'), error].filter(Boolean).map(x => idOf(x, root)), others = (input.getAttribute('aria-describedby') ?? '').split(/\s+/).filter(id => id && !own.includes(id));
+    const ids = [...others, ...own.filter(id => { const x = root.getElementById(id); return x && !x.hidden && x.textContent.trim(); })].join(' ');
+    if (ids) set(input, 'aria-describedby', ids); else input.removeAttribute('aria-describedby');
+    if (error) set(input, 'aria-invalid', wrong);
+  },
+  on: {
+    input(e) { judge(partOf(e, name), false); },
+    change(e) { judge(partOf(e, name), true); },
+    invalid(e) { judge(partOf(e, name), true); },
+    reset({ target }) { setTimeout(() => { for (const el of all(target, `[data-part="${name}"]`)) { const error = named(el, 'error'); if (error && !isControlled(el)) error.hidden = true; } }); },
+  },
+});
+
+const look = (el, root) => { const part = PARTS.get(el.dataset.part); part?.strokes?.(el); if (!isControlled(el)) part?.sync?.(el, root); };
 /** Bring `el`, and every part in it, in line with its markup. An app calls it after it sets the value of a range in code. */
 function sync(el) {
   const root = el.getRootNode();
@@ -1039,7 +1117,7 @@ function mount(root = document) {
   sync(root);
   // markup that comes later, and state that the app writes
   const seen = new MutationObserver(records => {
-    // `added` is new with all that is in it. Of `changed`, the parts round a change, only the part itself is looked at: an app may write a word for each step of a drag
+    // `added`: new, with all that is in it. `changed`: only the part itself is looked at, for an app may write a word for each step of a drag
     const added = new Set(), changed = new Set();
     const round = el => { for (let up = el?.closest(EACH); up; up = up.parentElement?.closest(EACH)) changed.add(up); };
     // an output outside the part: its words are of the part that has its `for`
@@ -1051,7 +1129,7 @@ function mount(root = document) {
       for (const node of r.addedNodes) if (node.nodeType === 1) { added.add(node); within(node, 'output[for]').forEach(spoken); }
     }
     // sync goes down: what is in an added element is done with it
-    const inAdded = el => { for (let up = el; up; up = up.parentElement) if (added.has(up)) return true; return false; };
+    const inAdded = el => !!el && (added.has(el) || inAdded(el.parentElement));
     for (const el of added) if (el.isConnected && !inAdded(el.parentElement)) sync(el);
     for (const el of changed) if (el.isConnected && !inAdded(el)) look(el, root);
   });
@@ -1078,19 +1156,61 @@ define('choice', {
   },
 });
 }
+const { show } = (() => { // lib/gallery.js
+// Gallery: one large picture, and a choice of small ones. A small one that is chosen gives the large one its file, its words and its link.
+// The old picture can go first: the listener sets e.detail.until to a promise, and the new one comes when it ends, well or not.
+
+const last = new WeakMap(); // the picture that a gallery goes to: of two fast taps the second one counts
+
+/** Bring the picture of one item into the large place, also one that is chosen already. */
+function show(el, item) {
+  const detail = { value: item.value, item };
+  if (!named(el, 'picture') || !send(el, detail)) return;
+  last.set(el, detail);
+  set(el, 'data-changing', '');
+  const mine = () => last.get(el) === detail, done = () => { if (mine()) el.removeAttribute('data-changing'); };
+  const come = () => {
+    if (!mine()) return;
+    // the app can have drawn the gallery again meanwhile, or filled it with another thing: then this picture is not in it any more
+    const now = el.contains(item) ? item : all(el, '[data-el="item"]').find(i => i.value === detail.value), picture = named(el, 'picture'), full = named(el, 'full');
+    if (!now || !picture) return done();
+    // until the file is there, or is known not to come: before that a browser still shows the old one, and that under the new words
+    for (const end of ['load', 'error']) picture.addEventListener(end, done, { once: true });
+    picture.src = detail.value;
+    picture.alt = now.dataset.alt ?? now.querySelector('img')?.alt ?? '';
+    if (full) full.href = now.dataset.full ?? detail.value;
+  };
+  Promise.resolve(detail.until).then(come, come);
+}
+
+define('gallery', {
+  on: {
+    // sent by the choice before its change. Another choice in the gallery (a size, a colour) is not this one
+    partchange(e) {
+      const el = partOf(e, 'gallery');
+      if (el && el !== e.target && named(el, 'choice') === e.target && !e.defaultPrevented) show(el, e.detail.item);
+    },
+  },
+});
+return { show };
+})();
 { // lib/sheet.js
 // Sheet: a native modal dialog. The library opens it, names it, keeps the focus inside and gives it back.
 // Escape and a tap on the scrim take one path: requestClose(), so `cancel` comes first and the app can refuse.
 
 const LIGHT = 'closedBy' in (globalThis.HTMLDialogElement?.prototype ?? {});
+// Chrome before 105, Safari before 15.6 and Firefox before 103 know the dialog and not `:modal`: matches() throws
+const MODAL = CSS.supports('selector(:modal)') ? ':modal' : '[open]';
 const FOCUS = 'a[href], button, input, select, textarea, summary, iframe, audio[controls], video[controls], [contenteditable], [tabindex]';
+// Safari before 17.4 has no checkVisibility()
+const seen = x => x.checkVisibility ? x.checkVisibility({ visibilityProperty: true }) : x.getClientRects().length > 0 && getComputedStyle(x).visibility === 'visible';
 // what the Tab key can reach: of the radios of one name, the browser stops at the checked one only
 const stopsIn = sheet => {
-  const list = all(sheet, FOCUS).filter(x => x.tabIndex >= 0 && !x.matches(':disabled') && !x.closest('[inert]') && x.checkVisibility({ visibilityProperty: true }));
+  const list = all(sheet, FOCUS).filter(x => x.tabIndex >= 0 && !x.matches(':disabled') && !x.closest('[inert]') && seen(x));
   return list.filter(x => x.type !== 'radio' || x.checked || !list.some(y => y.type === 'radio' && y.checked && y.name === x.name && y.form === x.form));
 };
 const onScrim = e => {
-  if (!e.target.matches?.('[data-part="sheet"]:modal')) return false;
+  if (!e.target.matches?.(`[data-part="sheet"]${MODAL}`)) return false;
   const r = e.target.getBoundingClientRect();
   return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
 };
@@ -1124,7 +1244,7 @@ define('sheet', {
     cancel(e) { if (e.target.dataset?.part === 'sheet' && isControlled(e.target)) { e.preventDefault(); send(e.target, { open: false }); } },
     keydown(e, root) {
       const sheet = partOf(e, 'sheet');
-      if (e.key !== 'Tab' || e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || !sheet?.matches(':modal')) return;
+      if (e.key !== 'Tab' || e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || !sheet?.matches(MODAL)) return;
       const stops = stopsIn(sheet), at = root.activeElement;
       if (stops.length && at !== (e.shiftKey ? stops[0] : stops.at(-1)) && !(e.shiftKey && at === sheet)) return;
       e.preventDefault();
@@ -1138,78 +1258,49 @@ define('sheet', {
   },
 });
 }
-const { show } = (() => { // docs/plans/sport-1/lib/gallery.js
-// Gallery: one large picture, and a choice of small ones. A small one that is chosen gives the large one its file, its words and its link.
-// The old picture can go first: the listener sets e.detail.until to a promise, and the new one comes when it ends, well or not.
-
-const LATE = 600; // ms. A new picture that has not come by then shows as far as it has: better than an empty place
-const last = new WeakMap(); // the picture that a gallery goes to: of two fast taps the second one counts
-
-/** Bring the picture of one item into the large place, also one that is chosen already. */
-function show(el, item) {
-  const detail = { value: item.value, item }, picture = named(el, 'picture');
-  if (!picture || !send(el, detail)) return;
-  last.set(el, detail);
-  set(el, 'data-changing', '');
-  const mine = () => last.get(el) === detail, come = () => {
-    if (!mine()) return;
-    const full = named(el, 'full'), done = () => { if (mine()) el.removeAttribute('data-changing'); };
-    picture.addEventListener('load', done, { once: true });
-    setTimeout(done, LATE);
-    picture.src = detail.value;
-    picture.alt = item.dataset.alt ?? item.querySelector('img')?.alt ?? '';
-    if (full) full.href = item.dataset.full ?? detail.value;
-  };
-  Promise.resolve(detail.until).then(come, come);
-}
-
-define('gallery', {
-  on: {
-    // sent by the choice before its change. Another choice in the gallery (a size, a colour) is not this one
-    partchange(e) {
-      const el = partOf(e, 'gallery');
-      if (el && el !== e.target && named(el, 'choice') === e.target && !e.defaultPrevented) show(el, e.detail.item);
-    },
-  },
-});
-return { show };
-})();
-{ // docs/plans/sport-1/lib/tiles.js
+{ // lib/tiles.js
 // Tiles: buttons, each opens its panel in one place of the page that all of them share. One is open at a time, or none.
 // The row of tiles stays whole: the panel comes after all of them, and not under its own button as in an accordion.
 
-const TILE = '[data-el="tile"]';
+const PART = '[data-part="tiles"]', TILE = '[data-el="tile"]';
 const isOpen = tile => tile.getAttribute('aria-expanded') === 'true';
 const valueOf = tile => tile.getAttribute('value') || tile.getAttribute('aria-controls');
 const panelOf = (tile, root) => root.getElementById(tile?.getAttribute('aria-controls'));
+// a panel can hold tiles of its own: those are another part
+const own = (el, selector) => all(el, selector).filter(x => x.closest(PART) === el);
+// a popover that the browser closes with Escape
+const MENU = globalThis.CSS?.supports?.('selector(:popover-open)') ? '[popover]:not([popover="manual"]):popover-open' : null;
 
-// A front end can fold the place shut. The last panel stays in it until that has ended, else an empty box folds. `inert`: nobody can use it any more
+// A front end can fold the place shut. The last panel stays in it until that has ended, else an empty box folds. `inert`: nobody can use it any more.
+// Only a motion that runs and comes to an end is a fold: not one that is over and keeps its last picture, one that stands, or one that never ends
 function shut(panel, place) {
-  const folds = panel.hidden || !place ? [] : place.getAnimations();
+  const folds = panel.hidden || !place ? [] : place.getAnimations().filter(a => a.playState === 'running' && a.effect?.getComputedTiming().endTime < Infinity);
   panel.inert = folds.length > 0;
   if (!folds.length) { if (!panel.hidden) panel.hidden = true; return; }
   Promise.allSettled(folds.map(fold => fold.finished)).then(() => panel.inert && !place.hasAttribute('data-open') && shut(panel, place));
 }
 
-// by: 'tile', 'close' or 'key'. A panel that closes gives the focus to its tile
+// by: 'tile', 'close' or 'key'. A panel that closes gives the focus to its tile; one that makes place for another and held the focus gives it to the other tile
 function turn(el, tile, root, by) {
-  const value = valueOf(tile), open = !isOpen(tile), id = el.id, focused = !open || tile === root.activeElement;
+  const value = valueOf(tile), open = !isOpen(tile), id = el.id, at = root.activeElement, held = own(el, TILE).some(t => t !== tile && isOpen(t) && panelOf(t, root)?.contains(at));
   const go = send(el, { value, open, item: tile, by });
-  if (redrawn(el, tile, id, root, focused, now => all(now, TILE).find(t => valueOf(t) === value))) return;
+  if (redrawn(el, tile, id, root, !open || held || tile === at, now => own(now, TILE).find(t => valueOf(t) === value))) return;
   if (go) {
-    for (const other of all(el, TILE)) set(other, 'aria-expanded', open && other === tile);
+    for (const other of own(el, TILE)) set(other, 'aria-expanded', open && other === tile);
     sync(el);
   }
-  if (!open && (go || isControlled(el))) tile.focus();
+  // a tile that is disabled takes no focus: then the first one that can
+  if (open ? go && held : go || isControlled(el)) (tile.disabled ? own(el, TILE).find(t => !t.disabled) : tile)?.focus();
 }
 
 define('tiles', {
   sync(el, root) {
-    const tiles = all(el, TILE), open = tiles.find(isOpen), shown = panelOf(open, root), place = named(el, 'place');
+    // an app that writes a second open tile means the one whose panel is not there yet
+    const tiles = own(el, TILE), opens = tiles.filter(isOpen), open = opens.find(t => panelOf(t, root)?.hidden) ?? opens[0], shown = panelOf(open, root), place = named(el, 'place');
     place?.toggleAttribute('data-open', !!open);
-    for (const tile of tiles) {
-      set(tile, 'aria-expanded', tile === open);
-      const panel = panelOf(tile, root);
+    for (const tile of tiles) set(tile, 'aria-expanded', tile === open);
+    // also a panel whose tile is gone
+    for (const panel of new Set([...tiles.map(t => panelOf(t, root)), ...own(el, '[data-el="panel"]')])) {
       if (!panel) continue;
       if (panel === shown) { panel.inert = false; if (panel.hidden) panel.hidden = false; }
       else if (shown) { panel.inert = false; if (!panel.hidden) panel.hidden = true; }
@@ -1221,14 +1312,17 @@ define('tiles', {
       const el = partOf(e, 'tiles'), tile = el && e.target.closest(TILE);
       if (tile) return isOff(tile) ? undefined : turn(el, tile, root, 'tile');
       // a sheet or a toast in the panel has a close button of its own
-      const close = el && e.target.closest('[data-el="close"]'), open = close && all(el, TILE).find(isOpen);
-      if (open && close.closest('[data-part="sheet"], [data-part="toast"], [data-part="tiles"]') === el) turn(el, open, root, 'close');
+      const close = el && e.target.closest('[data-el="close"]'), open = close && own(el, TILE).find(isOpen);
+      if (open && close.closest(`[data-part="sheet"], [data-part="toast"], ${PART}`) === el) turn(el, open, root, 'close');
     },
-    // Escape closes from anywhere on the page: the panel can be long, and the focus can be on none of it. First the one that has the focus
+    // Escape closes from anywhere on the page: the panel can be long, and the focus can be on none of it. First the one that has the focus, the inner one before the outer one
     keydown(e, root) {
-      if (e.key !== 'Escape' || e.defaultPrevented || root.querySelector('dialog[open]')) return;
-      const parts = all(root, '[data-part="tiles"]').filter(el => all(el, TILE).some(isOpen)), el = parts.find(p => p.contains(root.activeElement)) ?? parts[0];
-      if (el) turn(el, all(el, TILE).find(isOpen), root, 'key');
+      // one press closes one thing: a sheet over the page, also one in a shadow root, a menu of the browser or of the app (it says preventDefault()), and a word that is being written take the key first
+      if (e.key !== 'Escape' || e.repeat || e.defaultPrevented || e.isComposing || root.querySelector('dialog:modal') || (MENU && root.querySelector(MENU)) || e.composedPath().some(n => n.matches?.('dialog:modal'))) return;
+      const parts = all(root, PART).filter(el => own(el, TILE).some(isOpen)), el = parts.findLast(p => p.contains(root.activeElement)) ?? parts[0];
+      if (!el) return;
+      e.preventDefault();
+      turn(el, own(el, TILE).find(isOpen), root, 'key');
     },
   },
 });
