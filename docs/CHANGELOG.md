@@ -2,6 +2,11 @@
 
 Newest first. One entry for each session or change: what was done and why.
 
+## 2026-12-25 · the record of the page is new (row SPORT-3)
+
+- `tools/front.py write` from `8105fa5`, which is `main` after pull request 18: 145 states, 94 cases. `meant.txt` is empty. No case is drawn again from the old commit any more; before, ten were.
+- No change to the page.
+
 ## 2026-12-25 · the products and the gallery run on the shared library (row SPORT-3)
 
 - `tiles` and `gallery` come from `apcanario/toolkit` at `82ddcaf`, with `choice` and `sheet` at the same commit. The site's own two parts are deleted. The look, the words and the CSS of the site did not change.

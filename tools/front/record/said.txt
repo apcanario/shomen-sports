@@ -2952,14 +2952,13 @@
     chosen small picture: 1 -> 2
     focus: #produtos/0/1/0/0 -> #prod-kit/1/0/1/1/0
 - after 900 ms
-    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50%
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50%
     progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.283862, 0, 0, 1, 0, 0)
 - Ver galeria completa
     gallery: - -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), 18 pictures, at 0
     page scrolls: visible -> hidden
     focus: #prod-kit/1/0/1/1/0 -> #galeria/0/0/1
 - after 900 ms
-    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50%
 - Fechar
     gallery: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), 18 pictures, at 0 -> -
     page scrolls: hidden -> visible
@@ -3040,7 +3039,7 @@
     chosen small picture: 1 -> 2
     focus: #produtos/0/1/0/0 -> #prod-kit/1/0/1/1/0
 - after 900 ms
-    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50%
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50%
     progress: matrix(0.248132, 0, 0, 1, 0, 0) -> matrix(0.382006, 0, 0, 1, 0, 0)
 - Ver galeria completa
     gallery: - -> Kit Kumite Aka + Ao (2 Casacos + 1 Calça), 18 pictures, at 0
@@ -3048,7 +3047,6 @@
     menu: shows, no button -> shows, behind the page, no button
     focus: #prod-kit/1/0/1/1/0 -> #galeria/0/0/1
 - after 900 ms
-    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50%
 - Fechar
     gallery: Kit Kumite Aka + Ao (2 Casacos + 1 Calça), 18 pictures, at 0 -> -
     page scrolls: hidden -> visible
@@ -3599,9 +3597,9 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50%
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50%
     progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.283862, 0, 0, 1, 0, 0)
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -3609,7 +3607,7 @@
 - small picture 3
     chosen small picture: 2 -> 3
     focus: #prod-kit/1/0/1/1/0 -> #prod-kit/1/0/1/2/0
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -3622,12 +3620,12 @@
     moves #prod-kit/1/0/1/2/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/2/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50% -> img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50% -> img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 4
     chosen small picture: 3 -> 4
     focus: #prod-kit/1/0/1/2/0 -> #prod-kit/1/0/1/3/0
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/2/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/2/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/2/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -3640,12 +3638,12 @@
     moves #prod-kit/1/0/1/3/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/3/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 0.86, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 1.00, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 5
     chosen small picture: 4 -> 5
     focus: #prod-kit/1/0/1/3/0 -> #prod-kit/1/0/1/4/0
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/3/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/3/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/3/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -3658,12 +3656,12 @@
     moves #prod-kit/1/0/1/4/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/4/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50% -> img_5796-1600.webp "Kimonos Shomen com as letras bordadas a vermelho e a azul, com cintos vermelho e azul" to img_5796.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 1.00, at 50% 50% -> img_5796-1600.webp "Kimonos Shomen com as letras bordadas a vermelho e a azul, com cintos vermelho e azul" to img_5796.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 6
     chosen small picture: 5 -> 6
     focus: #prod-kit/1/0/1/4/0 -> #prod-kit/1/0/1/5/0
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/4/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/4/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/4/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -3676,12 +3674,12 @@
     moves #prod-kit/1/0/1/5/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/5/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5796-1600.webp "Kimonos Shomen com as letras bordadas a vermelho e a azul, com cintos vermelho e azul" to img_5796.jpg, opacity 0.86, at 50% 50% -> img_5570-1600.webp "Atleta a executar um pontapé com o kimono de kumite Shomen" to img_5570.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5796-1600.webp "Kimonos Shomen com as letras bordadas a vermelho e a azul, com cintos vermelho e azul" to img_5796.jpg, opacity 1.00, at 50% 50% -> img_5570-1600.webp "Atleta a executar um pontapé com o kimono de kumite Shomen" to img_5570.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 1
     chosen small picture: 6 -> 1
     focus: #prod-kit/1/0/1/5/0 -> #prod-kit/1/0/1/0/0
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/0/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/0/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/0/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -3694,8 +3692,8 @@
     moves #prod-kit/1/0/1/5/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/5/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: img_5570-1600.webp "Atleta a executar um pontapé com o kimono de kumite Shomen" to img_5570.jpg, opacity 0.86, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5570-1600.webp "Atleta a executar um pontapé com o kimono de kumite Shomen" to img_5570.jpg, opacity 1.00, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - tap cintos
     scroll: to 1525, smooth
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
@@ -3705,7 +3703,7 @@
     product at: -92 -> 288
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> Conjunto 2 Cintos (Aka + Ao)
     tile words: FECHAR → + none + none + none -> ABRIR → + none + none + none
-    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.86, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
     lit panels: #produtos/0/1/0 + #prod-kit -> #produtos/0/1/1 + #prod-cintos
     focus: #prod-kit/1/0/1/0/0 -> #produtos/0/1/1/0
 - after 900 ms
@@ -3733,9 +3731,9 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> 20250913_1801521-1600.webp "Cinto vermelho Shomen com etiqueta bordada" to 20250913_1801521.jpg, opacity 0.86, at 50% 50%
+    picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> 20250913_1801521-1600.webp "Cinto vermelho Shomen com etiqueta bordada" to 20250913_1801521.jpg, opacity 1.00, at 50% 50%
     progress: matrix(0.25, 0, 0, 1, 0, 0) -> matrix(0.312295, 0, 0, 1, 0, 0)
-    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-cintos/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -3743,7 +3741,7 @@
 - small picture 3
     chosen small picture: 2 -> 3
     focus: #prod-cintos/1/0/1/1/0 -> #prod-cintos/1/0/1/2/0
-    moves #prod-cintos/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/1/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/1/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/1/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -3756,12 +3754,12 @@
     moves #prod-cintos/1/0/1/2/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/2/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: 20250913_1801521-1600.webp "Cinto vermelho Shomen com etiqueta bordada" to 20250913_1801521.jpg, opacity 0.86, at 50% 50% -> 20250913_1801181-min-1600.webp "Cinto azul Shomen com etiqueta bordada" to 20250913_1801181-min.jpg, opacity 0.86, at 50% 50%
-    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: 20250913_1801521-1600.webp "Cinto vermelho Shomen com etiqueta bordada" to 20250913_1801521.jpg, opacity 1.00, at 50% 50% -> 20250913_1801181-min-1600.webp "Cinto azul Shomen com etiqueta bordada" to 20250913_1801181-min.jpg, opacity 1.00, at 50% 50%
+    moves #prod-cintos/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 4
     chosen small picture: 3 -> 4
     focus: #prod-cintos/1/0/1/2/0 -> #prod-cintos/1/0/1/3/0
-    moves #prod-cintos/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/2/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/2/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/2/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -3774,12 +3772,12 @@
     moves #prod-cintos/1/0/1/3/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/3/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: 20250913_1801181-min-1600.webp "Cinto azul Shomen com etiqueta bordada" to 20250913_1801181-min.jpg, opacity 0.86, at 50% 50% -> img_5651-1600.webp "Cinto azul Shomen atado sobre o kimono, com a etiqueta visível" to img_5651.jpg, opacity 0.86, at 50% 50%
-    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: 20250913_1801181-min-1600.webp "Cinto azul Shomen com etiqueta bordada" to 20250913_1801181-min.jpg, opacity 1.00, at 50% 50% -> img_5651-1600.webp "Cinto azul Shomen atado sobre o kimono, com a etiqueta visível" to img_5651.jpg, opacity 1.00, at 50% 50%
+    moves #prod-cintos/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 5
     chosen small picture: 4 -> 5
     focus: #prod-cintos/1/0/1/3/0 -> #prod-cintos/1/0/1/4/0
-    moves #prod-cintos/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/3/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/3/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/3/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -3792,12 +3790,12 @@
     moves #prod-cintos/1/0/1/4/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/4/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5651-1600.webp "Cinto azul Shomen atado sobre o kimono, com a etiqueta visível" to img_5651.jpg, opacity 0.86, at 50% 50% -> img_5423-1600.webp "Cinto vermelho atado sobre o kimono Shomen, com a etiqueta Shomen Portugal" to img_5423.jpg, opacity 0.86, at 50% 50%
-    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5651-1600.webp "Cinto azul Shomen atado sobre o kimono, com a etiqueta visível" to img_5651.jpg, opacity 1.00, at 50% 50% -> img_5423-1600.webp "Cinto vermelho atado sobre o kimono Shomen, com a etiqueta Shomen Portugal" to img_5423.jpg, opacity 1.00, at 50% 50%
+    moves #prod-cintos/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 6
     chosen small picture: 5 -> 6
     focus: #prod-cintos/1/0/1/4/0 -> #prod-cintos/1/0/1/5/0
-    moves #prod-cintos/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/4/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/4/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/4/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -3810,12 +3808,12 @@
     moves #prod-cintos/1/0/1/5/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/5/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5423-1600.webp "Cinto vermelho atado sobre o kimono Shomen, com a etiqueta Shomen Portugal" to img_5423.jpg, opacity 0.86, at 50% 50% -> img_5769-1600.webp "Cintos azul e vermelho Shomen com etiquetas bordadas, sobre um kimono" to img_5769.jpg, opacity 0.86, at 50% 50%
-    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5423-1600.webp "Cinto vermelho atado sobre o kimono Shomen, com a etiqueta Shomen Portugal" to img_5423.jpg, opacity 1.00, at 50% 50% -> img_5769-1600.webp "Cintos azul e vermelho Shomen com etiquetas bordadas, sobre um kimono" to img_5769.jpg, opacity 1.00, at 50% 50%
+    moves #prod-cintos/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 1
     chosen small picture: 6 -> 1
     focus: #prod-cintos/1/0/1/5/0 -> #prod-cintos/1/0/1/0/0
-    moves #prod-cintos/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/0/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/0/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/0/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -3828,8 +3826,8 @@
     moves #prod-cintos/1/0/1/5/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/5/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: img_5769-1600.webp "Cintos azul e vermelho Shomen com etiquetas bordadas, sobre um kimono" to img_5769.jpg, opacity 0.86, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 0.86, at 50% 50%
-    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5769-1600.webp "Cintos azul e vermelho Shomen com etiquetas bordadas, sobre um kimono" to img_5769.jpg, opacity 1.00, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
+    moves #prod-cintos/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - tap corta-vento
     scroll: to 1725, smooth
     address: 2 index.html#p-cintos -> 2 index.html#p-corta-vento
@@ -3839,7 +3837,7 @@
     product at: -92 -> 88
     open tiles: Conjunto 2 Cintos (Aka + Ao) -> Corta Vento Colapsável
     tile words: none + FECHAR → + none + none -> none + ABRIR → + none + none
-    picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 0.86, at 50% 50% -> img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10%
+    picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10%
     lit panels: #produtos/0/1/1 + #prod-cintos -> #produtos/0/1/2 + #prod-corta-vento
     focus: #prod-cintos/1/0/1/0/0 -> #produtos/0/1/2/0
 - after 900 ms
@@ -3861,12 +3859,12 @@
     moves #prod-corta-vento/1/0/1/1/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/1/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> img_5363-1600.webp "Pormenor do logótipo Shomen a vermelho no peito do corta-vento" to img_5363.jpg, opacity 0.86, at 50% 50%
-    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> img_5363-1600.webp "Pormenor do logótipo Shomen a vermelho no peito do corta-vento" to img_5363.jpg, opacity 1.00, at 50% 50%
+    moves #prod-corta-vento/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 3
     chosen small picture: 2 -> 3
     focus: #prod-corta-vento/1/0/1/1/0 -> #prod-corta-vento/1/0/1/2/0
-    moves #prod-corta-vento/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/1/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/1/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/1/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -3879,12 +3877,12 @@
     moves #prod-corta-vento/1/0/1/2/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/2/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5363-1600.webp "Pormenor do logótipo Shomen a vermelho no peito do corta-vento" to img_5363.jpg, opacity 0.86, at 50% 50% -> img_5377-1600.webp "Atleta a executar um pontapé com o corta-vento Shomen e luvas vermelhas" to img_5377.jpg, opacity 0.86, at 50% 50%
-    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5363-1600.webp "Pormenor do logótipo Shomen a vermelho no peito do corta-vento" to img_5363.jpg, opacity 1.00, at 50% 50% -> img_5377-1600.webp "Atleta a executar um pontapé com o corta-vento Shomen e luvas vermelhas" to img_5377.jpg, opacity 1.00, at 50% 50%
+    moves #prod-corta-vento/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 4
     chosen small picture: 3 -> 4
     focus: #prod-corta-vento/1/0/1/2/0 -> #prod-corta-vento/1/0/1/3/0
-    moves #prod-corta-vento/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/2/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/2/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/2/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -3897,12 +3895,12 @@
     moves #prod-corta-vento/1/0/1/3/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/3/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5377-1600.webp "Atleta a executar um pontapé com o corta-vento Shomen e luvas vermelhas" to img_5377.jpg, opacity 0.86, at 50% 50% -> img_5349-1600.webp "Pormenor do logótipo e da palavra Shomen a vermelho no corta-vento preto" to img_5349.jpg, opacity 0.86, at 50% 50%
-    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5377-1600.webp "Atleta a executar um pontapé com o corta-vento Shomen e luvas vermelhas" to img_5377.jpg, opacity 1.00, at 50% 50% -> img_5349-1600.webp "Pormenor do logótipo e da palavra Shomen a vermelho no corta-vento preto" to img_5349.jpg, opacity 1.00, at 50% 50%
+    moves #prod-corta-vento/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 5
     chosen small picture: 4 -> 5
     focus: #prod-corta-vento/1/0/1/3/0 -> #prod-corta-vento/1/0/1/4/0
-    moves #prod-corta-vento/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/3/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/3/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/3/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -3915,12 +3913,12 @@
     moves #prod-corta-vento/1/0/1/4/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/4/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5349-1600.webp "Pormenor do logótipo e da palavra Shomen a vermelho no corta-vento preto" to img_5349.jpg, opacity 0.86, at 50% 50% -> img_5386-1600.webp "Atleta em posição de guarda com o corta-vento Shomen e luvas vermelhas" to img_5386.jpg, opacity 0.86, at 50% 50%
-    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5349-1600.webp "Pormenor do logótipo e da palavra Shomen a vermelho no corta-vento preto" to img_5349.jpg, opacity 1.00, at 50% 50% -> img_5386-1600.webp "Atleta em posição de guarda com o corta-vento Shomen e luvas vermelhas" to img_5386.jpg, opacity 1.00, at 50% 50%
+    moves #prod-corta-vento/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 6
     chosen small picture: 5 -> 6
     focus: #prod-corta-vento/1/0/1/4/0 -> #prod-corta-vento/1/0/1/5/0
-    moves #prod-corta-vento/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/4/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/4/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/4/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -3933,12 +3931,12 @@
     moves #prod-corta-vento/1/0/1/5/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/5/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5386-1600.webp "Atleta em posição de guarda com o corta-vento Shomen e luvas vermelhas" to img_5386.jpg, opacity 0.86, at 50% 50% -> img_5389-1600.webp "Pormenor do tecido preto do corta-vento Shomen" to img_5389.jpg, opacity 0.86, at 50% 50%
-    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5386-1600.webp "Atleta em posição de guarda com o corta-vento Shomen e luvas vermelhas" to img_5386.jpg, opacity 1.00, at 50% 50% -> img_5389-1600.webp "Pormenor do tecido preto do corta-vento Shomen" to img_5389.jpg, opacity 1.00, at 50% 50%
+    moves #prod-corta-vento/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 1
     chosen small picture: 6 -> 1
     focus: #prod-corta-vento/1/0/1/5/0 -> #prod-corta-vento/1/0/1/0/0
-    moves #prod-corta-vento/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/0/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/0/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/0/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -3951,8 +3949,8 @@
     moves #prod-corta-vento/1/0/1/5/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/5/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: img_5389-1600.webp "Pormenor do tecido preto do corta-vento Shomen" to img_5389.jpg, opacity 0.86, at 50% 50% -> img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 0.86, at 50% 10%
-    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5389-1600.webp "Pormenor do tecido preto do corta-vento Shomen" to img_5389.jpg, opacity 1.00, at 50% 50% -> img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10%
+    moves #prod-corta-vento/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - tap tshirt
     scroll: to 1725, smooth
     address: 2 index.html#p-corta-vento -> 2 index.html#p-tshirt
@@ -3960,7 +3958,7 @@
     product box: 985 -> 1046
     open tiles: Corta Vento Colapsável -> T-Shirt Técnica Preta
     tile words: none + none + FECHAR → + none -> none + none + ABRIR → + none
-    picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 0.86, at 50% 10% -> img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10%
+    picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10%
     lit panels: #produtos/0/1/2 + #prod-corta-vento -> #produtos/0/1/3 + #prod-tshirt
     focus: #prod-corta-vento/1/0/1/0/0 -> #produtos/0/1/3/0
 - after 900 ms
@@ -3982,12 +3980,12 @@
     moves #prod-tshirt/1/0/1/1/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-tshirt/1/0/1/1/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> img_5300-1600.webp "Atleta de frente com a t-shirt técnica preta Shomen" to img_5300.jpg, opacity 0.86, at 50% 50%
-    moves #prod-tshirt/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> img_5300-1600.webp "Atleta de frente com a t-shirt técnica preta Shomen" to img_5300.jpg, opacity 1.00, at 50% 50%
+    moves #prod-tshirt/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 3
     chosen small picture: 2 -> 3
     focus: #prod-tshirt/1/0/1/1/0 -> #prod-tshirt/1/0/1/2/0
-    moves #prod-tshirt/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-tshirt/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-tshirt/1/0/1/1/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-tshirt/1/0/1/1/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-tshirt/1/0/1/1/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4000,12 +3998,12 @@
     moves #prod-tshirt/1/0/1/2/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-tshirt/1/0/1/2/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5300-1600.webp "Atleta de frente com a t-shirt técnica preta Shomen" to img_5300.jpg, opacity 0.86, at 50% 50% -> img_5321-1600.webp "Atleta de costas com a t-shirt técnica preta Shomen" to img_5321.jpg, opacity 0.86, at 50% 50%
-    moves #prod-tshirt/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5300-1600.webp "Atleta de frente com a t-shirt técnica preta Shomen" to img_5300.jpg, opacity 1.00, at 50% 50% -> img_5321-1600.webp "Atleta de costas com a t-shirt técnica preta Shomen" to img_5321.jpg, opacity 1.00, at 50% 50%
+    moves #prod-tshirt/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 1
     chosen small picture: 3 -> 1
     focus: #prod-tshirt/1/0/1/2/0 -> #prod-tshirt/1/0/1/0/0
-    moves #prod-tshirt/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-tshirt/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-tshirt/1/0/1/0/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-tshirt/1/0/1/0/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-tshirt/1/0/1/0/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4018,8 +4016,8 @@
     moves #prod-tshirt/1/0/1/2/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-tshirt/1/0/1/2/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: img_5321-1600.webp "Atleta de costas com a t-shirt técnica preta Shomen" to img_5321.jpg, opacity 0.86, at 50% 50% -> img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 0.86, at 50% 10%
-    moves #prod-tshirt/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5321-1600.webp "Atleta de costas com a t-shirt técnica preta Shomen" to img_5321.jpg, opacity 1.00, at 50% 50% -> img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10%
+    moves #prod-tshirt/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 
 ## 1440 pictures: each small one
 - ready
@@ -4082,9 +4080,9 @@
     moves body/3/4 fxBurst 500ms linear
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
-    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50%
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50%
     progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.38617, 0, 0, 1, 0, 0)
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -4094,7 +4092,7 @@
 - small picture 3
     chosen small picture: 2 -> 3
     focus: #prod-kit/1/0/1/1/0 -> #prod-kit/1/0/1/2/0
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4107,12 +4105,12 @@
     moves #prod-kit/1/0/1/2/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/2/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50% -> img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50% -> img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 4
     chosen small picture: 3 -> 4
     focus: #prod-kit/1/0/1/2/0 -> #prod-kit/1/0/1/3/0
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/2/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/2/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/2/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4125,12 +4123,12 @@
     moves #prod-kit/1/0/1/3/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/3/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 0.86, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 1.00, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 5
     chosen small picture: 4 -> 5
     focus: #prod-kit/1/0/1/3/0 -> #prod-kit/1/0/1/4/0
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/3/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/3/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/3/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4143,12 +4141,12 @@
     moves #prod-kit/1/0/1/4/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/4/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50% -> img_5796-1600.webp "Kimonos Shomen com as letras bordadas a vermelho e a azul, com cintos vermelho e azul" to img_5796.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 1.00, at 50% 50% -> img_5796-1600.webp "Kimonos Shomen com as letras bordadas a vermelho e a azul, com cintos vermelho e azul" to img_5796.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 6
     chosen small picture: 5 -> 6
     focus: #prod-kit/1/0/1/4/0 -> #prod-kit/1/0/1/5/0
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/4/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/4/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/4/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4161,12 +4159,12 @@
     moves #prod-kit/1/0/1/5/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/5/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5796-1600.webp "Kimonos Shomen com as letras bordadas a vermelho e a azul, com cintos vermelho e azul" to img_5796.jpg, opacity 0.86, at 50% 50% -> img_5570-1600.webp "Atleta a executar um pontapé com o kimono de kumite Shomen" to img_5570.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5796-1600.webp "Kimonos Shomen com as letras bordadas a vermelho e a azul, com cintos vermelho e azul" to img_5796.jpg, opacity 1.00, at 50% 50% -> img_5570-1600.webp "Atleta a executar um pontapé com o kimono de kumite Shomen" to img_5570.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 1
     chosen small picture: 6 -> 1
     focus: #prod-kit/1/0/1/5/0 -> #prod-kit/1/0/1/0/0
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/0/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/0/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/0/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4179,8 +4177,8 @@
     moves #prod-kit/1/0/1/5/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/5/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: img_5570-1600.webp "Atleta a executar um pontapé com o kimono de kumite Shomen" to img_5570.jpg, opacity 0.86, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5570-1600.webp "Atleta a executar um pontapé com o kimono de kumite Shomen" to img_5570.jpg, opacity 1.00, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - tap cintos
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
     page at: 1854 -> 1078
@@ -4189,7 +4187,7 @@
     product at: -73 -> 703
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> Conjunto 2 Cintos (Aka + Ao)
     tile words: FECHAR → + none + none + none -> ABRIR → + none + none + none
-    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.86, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
     lit panels: #produtos/0/1/0 + #prod-kit -> #produtos/0/1/1 + #prod-cintos
     focus: #prod-kit/1/0/1/0/0 -> #produtos/0/1/1/0
 - after 900 ms
@@ -4219,9 +4217,9 @@
     moves body/3/4 fxBurst 500ms linear
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
-    picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> 20250913_1801521-1600.webp "Cinto vermelho Shomen com etiqueta bordada" to 20250913_1801521.jpg, opacity 0.86, at 50% 50%
+    picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> 20250913_1801521-1600.webp "Cinto vermelho Shomen com etiqueta bordada" to 20250913_1801521.jpg, opacity 1.00, at 50% 50%
     progress: matrix(0.231479, 0, 0, 1, 0, 0) -> matrix(0.39811, 0, 0, 1, 0, 0)
-    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-cintos/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -4231,7 +4229,7 @@
 - small picture 3
     chosen small picture: 2 -> 3
     focus: #prod-cintos/1/0/1/1/0 -> #prod-cintos/1/0/1/2/0
-    moves #prod-cintos/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/1/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/1/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/1/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4244,12 +4242,12 @@
     moves #prod-cintos/1/0/1/2/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/2/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: 20250913_1801521-1600.webp "Cinto vermelho Shomen com etiqueta bordada" to 20250913_1801521.jpg, opacity 0.86, at 50% 50% -> 20250913_1801181-min-1600.webp "Cinto azul Shomen com etiqueta bordada" to 20250913_1801181-min.jpg, opacity 0.86, at 50% 50%
-    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: 20250913_1801521-1600.webp "Cinto vermelho Shomen com etiqueta bordada" to 20250913_1801521.jpg, opacity 1.00, at 50% 50% -> 20250913_1801181-min-1600.webp "Cinto azul Shomen com etiqueta bordada" to 20250913_1801181-min.jpg, opacity 1.00, at 50% 50%
+    moves #prod-cintos/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 4
     chosen small picture: 3 -> 4
     focus: #prod-cintos/1/0/1/2/0 -> #prod-cintos/1/0/1/3/0
-    moves #prod-cintos/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/2/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/2/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/2/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4262,12 +4260,12 @@
     moves #prod-cintos/1/0/1/3/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/3/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: 20250913_1801181-min-1600.webp "Cinto azul Shomen com etiqueta bordada" to 20250913_1801181-min.jpg, opacity 0.86, at 50% 50% -> img_5651-1600.webp "Cinto azul Shomen atado sobre o kimono, com a etiqueta visível" to img_5651.jpg, opacity 0.86, at 50% 50%
-    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: 20250913_1801181-min-1600.webp "Cinto azul Shomen com etiqueta bordada" to 20250913_1801181-min.jpg, opacity 1.00, at 50% 50% -> img_5651-1600.webp "Cinto azul Shomen atado sobre o kimono, com a etiqueta visível" to img_5651.jpg, opacity 1.00, at 50% 50%
+    moves #prod-cintos/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 5
     chosen small picture: 4 -> 5
     focus: #prod-cintos/1/0/1/3/0 -> #prod-cintos/1/0/1/4/0
-    moves #prod-cintos/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/3/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/3/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/3/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4280,12 +4278,12 @@
     moves #prod-cintos/1/0/1/4/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/4/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5651-1600.webp "Cinto azul Shomen atado sobre o kimono, com a etiqueta visível" to img_5651.jpg, opacity 0.86, at 50% 50% -> img_5423-1600.webp "Cinto vermelho atado sobre o kimono Shomen, com a etiqueta Shomen Portugal" to img_5423.jpg, opacity 0.86, at 50% 50%
-    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5651-1600.webp "Cinto azul Shomen atado sobre o kimono, com a etiqueta visível" to img_5651.jpg, opacity 1.00, at 50% 50% -> img_5423-1600.webp "Cinto vermelho atado sobre o kimono Shomen, com a etiqueta Shomen Portugal" to img_5423.jpg, opacity 1.00, at 50% 50%
+    moves #prod-cintos/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 6
     chosen small picture: 5 -> 6
     focus: #prod-cintos/1/0/1/4/0 -> #prod-cintos/1/0/1/5/0
-    moves #prod-cintos/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/4/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/4/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/4/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4298,12 +4296,12 @@
     moves #prod-cintos/1/0/1/5/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/5/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5423-1600.webp "Cinto vermelho atado sobre o kimono Shomen, com a etiqueta Shomen Portugal" to img_5423.jpg, opacity 0.86, at 50% 50% -> img_5769-1600.webp "Cintos azul e vermelho Shomen com etiquetas bordadas, sobre um kimono" to img_5769.jpg, opacity 0.86, at 50% 50%
-    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5423-1600.webp "Cinto vermelho atado sobre o kimono Shomen, com a etiqueta Shomen Portugal" to img_5423.jpg, opacity 1.00, at 50% 50% -> img_5769-1600.webp "Cintos azul e vermelho Shomen com etiquetas bordadas, sobre um kimono" to img_5769.jpg, opacity 1.00, at 50% 50%
+    moves #prod-cintos/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 1
     chosen small picture: 6 -> 1
     focus: #prod-cintos/1/0/1/5/0 -> #prod-cintos/1/0/1/0/0
-    moves #prod-cintos/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/0/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/0/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/0/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4316,8 +4314,8 @@
     moves #prod-cintos/1/0/1/5/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-cintos/1/0/1/5/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: img_5769-1600.webp "Cintos azul e vermelho Shomen com etiquetas bordadas, sobre um kimono" to img_5769.jpg, opacity 0.86, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 0.86, at 50% 50%
-    moves #prod-cintos/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5769-1600.webp "Cintos azul e vermelho Shomen com etiquetas bordadas, sobre um kimono" to img_5769.jpg, opacity 1.00, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
+    moves #prod-cintos/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - tap corta-vento
     address: 2 index.html#p-cintos -> 2 index.html#p-corta-vento
     page at: 1854 -> 1078
@@ -4325,7 +4323,7 @@
     product at: -73 -> 703
     open tiles: Conjunto 2 Cintos (Aka + Ao) -> Corta Vento Colapsável
     tile words: none + FECHAR → + none + none -> none + ABRIR → + none + none
-    picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 0.86, at 50% 50% -> img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10%
+    picture: img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50% -> img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10%
     lit panels: #produtos/0/1/1 + #prod-cintos -> #produtos/0/1/2 + #prod-corta-vento
     focus: #prod-cintos/1/0/1/0/0 -> #produtos/0/1/2/0
 - after 900 ms
@@ -4355,9 +4353,9 @@
     moves body/3/4 fxBurst 500ms linear
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
-    picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> img_5363-1600.webp "Pormenor do logótipo Shomen a vermelho no peito do corta-vento" to img_5363.jpg, opacity 0.86, at 50% 50%
+    picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> img_5363-1600.webp "Pormenor do logótipo Shomen a vermelho no peito do corta-vento" to img_5363.jpg, opacity 1.00, at 50% 50%
     progress: matrix(0.231479, 0, 0, 1, 0, 0) -> matrix(0.39811, 0, 0, 1, 0, 0)
-    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-corta-vento/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -4367,7 +4365,7 @@
 - small picture 3
     chosen small picture: 2 -> 3
     focus: #prod-corta-vento/1/0/1/1/0 -> #prod-corta-vento/1/0/1/2/0
-    moves #prod-corta-vento/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/1/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/1/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/1/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4380,12 +4378,12 @@
     moves #prod-corta-vento/1/0/1/2/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/2/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5363-1600.webp "Pormenor do logótipo Shomen a vermelho no peito do corta-vento" to img_5363.jpg, opacity 0.86, at 50% 50% -> img_5377-1600.webp "Atleta a executar um pontapé com o corta-vento Shomen e luvas vermelhas" to img_5377.jpg, opacity 0.86, at 50% 50%
-    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5363-1600.webp "Pormenor do logótipo Shomen a vermelho no peito do corta-vento" to img_5363.jpg, opacity 1.00, at 50% 50% -> img_5377-1600.webp "Atleta a executar um pontapé com o corta-vento Shomen e luvas vermelhas" to img_5377.jpg, opacity 1.00, at 50% 50%
+    moves #prod-corta-vento/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 4
     chosen small picture: 3 -> 4
     focus: #prod-corta-vento/1/0/1/2/0 -> #prod-corta-vento/1/0/1/3/0
-    moves #prod-corta-vento/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/2/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/2/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/2/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4398,12 +4396,12 @@
     moves #prod-corta-vento/1/0/1/3/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/3/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5377-1600.webp "Atleta a executar um pontapé com o corta-vento Shomen e luvas vermelhas" to img_5377.jpg, opacity 0.86, at 50% 50% -> img_5349-1600.webp "Pormenor do logótipo e da palavra Shomen a vermelho no corta-vento preto" to img_5349.jpg, opacity 0.86, at 50% 50%
-    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5377-1600.webp "Atleta a executar um pontapé com o corta-vento Shomen e luvas vermelhas" to img_5377.jpg, opacity 1.00, at 50% 50% -> img_5349-1600.webp "Pormenor do logótipo e da palavra Shomen a vermelho no corta-vento preto" to img_5349.jpg, opacity 1.00, at 50% 50%
+    moves #prod-corta-vento/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 5
     chosen small picture: 4 -> 5
     focus: #prod-corta-vento/1/0/1/3/0 -> #prod-corta-vento/1/0/1/4/0
-    moves #prod-corta-vento/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/3/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/3/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/3/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4416,12 +4414,12 @@
     moves #prod-corta-vento/1/0/1/4/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/4/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5349-1600.webp "Pormenor do logótipo e da palavra Shomen a vermelho no corta-vento preto" to img_5349.jpg, opacity 0.86, at 50% 50% -> img_5386-1600.webp "Atleta em posição de guarda com o corta-vento Shomen e luvas vermelhas" to img_5386.jpg, opacity 0.86, at 50% 50%
-    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5349-1600.webp "Pormenor do logótipo e da palavra Shomen a vermelho no corta-vento preto" to img_5349.jpg, opacity 1.00, at 50% 50% -> img_5386-1600.webp "Atleta em posição de guarda com o corta-vento Shomen e luvas vermelhas" to img_5386.jpg, opacity 1.00, at 50% 50%
+    moves #prod-corta-vento/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 6
     chosen small picture: 5 -> 6
     focus: #prod-corta-vento/1/0/1/4/0 -> #prod-corta-vento/1/0/1/5/0
-    moves #prod-corta-vento/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/4/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/4/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/4/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4434,12 +4432,12 @@
     moves #prod-corta-vento/1/0/1/5/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/5/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5386-1600.webp "Atleta em posição de guarda com o corta-vento Shomen e luvas vermelhas" to img_5386.jpg, opacity 0.86, at 50% 50% -> img_5389-1600.webp "Pormenor do tecido preto do corta-vento Shomen" to img_5389.jpg, opacity 0.86, at 50% 50%
-    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5386-1600.webp "Atleta em posição de guarda com o corta-vento Shomen e luvas vermelhas" to img_5386.jpg, opacity 1.00, at 50% 50% -> img_5389-1600.webp "Pormenor do tecido preto do corta-vento Shomen" to img_5389.jpg, opacity 1.00, at 50% 50%
+    moves #prod-corta-vento/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 1
     chosen small picture: 6 -> 1
     focus: #prod-corta-vento/1/0/1/5/0 -> #prod-corta-vento/1/0/1/0/0
-    moves #prod-corta-vento/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/0/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/0/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/0/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4452,8 +4450,8 @@
     moves #prod-corta-vento/1/0/1/5/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-corta-vento/1/0/1/5/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: img_5389-1600.webp "Pormenor do tecido preto do corta-vento Shomen" to img_5389.jpg, opacity 0.86, at 50% 50% -> img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 0.86, at 50% 10%
-    moves #prod-corta-vento/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5389-1600.webp "Pormenor do tecido preto do corta-vento Shomen" to img_5389.jpg, opacity 1.00, at 50% 50% -> img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10%
+    moves #prod-corta-vento/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - tap tshirt
     address: 2 index.html#p-corta-vento -> 2 index.html#p-tshirt
     page at: 1854 -> 1078
@@ -4461,7 +4459,7 @@
     product at: -73 -> 703
     open tiles: Corta Vento Colapsável -> T-Shirt Técnica Preta
     tile words: none + none + FECHAR → + none -> none + none + ABRIR → + none
-    picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 0.86, at 50% 10% -> img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10%
+    picture: img_5352-1600.webp "Atleta com o corta-vento preto Shomen com capuz, visto de frente" to img_5352.jpg, opacity 1.00, at 50% 10% -> img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10%
     lit panels: #produtos/0/1/2 + #prod-corta-vento -> #produtos/0/1/3 + #prod-tshirt
     focus: #prod-corta-vento/1/0/1/0/0 -> #produtos/0/1/3/0
 - after 900 ms
@@ -4491,9 +4489,9 @@
     moves body/3/4 fxBurst 500ms linear
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
-    picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> img_5300-1600.webp "Atleta de frente com a t-shirt técnica preta Shomen" to img_5300.jpg, opacity 0.86, at 50% 50%
+    picture: img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10% -> img_5300-1600.webp "Atleta de frente com a t-shirt técnica preta Shomen" to img_5300.jpg, opacity 1.00, at 50% 50%
     progress: matrix(0.231479, 0, 0, 1, 0, 0) -> matrix(0.39811, 0, 0, 1, 0, 0)
-    moves #prod-tshirt/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-tshirt/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -4503,7 +4501,7 @@
 - small picture 3
     chosen small picture: 2 -> 3
     focus: #prod-tshirt/1/0/1/1/0 -> #prod-tshirt/1/0/1/2/0
-    moves #prod-tshirt/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-tshirt/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-tshirt/1/0/1/1/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-tshirt/1/0/1/1/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-tshirt/1/0/1/1/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4516,12 +4514,12 @@
     moves #prod-tshirt/1/0/1/2/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-tshirt/1/0/1/2/0 transform 300ms cubic-bezier(0.16, 1, 0.3, 1)
 - after 900 ms
-    picture: img_5300-1600.webp "Atleta de frente com a t-shirt técnica preta Shomen" to img_5300.jpg, opacity 0.86, at 50% 50% -> img_5321-1600.webp "Atleta de costas com a t-shirt técnica preta Shomen" to img_5321.jpg, opacity 0.86, at 50% 50%
-    moves #prod-tshirt/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5300-1600.webp "Atleta de frente com a t-shirt técnica preta Shomen" to img_5300.jpg, opacity 1.00, at 50% 50% -> img_5321-1600.webp "Atleta de costas com a t-shirt técnica preta Shomen" to img_5321.jpg, opacity 1.00, at 50% 50%
+    moves #prod-tshirt/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 1
     chosen small picture: 3 -> 1
     focus: #prod-tshirt/1/0/1/2/0 -> #prod-tshirt/1/0/1/0/0
-    moves #prod-tshirt/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-tshirt/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-tshirt/1/0/1/0/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-tshirt/1/0/1/0/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-tshirt/1/0/1/0/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4534,8 +4532,8 @@
     moves #prod-tshirt/1/0/1/2/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-tshirt/1/0/1/2/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: img_5321-1600.webp "Atleta de costas com a t-shirt técnica preta Shomen" to img_5321.jpg, opacity 0.86, at 50% 50% -> img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 0.86, at 50% 10%
-    moves #prod-tshirt/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5321-1600.webp "Atleta de costas com a t-shirt técnica preta Shomen" to img_5321.jpg, opacity 1.00, at 50% 50% -> img_5312-1600.webp "Atleta com a t-shirt técnica preta Shomen, com o logótipo bordado a vermelho no peito" to img_5312.jpg, opacity 1.00, at 50% 10%
+    moves #prod-tshirt/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 
 ## 360 pictures: the small ones and the gallery, how large
 - ready
@@ -4692,14 +4690,14 @@
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.14, at 50% 50%
     progress: matrix(0.30294, 0, 0, 1, 0, 0) -> matrix(0.283862, 0, 0, 1, 0, 0)
 - 100 ms more
-    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.14, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.02, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 294.63456720902985ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.14, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.03, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - 100 ms more
-    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.02, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.87, at 50% 50%
+    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.03, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.87, at 50% 50%
 - 100 ms more
-    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.87, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.98, at 50% 50%
+    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.87, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.99, at 50% 50%
 - 100 ms more
-    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.98, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50%
+    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.99, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50%
 - 100 ms more
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -4711,11 +4709,11 @@
 - after 100 ms
     picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.14, at 50% 50%
 - 800 ms more
-    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.14, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.14, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - two in the same moment
     chosen small picture: 2 -> 4
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4727,8 +4725,8 @@
     moves #prod-kit/1/0/1/3/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/3/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - the next product
     scroll: to 1525, smooth
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
@@ -4738,7 +4736,7 @@
     product at: -92 -> 288
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> Conjunto 2 Cintos (Aka + Ao)
     tile words: FECHAR → + none + none + none -> ABRIR → + none + none + none
-    picture: img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
+    picture: img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 1.00, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
     chosen small picture: 4 -> 1
     lit panels: #produtos/0/1/0 + #prod-kit -> #produtos/0/1/1 + #prod-cintos
     focus: #prod-kit/1/0/1/1/0 -> #produtos/0/1/1/0
@@ -4838,14 +4836,14 @@
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.14, at 50% 50%
     progress: matrix(0.268359, 0, 0, 1, 0, 0) -> matrix(0.38617, 0, 0, 1, 0, 0)
 - 100 ms more
-    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.14, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.02, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 294.63456720902985ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.14, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.03, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - 100 ms more
-    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.02, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.87, at 50% 50%
+    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.03, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.87, at 50% 50%
 - 100 ms more
-    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.87, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.98, at 50% 50%
+    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.87, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.99, at 50% 50%
 - 100 ms more
-    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.98, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50%
+    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.99, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50%
 - 100 ms more
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
@@ -4859,11 +4857,11 @@
 - after 100 ms
     picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.14, at 50% 50%
 - 800 ms more
-    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.14, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.14, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - two in the same moment
     chosen small picture: 2 -> 4
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -4875,8 +4873,8 @@
     moves #prod-kit/1/0/1/3/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/3/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - the next product
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
     page at: 1854 -> 1078
@@ -4885,7 +4883,7 @@
     product at: -73 -> 703
     open tiles: Kit Kumite Aka + Ao (2 Casacos + 1 Calça) -> Conjunto 2 Cintos (Aka + Ao)
     tile words: FECHAR → + none + none + none -> ABRIR → + none + none + none
-    picture: img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
+    picture: img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 1.00, at 50% 50% -> img_5771-1600.webp "Cintos de kumite azul e vermelho Shomen sobre um kimono branco" to img_5771.jpg, opacity 1.00, at 50% 50%
     chosen small picture: 4 -> 1
     lit panels: #produtos/0/1/0 + #prod-kit -> #produtos/0/1/1 + #prod-cintos
     focus: #prod-kit/1/0/1/1/0 -> #produtos/0/1/1/0
@@ -4980,8 +4978,8 @@
     moves body/3/3 fxBurst 500ms linear
     moves body/3/4 fxBurst 500ms linear
 - after 900 ms
-    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/3 fxGlitch 12000ms after 7000ms linear for ever
@@ -4989,7 +4987,7 @@
 - ArrowRight
     chosen small picture: 2 -> 3
     focus: #prod-kit/1/0/1/1/0 (ring) -> #prod-kit/1/0/1/2/0 (ring)
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -5001,12 +4999,12 @@
     moves #prod-kit/1/0/1/2/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/2/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50% -> img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50% -> img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - ArrowLeft
     chosen small picture: 3 -> 2
     focus: #prod-kit/1/0/1/2/0 (ring) -> #prod-kit/1/0/1/1/0 (ring)
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -5018,12 +5016,12 @@
     moves #prod-kit/1/0/1/2/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/2/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 0.86, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - End
     chosen small picture: 2 -> 6
     focus: #prod-kit/1/0/1/1/0 (ring) -> #prod-kit/1/0/1/5/0 (ring)
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -5035,12 +5033,12 @@
     moves #prod-kit/1/0/1/5/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/5/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50% -> img_5570-1600.webp "Atleta a executar um pontapé com o kimono de kumite Shomen" to img_5570.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50% -> img_5570-1600.webp "Atleta a executar um pontapé com o kimono de kumite Shomen" to img_5570.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - ArrowRight
     chosen small picture: 6 -> 1
     focus: #prod-kit/1/0/1/5/0 (ring) -> #prod-kit/1/0/1/0/0 (ring)
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/0/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/0/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/0/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -5052,11 +5050,10 @@
     moves #prod-kit/1/0/1/5/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/5/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: img_5570-1600.webp "Atleta a executar um pontapé com o kimono de kumite Shomen" to img_5570.jpg, opacity 0.86, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5570-1600.webp "Atleta a executar um pontapé com o kimono de kumite Shomen" to img_5570.jpg, opacity 1.00, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - Home
 - after 900 ms
-    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.86, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
 - Enter on small picture 4
     chosen small picture: 1 -> 4
     focus: #prod-kit/1/0/1/0/0 (ring) -> #prod-kit/1/0/1/3/0 (ring)
@@ -5072,17 +5069,17 @@
     moves #prod-kit/1/0/1/3/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/3/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 1
     chosen small picture: 4 -> 1
     focus: #prod-kit/1/0/1/3/0 (ring) -> #prod-kit/1/0/1/0/0
 - after 900 ms
-    picture: img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.86, at 50% 50%
+    picture: img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 1.00, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
 - Space on small picture 4
     chosen small picture: 1 -> 4
     focus: #prod-kit/1/0/1/0/0 -> #prod-kit/1/0/1/3/0 (ring)
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/0/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/0/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/0/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -5094,13 +5091,13 @@
     moves #prod-kit/1/0/1/3/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/3/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.86, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 1
     chosen small picture: 4 -> 1
     focus: #prod-kit/1/0/1/3/0 (ring) -> #prod-kit/1/0/1/0/0
 - after 900 ms
-    picture: img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.86, at 50% 50%
+    picture: img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 1.00, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
 
 ## 1440 pictures: keys
 - ready
@@ -5147,8 +5144,8 @@
     moves body/3/4 fxBurst 500ms linear
     moves body/3/5 fxBurst 500ms linear
 - after 900 ms
-    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves body/3/0 fxGlitch 11000ms after 2000ms linear for ever
     moves body/3/1 fxGlitch 13000ms after 5000ms linear for ever
     moves body/3/2 fxGlitch 8000ms after 1000ms linear for ever
@@ -5158,7 +5155,7 @@
 - ArrowRight
     chosen small picture: 2 -> 3
     focus: #prod-kit/1/0/1/1/0 (ring) -> #prod-kit/1/0/1/2/0 (ring)
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -5170,12 +5167,12 @@
     moves #prod-kit/1/0/1/2/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/2/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50% -> img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50% -> img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - ArrowLeft
     chosen small picture: 3 -> 2
     focus: #prod-kit/1/0/1/2/0 (ring) -> #prod-kit/1/0/1/1/0 (ring)
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -5187,12 +5184,12 @@
     moves #prod-kit/1/0/1/2/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/2/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 0.86, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 1.00, at 50% 50% -> processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - End
     chosen small picture: 2 -> 6
     focus: #prod-kit/1/0/1/1/0 (ring) -> #prod-kit/1/0/1/5/0 (ring)
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/1/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -5204,12 +5201,12 @@
     moves #prod-kit/1/0/1/5/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/5/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 0.86, at 50% 50% -> img_5570-1600.webp "Atleta a executar um pontapé com o kimono de kumite Shomen" to img_5570.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: processed_dc9eaefadaf14dd7a26b86563fd0d076-1600.webp "Atleta de perfil com o kimono de kumite Shomen, cinto vermelho e luvas vermelhas" to processed_dc9eaefadaf14dd7a26b86563fd0d076.jpeg, opacity 1.00, at 50% 50% -> img_5570-1600.webp "Atleta a executar um pontapé com o kimono de kumite Shomen" to img_5570.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - ArrowRight
     chosen small picture: 6 -> 1
     focus: #prod-kit/1/0/1/5/0 (ring) -> #prod-kit/1/0/1/0/0 (ring)
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/0/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/0/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/0/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -5221,11 +5218,10 @@
     moves #prod-kit/1/0/1/5/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/5/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: img_5570-1600.webp "Atleta a executar um pontapé com o kimono de kumite Shomen" to img_5570.jpg, opacity 0.86, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5570-1600.webp "Atleta a executar um pontapé com o kimono de kumite Shomen" to img_5570.jpg, opacity 1.00, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - Home
 - after 900 ms
-    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.86, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
 - Enter on small picture 4
     chosen small picture: 1 -> 4
     focus: #prod-kit/1/0/1/0/0 (ring) -> #prod-kit/1/0/1/3/0 (ring)
@@ -5241,17 +5237,17 @@
     moves #prod-kit/1/0/1/3/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/3/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 1
     chosen small picture: 4 -> 1
     focus: #prod-kit/1/0/1/3/0 (ring) -> #prod-kit/1/0/1/0/0
 - after 900 ms
-    picture: img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.86, at 50% 50%
+    picture: img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 1.00, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
 - Space on small picture 4
     chosen small picture: 1 -> 4
     focus: #prod-kit/1/0/1/0/0 -> #prod-kit/1/0/1/3/0 (ring)
-    moves #prod-kit/1/0/0/0/0 opacity 257.4447573432396ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/0/0 border-bottom-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/0/0 border-left-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/0/0 border-right-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
@@ -5263,13 +5259,13 @@
     moves #prod-kit/1/0/1/3/0 border-top-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
     moves #prod-kit/1/0/1/3/0 opacity 250ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - after 900 ms
-    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.86, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50%
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
+    picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 1.00, at 50% 50%
+    moves #prod-kit/1/0/0/0/0 opacity 291.3875544511377ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - small picture 1
     chosen small picture: 4 -> 1
     focus: #prod-kit/1/0/1/3/0 (ring) -> #prod-kit/1/0/1/0/0
 - after 900 ms
-    picture: img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 0.86, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 0.86, at 50% 50%
+    picture: img_5550-1600.webp "Atleta em posição de guarda com o kimono de kumite Shomen e luvas vermelhas" to img_5550.jpg, opacity 1.00, at 50% 50% -> img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50%
 
 ## 390 gallery: open, four ways out
 - ready
@@ -8174,7 +8170,6 @@
 - after 900 ms
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 1.00, at 50% 50%
     progress: matrix(0.227239, 0, 0, 1, 0, 0) -> matrix(0.283862, 0, 0, 1, 0, 0)
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - the next product
     scroll: to 1525, auto
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
@@ -8316,7 +8311,6 @@
 - after 900 ms
     picture: img_5415-1600.webp "Casaco de kimono de kumite branco Shomen com cinto vermelho, visto de frente" to img_5415.jpg, opacity 1.00, at 50% 50% -> img_5612-1600.webp "Atleta de costas com o kimono de kumite Shomen e cinto vermelho" to img_5612.jpg, opacity 1.00, at 50% 50%
     progress: matrix(0.224537, 0, 0, 1, 0, 0) -> matrix(0.38617, 0, 0, 1, 0, 0)
-    moves #prod-kit/1/0/0/0/0 opacity 300ms cubic-bezier(0.2, 0.8, 0.2, 1)
 - the next product
     address: 2 index.html#p-kit -> 2 index.html#p-cintos
     page at: 1854 -> 1078
