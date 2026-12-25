@@ -55,6 +55,12 @@
     unobserve(el) { if (this.all.delete(el)) unheard--; super.unobserve(el); }
   };
   addEventListener('load', async () => { await document.fonts.ready; await frames(); await frames(); const all = held; held = null; for (const go of all) go(); });
+  // A picture that the page changes comes on real time, and time stands still until it is there: the line of the test is quick. The page can wait for its `load`.
+  // So what shows before the file is there is not seen here: the slow line of tools/motion-test.py holds that
+  const source = Object.getOwnPropertyDescriptor(HTMLImageElement.prototype, 'src'), coming = new Set();
+  Object.defineProperty(HTMLImageElement.prototype, 'src', { ...source, set(v) { coming.add(this); source.set.call(this, v); } });
+  for (const end of ['load', 'error']) document.addEventListener(end, e => coming.delete(e.target), true);
+  const arrive = async () => { for (let i = 0; i < 400 && coming.size; i++) await new Promise(done => real(done, 5)); coming.clear(); await turn(); };
   const turn = async () => { for (let i = 0; i < 12; i++) await null; };
   async function timers(ms) {
     const end = t + ms;
@@ -67,7 +73,7 @@
   }
   async function run(ms) { // in small steps, so that an effect that begins on the way has its right age
     await turn(); adopt();
-    for (let left = ms; left > 0;) { const step = Math.min(left, 20); await timers(step); move(step); await turn(); adopt(); left -= step; }
+    for (let left = ms; left > 0;) { const step = Math.min(left, 20); await timers(step); if (coming.size) await arrive(); move(step); await turn(); adopt(); left -= step; }
   }
   // What the browser does by itself comes on real time: a smooth scroll, a picture, an observer. Wait for the end of it.
   const frames = () => new Promise(done => frame(() => frame(done)));

@@ -7,7 +7,6 @@ Idempotent: url("...") references that are already data: URIs are left alone, an
 Photos stay as files under assets/img/ (they are content, not chrome).
 
 The parts: lib/ is a copy from apcanario/toolkit (ui/take.py there, with lib/lock.json). Nobody edits them in the page or in lib/.
-docs/plans/sport-1/lib/ has the two parts of this site, tiles and gallery. When the toolkit has them, take them into lib/ and delete OWN here.
 In the page each file is as it is, less its import line and the word `export`, in a block of its own: one script, no request.
 """
 import base64
@@ -20,7 +19,6 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 HTML = ROOT / "index.html"
 LIB = ROOT / "lib"
-OWN = ROOT / "docs/plans/sport-1/lib"  # the parts of this site, in the form of the library, until the toolkit has them
 MIME = {".woff2": "font/woff2", ".png": "image/png", ".svg": "image/svg+xml"}
 SCRIPT = re.compile(r'<script data-made-from="lib">.*?</script>', re.S)
 STYLE = re.compile(r"/\* made from lib/lib\.css \*/.*?/\* end of lib/lib\.css \*/", re.S)
@@ -34,7 +32,7 @@ def parts() -> tuple[str, str]:
     """The script and the style that the page holds."""
     core = read(LIB / "core.js")
     calls, out = ["mount", "sync"], [re.sub(r"^export ", "", core, flags=re.M).rstrip()]
-    for path in [*sorted(p for p in LIB.glob("*.js") if p.name != "core.js"), *sorted(OWN.glob("*.js"))]:
+    for path in sorted(p for p in LIB.glob("*.js") if p.name != "core.js"):
         body, n = re.subn(r"^import \{[^}]*\} from '\./core\.js';\n", "", read(path), flags=re.M)
         if n != 1:
             raise SystemExit(f"{path.name}: one import line of core.js was expected")

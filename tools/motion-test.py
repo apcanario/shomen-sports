@@ -81,12 +81,38 @@ def motion(page, width):
     page.locator("#prod-kit .thumbs button").nth(2).click()
     page.wait_for_timeout(900)
     check(f"{width}: thumbnail swaps the main photo", page.evaluate("document.querySelector('#prod-kit [data-el=picture]').src.includes('img_5612')"))
+    # a slow line: the file of the next picture is held back. Its words are there at once, so the old picture must not stand under them
+    held = []
+    page.route("**/img_*-1600.webp", lambda r: held.append(r))
+    look = "(() => { const i = document.querySelector('#prod-kit [data-el=picture]'); return [i.getAttribute('src') === document.querySelectorAll('#prod-kit .thumbs button')[4].value, +getComputedStyle(i).opacity]; })()"
+    page.locator("#prod-kit .thumbs button").nth(4).click()
+    page.wait_for_timeout(1300)
+    seen = page.evaluate(look)
+    check(f"{width}: slow line: the old picture does not stand under the new words", len(held) == 1 and seen[0] and seen[1] < .01, f"{len(held)} held, opacity {seen[1]:.2f}")
+    for route in held:
+        route.continue_()
+    page.unroute("**/img_*-1600.webp")
+    page.wait_for_timeout(700)
+    check(f"{width}: slow line: the new one shows when it is there", page.evaluate(look) == [True, 1])
     page.locator("#prod-kit [data-opens=galeria]").click()
     page.wait_for_timeout(500)
     check(f"{width}: gallery dialog opens with the full set", page.evaluate("document.getElementById('galeria').open && document.querySelectorAll('#galeria .modal__grid li').length") == 18)
     page.keyboard.press("Escape")
     page.wait_for_timeout(400)
     check(f"{width}: Esc closes the gallery, sheet stays open", page.evaluate("!document.getElementById('galeria').open && document.querySelector('.sheet').hasAttribute('data-open')"))
+    page.locator("#prod-kit [data-opens=galeria]").click()
+    page.wait_for_timeout(500)
+    for _ in range(4):  # a key that is held down says itself again
+        page.keyboard.down("Escape")
+        page.wait_for_timeout(60)
+    page.keyboard.up("Escape")
+    page.wait_for_timeout(400)
+    check(f"{width}: Esc held down closes the gallery and not the product too", page.evaluate("!document.getElementById('galeria').open && document.querySelector('.sheet').hasAttribute('data-open')"))
+    # Safari gives a tapped button no focus: the same is a click from the script
+    page.locator("#prod-kit .thumbs button").first.focus()
+    page.evaluate("document.querySelectorAll('.tile__btn')[1].click()")
+    check(f"{width}: another product: the focus goes to its tile", page.evaluate("document.activeElement === document.querySelectorAll('.tile__btn')[1]"))
+    page.wait_for_timeout(700)
     # ler mais / + n
     page.locator("[data-toggle='compromisso-more']").click()
     page.wait_for_timeout(700)

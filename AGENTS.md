@@ -59,24 +59,26 @@ python tools/inline-assets.py        # the shared parts from lib/ go into the pa
 
 ```
 index.html                 The site. Sections in order: nav, hero, ticker, Produtos (tiles → inline .sheet with the four .product panels), Compromisso (panel, "Ler mais"), statement strip, Atletas (roster), footer band with Contacto, then the gallery <dialog>, then the <script>.
-lib/                       Shared parts of apcanario/toolkit (choice, sheet), by its ui/take.py, with lock.json. Never edited here
+lib/                       Shared parts of apcanario/toolkit (tiles, gallery, choice, sheet), by its ui/take.py, with contract, guide and lock.json. Never edited here
 assets/fonts/              Tomorrow-Light/Regular/Black.woff2, GeistMono-Regular/Bold.woff2 (+ OFL licences). Source for inline-assets.py.
 assets/img/grain.png       200×200 greyscale noise. Source for inline-assets.py.
 assets/img/originals/      Full-resolution photos and logo PNGs (never edit, never mirror)
 assets/img/*-1600.webp, *-800.webp   Generated renditions
 assets/img/SOURCES.md      Where every original came from
-docs/plans/sport-1/        The site's own parts for the toolkit (lib/: tiles, gallery), the faults of the page of today, the plan for archive/
+docs/plans/sport-1/        The faults of the page of 2026-12-24, the plan for archive/
+docs/plans/sport-3/        What the site takes from the toolkit, what it does not, and the change that the toolkit needs for it
 docs/explorations/phase-4/ The three skeleton variants (_build.py + _base.css/_base.js → variant-a/b/c.html) and README with verdicts
 docs/screenshots/phase-4/  Phase 4 review screenshots (390 + 1280, closed and with the sheet / reveals open) + explorations/
 docs/screenshots/phase-5/  Phase 5 screenshots (390 + 1280)
 docs/screenshots/sport-2/  Before and after of each repair of docs/plans/sport-1/faults.md (360, 390, 768, 1440)
+docs/screenshots/sport-3/  A picture on a slow line, old and new (360, 1366 by 657)
 docs/scrape/*.json         Raw JSON of the old Squarespace site
 docs/PR-phase-4.md         PR description (variants, heights, motion inventory, veto list, tone-down candidates)
-tools/inline-assets.py     Puts the shared parts (lib/, docs/plans/sport-1/lib/), fonts + grain into index.html; --check finds a difference
+tools/inline-assets.py     Puts the shared parts (lib/), fonts + grain into index.html; --check finds a difference
 tools/optimise-images.py   WebP renditions
 tools/check.py             The check of the gate: parse, links, the shared parts, clean load, then motion-test.py, parts-test.py and front.py
 tools/front.py, front/     The proof: the page against its record; `plant` puts faults in and looks if each is found
-tools/parts-test.py        The site's own parts on their bare markup
+tools/parts-test.py        The parts tiles and gallery of lib/ on their bare markup (tools/parts/, files of the toolkit at the commit of the lock)
 tools/screenshots.py       Full-page screenshots + overflow/console check (Playwright)
 tools/motion-test.py       Headless behaviour test: reveals, parallax, keyboard open/close, scroll-spy, menu, reduced motion
 backlog/                   The board, one file per item (docs/BACKLOG.md is made from it)

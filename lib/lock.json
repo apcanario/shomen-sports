@@ -1,11 +1,22 @@
 {
   "repo": "apcanario/toolkit",
   "path": "ui/lib",
-  "commit": "9514fb4882034d238cd5efc5fa2263c21acac5d2",
+  "commit": "82ddcaf737d38cee9d65527afa4d184b6a4265d6",
   "files": {
-    "core.js": "ecbb4c6e39e9c24d03fb9c0301e33efbde1eb1ee53f6949f9613ecd7a455a857",
+    "core.js": "1c12c725428ab93a53c3b74248438af50d491bc6b045d359b58e0cd3d20dc380",
     "choice.js": "399dc22518bd14886fa4dc13fd74e593851123b2e70e87166b3b9578141c60b2",
-    "sheet.js": "521f10aa6f73062ba3c4cbc4e14c038f9e75bd3ccb35f453fe5095939bbdaf0c",
-    "lib.css": "6cf5839598c34532f8bf54be0851ece543c8e15e9e1c8d021a90792f3af6c9dc"
+    "gallery.js": "f2b02d2a881e04a5b68533eb8d87f85a673bd00c90a4410853a717fb44c66db6",
+    "sheet.js": "c10fd62e79f329bf9ebafb3cdea2cb5d74cc04c0085514932f83e9aa7eabc3cb",
+    "tiles.js": "a0e222b1a02d51d8320b755d06f7f8c00d275fb5f7ecfe929a4b4ea315bb4fa9",
+    "lib.css": "7e061499d815ecb7e90e81b22bbe712bb3f1f313c97e4c6ae4ed8301fdbd7fd6",
+    "choice.json": "04ec5db287a816b2740b4da295e69ae25f2a9caaa4a83b505ed9398764a1a08d",
+    "choice.guide.json": "289094a8f1fba33b4a0b2ae00f5d6605448266d7b7687be466acf90b18db95ed",
+    "gallery.json": "8131bf1b4b5c2bf55ae35452f0c3a68ce351da721830ff8708a4ea9288c8182e",
+    "gallery.guide.json": "6e8b0624f06a147386051ccbe5a014bdb816d3f9df65fbd49ac31159fbd71161",
+    "sheet.json": "39cad35914b35f221c0f54383a4bf3e497684baab9fc4972e50dfc9304482a2f",
+    "sheet.guide.json": "09cd814208120f78c36e45b38fe29ff89f076663b952cb010b738d669fb3b477",
+    "tiles.json": "7e9ea6c1121092dafc35b241ee05d2c7d2f5e6e7eda2d85d66e5b3d40288ef42",
+    "tiles.guide.json": "34c586cc228e5d6a0aa2524f70a60a126701e3efc271b7ed1576263d0a7fbdc5",
+    "LICENSE": "d786b8002fd654da3150067d14f5178f25361f7df80e4566ab75585f76dd7523"
   }
 }
