@@ -2,6 +2,10 @@
 
 Newest first. One entry for each session or change: what was done and why.
 
+## 2026-12-26 · The shared library is the newest one
+
+`ui/take.py` of `apcanario/toolkit` at `1b80b05`, then `tools/inline-assets.py`. The six changes repair cases that a visitor meets rarely: a control shows its real value after Back, and Escape with an open drawer closes only the drawer. The page looks the same.
+
 ## 2026-12-25 · archive/ leaves main (row SPORT-4)
 
 Board item 08. Pedro, 25 December 2026: "Take them offline". The way of `docs/plans/sport-1/archive.md`.
