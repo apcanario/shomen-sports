@@ -35,11 +35,23 @@ Here are the results for the pending athlete row: ... (attach the photo)
 You see: a pull request on GitHub with the change
 Minutes: 10
 
+### 15-the-privacy-page-in-portuguese · The privacy page in Portuguese (S · needs Pedro)
+
+The site is in Portuguese, the approved words of 27 December 2026 are English. The draft is in the pull request of PV-11, under For Pedro, with a sentence on orders by email.
+
 ## Ready
 
 ### 14-two-old-todo-comments-leave-index-html · Two old TODO comments leave index.html (S)
 
 
+
+### 16-the-www-address-of-the-site-goes-on-to-the-bare · The www address of the site goes on to the bare one (S)
+
+Found in PV-11: https://www.shomen-sports.com answers 301 to https://shomen-sports.com, but the canonical links and the sitemap name the www address. README.md still says that the DNS is not done.
+
+### 17-the-three-old-variants-are-on-the-live-site-with · The three old variants are on the live site without the AI mark (S)
+
+Found in PV-11: GitHub Pages serves docs/explorations/phase-4/variant-a.html, variant-b.html and variant-c.html, a frozen record. No page links to them, and they ask no other server.
 
 ## Done
 

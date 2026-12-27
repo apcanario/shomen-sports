@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacidade | Shomen Sports</title>
+  <meta name="tdm-reservation" content="1">
+  <link rel="canonical" href="https://www.shomen-sports.com/privacy.html">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <style>
+/* The look of index.html: its tokens and its rules for the bar, the headings and the foot. The fonts are its files in assets/fonts/. No script. */
+@font-face { font-family: "Tomorrow"; src: url("assets/fonts/Tomorrow-Light.woff2") format("woff2"); font-weight: 300; font-display: swap; }
+@font-face { font-family: "Tomorrow"; src: url("assets/fonts/Tomorrow-Black.woff2") format("woff2"); font-weight: 900; font-display: swap; }
+@font-face { font-family: "Geist Mono"; src: url("assets/fonts/GeistMono-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+
+:root {
+  --bg: #090A0E;
+  --white: #F5F6F8;
+  --grey: #969CA8;
+  --key: #FF2A50;
+  --line: rgba(245, 246, 248, .12);
+  --font-sans: "Tomorrow", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --fs-h2: clamp(40px, 7vw, 88px);
+  --fs-h3: clamp(24px, 2.6vw, 34px);
+  --fs-micro: 13px;
+  --track-micro: .14em;
+  --max: 1200px;
+  --gutter: clamp(16px, 4vw, 40px);
+  --space: clamp(48px, 6vw, 80px);
+  --space-sm: clamp(24px, 4vw, 48px);
+  --nav-h: 60px;
+}
+
+*, *::before, *::after { box-sizing: border-box; border-radius: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--white); font-family: var(--font-sans); font-weight: 300; font-size: 17px; line-height: 1.5; }
+img { display: block; max-width: 100%; height: auto; }
+address { font-style: normal; }
+p { margin: 0; max-width: 62ch; }
+h1, h2 { margin: 0; font-weight: 900; text-transform: uppercase; }
+h1 { font-size: var(--fs-h2); line-height: 1.04; letter-spacing: -.012em; }
+h2 { font-size: var(--fs-h3); line-height: .96; letter-spacing: -.012em; }
+a { color: var(--white); text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { color: var(--key); }
+:focus-visible { outline: 2px solid var(--key); outline-offset: 3px; }
+.wrap { max-width: var(--max); margin-inline: auto; padding-inline: var(--gutter); }
+.micro { color: var(--grey); font-size: var(--fs-micro); letter-spacing: var(--track-micro); line-height: 1.3; text-transform: uppercase; }
+.micro--white { color: var(--white); }
+.handle { color: var(--grey); font-family: var(--font-mono); font-weight: 400; font-size: 14px; }
+.skip-link { position: absolute; left: var(--gutter); top: -100px; z-index: 100; padding: 12px 16px; background: var(--white); color: var(--bg); font-weight: 900; text-transform: uppercase; letter-spacing: .08em; font-size: 13px; }
+.skip-link:focus { top: 12px; }
+
+.nav { border-bottom: 1px solid var(--line); }
+.nav__inner { display: flex; align-items: center; min-height: var(--nav-h); }
+.nav__logo, .footer__logo { display: inline-flex; align-items: center; min-height: 44px; justify-self: start; }
+.nav__logo img { height: 18px; width: auto; }
+.footer__logo img { height: 16px; width: auto; }
+
+.head { display: grid; gap: 14px; padding-block: var(--space) var(--space-sm); }
+.rule--key { border: 0; margin: 0; height: 2px; width: 48px; background: var(--key); }
+.part { display: grid; gap: 14px; padding-block: var(--space-sm); border-top: 1px solid var(--line); }
+@media (min-width: 900px) { .part { grid-template-columns: 1fr 2fr; gap: var(--space-sm); } }
+
+.footer__meta { display: grid; gap: 14px; align-items: center; padding-block: 20px 24px; border-top: 1px solid var(--line); }
+.footer__meta ul { display: flex; flex-wrap: wrap; gap: 4px 20px; list-style: none; margin: 0; padding: 0; }
+.footer__meta li a { position: relative; display: inline-flex; align-items: center; min-height: 40px; text-decoration: none; white-space: nowrap; }
+.footer__meta li a::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 44px; transform: translateY(-50%); } /* a finger needs 44 px */
+.footer__meta li a:hover { text-decoration: underline; }
+@media (min-width: 720px) { .footer__meta { grid-template-columns: auto 1fr auto auto; } }
+@media (min-width: 720px) and (max-width: 1099.98px) { .footer__meta { grid-template-columns: auto 1fr auto; } .footer__meta address { grid-area: 2 / 2 / auto / -1; } } /* the five links stay on one line */
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="nav__logo" href="./"><img src="assets/img/originals/union.png" width="960" height="216" alt="Shomen Sports, página inicial"></a>
+    </div>
+  </header>
+  <main class="wrap" id="conteudo" lang="en">
+    <div class="head">
+      <h1>Privacy</h1>
+      <hr class="rule--key">
+      <p class="micro"><time datetime="2026-12-27">27 December 2026</time></p>
+    </div>
+    <section class="part" aria-labelledby="collect">
+      <h2 id="collect">What I collect</h2>
+      <p>Nothing. There is no account, and no ads, analytics or tracking. I will never gather your data. I will never use this site, or anything that you do on it, to train AI or large language models. This holds for everything that I publish.</p>
+    </section>
+    <section class="part" aria-labelledby="host">
+      <h2 id="host">What the host sees</h2>
+      <p>The site is on GitHub. Like any host, GitHub gets the address of your connection when you open a page. I don't get it.</p>
+    </section>
+    <section class="part" aria-labelledby="changes">
+      <h2 id="changes">Changes</h2>
+      <p>That promise does not change. If another part of this page changes, the new text comes to this address with a new date.</p>
+    </section>
+    <section class="part" aria-labelledby="copyright">
+      <h2 id="copyright">Copyright</h2>
+      <p>All rights reserved. You may not use my work, or any part of it, to train, test or improve AI or machine learning models, and you may not mine it for text and data. This reserves my rights under Article 4(3) of Directive (EU) 2019/790. Parts that come with their own licence keep it.</p>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div class="footer__meta">
+      <a class="footer__logo" href="./"><img src="assets/img/originals/union.png" width="960" height="216" alt="Shomen Sports, página inicial"></a>
+      <nav aria-label="Rodapé">
+        <ul>
+          <li><a class="micro micro--white" href="./">Início</a></li>
+          <li><a class="micro micro--white" href="./#produtos">Produtos</a></li>
+          <li><a class="micro micro--white" href="./#atletas">Atletas</a></li>
+          <li><a class="micro micro--white" href="./#contacto">Contacto</a></li>
+          <li><a class="micro micro--white" href="privacy.html" aria-current="page">Privacidade</a></li>
+        </ul>
+      </nav>
+      <address>
+        <ul>
+          <li><a class="handle" href="https://instagram.com/shomen_sports" rel="noopener">@shomen_sports</a></li>
+          <li><a class="micro micro--white" href="mailto:info@shomen-sports.com">info@shomen-sports.com</a></li>
+        </ul>
+      </address>
+      <p class="micro">SHOMEN © 2026</p>
+    </div>
+  </footer>
+</body>
+</html>

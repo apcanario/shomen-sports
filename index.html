@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shomen Sports | Equipamento de Karate</title>
   <meta name="description" content="Shomen Sports: equipamento de competição de kumite criado em Portugal, por atletas para atletas. Kimonos, cintos e vestuário técnico, e apoio à próxima geração de campeões do karate português.">
+  <meta name="tdm-reservation" content="1">
   <link rel="canonical" href="https://www.shomen-sports.com/">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -361,6 +362,7 @@ html.js .thumbs--short li:nth-child(n+7) { display: none; }
 .footer__nav a:hover, .footer__links a:hover { text-decoration: underline; }
 .footer__nav a { white-space: nowrap; }
 @media (min-width: 720px) { .footer__meta { grid-template-columns: auto 1fr auto auto; } }
+@media (min-width: 720px) and (max-width: 1099.98px) { .footer__meta { grid-template-columns: auto 1fr auto; } .footer__links { grid-area: 2 / 2 / auto / -1; } } /* the five links stay on one line */
 
 /* a finger needs 44 px: these are drawn lower, and take a tap above and below what is drawn (.link-btn has its ::after already) */
 .handle, .link-btn, .btn--sm, .footer__nav a, .footer__links a { position: relative; overflow: visible; }
@@ -915,6 +917,7 @@ html.js .is-in .readouts li, html.js .more.is-open .readouts li, html.js .is-in 
               <li><a class="micro micro--white" href="#produtos">Produtos</a></li>
               <li><a class="micro micro--white" href="#atletas">Atletas</a></li>
               <li><a class="micro micro--white" href="#contacto">Contacto</a></li>
+              <li><a class="micro micro--white" href="privacy.html">Privacidade</a></li>
             </ul>
           </nav>
           <address class="footer__links">
