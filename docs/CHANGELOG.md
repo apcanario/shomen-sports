@@ -9,10 +9,10 @@ PV-11 · 2026-12-27 · 21:03 to READY UTC · MINUTES min
 Pedro, 27 December 2026: "add the privacy promise to the sites too".
 
 - `privacy.html` is new: the words that he approved, in their order, with the date. It has the bar, the headings and the foot of the site, no script, and its fonts are the files in `assets/fonts/`.
-- The foot of `index.html` leads to it: "Privacidade", the fifth link. From 720 to 1099 px the foot has two rows now, because five links do not fit beside the address. On a phone the page is 44 px longer, on a tablet 74 px shorter.
+- The foot of `index.html` leads to it: "Privacidade", the fifth link. From 768 to 1199 px the foot has two rows now, because five links do not fit beside the address, and from 720 to 767 px it is stacked as on a phone. On a phone the page is 44 px longer, on a tablet 74 px shorter.
 - `<meta name="tdm-reservation" content="1">` stands in the head of both pages, and `sitemap.xml` names the new page.
 - **What the site asks of others**: nothing. GitHub Pages serves it (`server: GitHub.com`; `www` is a name for `apcanario.github.io`). There is no form, account, analytics, cookie, storage or script of others. Instagram and the mail address are links: they do something only after a tap.
-- `tools/check.py` holds the words, the link and the mark, reads the links of both pages, loads both at 390, 1024, 1280 and 1440 px, and is red when one asks another server. Seven planted faults were found.
+- `tools/check.py` holds the words, the link and the mark, reads the links of both pages, loads both at 320, 390, 1024, 1280 and 1440 px, looks if the words and the link are on the screen, and is red when one asks another server. Eight planted faults were found.
 - `tools/front/record/meant.txt`: 1524 lines, sorted by kind and read. They are the new link, the new rows of the foot, and what follows from the height of the page.
 - `tools/front/plants.py`: the plant "a word of the foot is broken" puts the old row of the foot back too. The narrow column in which the word broke, at 720 to 740 px, is gone, so the missing rule alone breaks nothing.
 - Ruling: the words stand in English in a Portuguese site. Item 15 waits for his yes to the Portuguese text. Cost if wrong: one text.

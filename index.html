@@ -361,8 +361,9 @@ html.js .thumbs--short li:nth-child(n+7) { display: none; }
 .footer__nav a, .footer__links a { display: inline-flex; align-items: center; min-height: 40px; text-decoration: none; }
 .footer__nav a:hover, .footer__links a:hover { text-decoration: underline; }
 .footer__nav a { white-space: nowrap; }
-@media (min-width: 720px) { .footer__meta { grid-template-columns: auto 1fr auto auto; } }
-@media (min-width: 720px) and (max-width: 1099.98px) { .footer__meta { grid-template-columns: auto 1fr auto; } .footer__links { grid-area: 2 / 2 / auto / -1; } } /* the five links stay on one line */
+/* the five links stay on one line: two rows, and one row where all of it fits */
+@media (min-width: 768px) { .footer__meta { grid-template-columns: auto 1fr auto; } .footer__links { grid-area: 2 / 2 / auto / -1; } }
+@media (min-width: 1200px) { .footer__meta { grid-template-columns: auto 1fr auto auto; } .footer__links { grid-area: auto; } }
 
 /* a finger needs 44 px: these are drawn lower, and take a tap above and below what is drawn (.link-btn has its ::after already) */
 .handle, .link-btn, .btn--sm, .footer__nav a, .footer__links a { position: relative; overflow: visible; }

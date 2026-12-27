@@ -142,7 +142,7 @@ def loads(base):
     bad = []
     with sync_playwright() as p:
         browser = launch(p)
-        for name, (width, height) in itertools.product(PAGES, ((390, 844), (1024, 768), (1280, 800), (1440, 900))):
+        for name, (width, height) in itertools.product(PAGES, ((320, 568), (390, 844), (1024, 768), (1280, 800), (1440, 900))):
             page = browser.new_page(viewport={"width": width, "height": height}, reduced_motion="reduce")
             found = []
             page.on("pageerror", lambda e: found.append(f"script error: {e}"))
@@ -155,12 +155,18 @@ def loads(base):
             page.wait_for_load_state("networkidle")
             page.wait_for_timeout(300)
             over = page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
+            if name == PRIVACY:
+                seen = " ".join(page.locator("main").inner_text().split()).lower()  # the headings are drawn in capitals
+                if seen != " ".join(PROMISE).lower() or not page.locator("main").is_visible():
+                    found.append("the promise is not all on the screen")
+            if not page.locator(f'footer a[href="{PRIVACY}"]').is_visible():
+                found.append(f"the link to {PRIVACY} is not on the screen")
             if over:
                 found.append(f"horizontal overflow: {over}px")
             bad += [f"{name} at {width}px: {line}" for line in found]
             page.close()
         browser.close()
-    print(f"load: {', '.join(PAGES)} at 390, 1024, 1280 and 1440px, {len(bad)} failure(s)")
+    print(f"load: {', '.join(PAGES)} at 320, 390, 1024, 1280 and 1440px, {len(bad)} failure(s)")
     return bad
 
 

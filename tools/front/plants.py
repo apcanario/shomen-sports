@@ -84,7 +84,7 @@ PLANTS = [
     ("15: a turned phone does not go to the product", swap("if (low || window.innerWidth < 720)", "if (window.innerWidth < 720)"), ["390 products: on a phone that is turned"]),
     ("16: the tile with the focus is out of sight", swap("if (d.by === 'close' || r.bottom < 60 || r.top > window.innerHeight) {", "if (d.by === 'close') {"), ["1440 products: Escape far down in one"]),
     ("17: Tab after a link to a product starts at the top", swap("product.focus({ preventScroll: true });", ""), ["1440 address: comes in at kit, then Tab"]),
-    ("18: a word of the foot is broken", lambda page: swap(".footer__nav a { white-space: nowrap; }", "")(swap(".footer__links { grid-area: 2 / 2 / auto / -1; }", ".footer__meta { grid-template-columns: auto 1fr auto auto; }")(page)), ["390 words: none is broken in the middle"]),
+    ("18: a word of the foot is broken", lambda page: swap(".footer__nav a { white-space: nowrap; }", "")(swap("@media (min-width: 768px) { .footer__meta { grid-template-columns: auto 1fr auto; } .footer__links { grid-area: 2 / 2 / auto / -1; } }", "@media (min-width: 720px) { .footer__meta { grid-template-columns: auto 1fr auto auto; } }")(page)), ["390 words: none is broken in the middle"]),
     ("18: a word of the menu is broken", swap("  .nav__link { font-size: 12vw; }\n", ""), ["390 words: none is broken in the middle"]),
     ("19: the page is wider until all has come in", swap("main { overflow-x: clip; }", ""), ["390 width: before the page has come in"]),
     ("20: the empty space beside a name opens Instagram", swap(".handle, .link-btn { justify-self: start; }", ""), ["1440 touch: the empty space beside a link is no link"]),
