@@ -12,7 +12,7 @@ The process is defined in `apcanario/personal-assistant-vault`, `system/pipeline
 
 # CLAUDE.md — maintenance guide for the Shomen Sports site
 
-Static site, **one file**: `index.html` at the repo root contains all markup, CSS, JS, the shared parts of `lib/`, the fonts (base64) and the grain texture (base64). Only the photos are external (`assets/img/`). Served by GitHub Pages from the `main` branch root. Portuguese (pt-PT) only.
+Static site, **one file** and one short page beside it, `privacy.html`: `index.html` at the repo root contains all markup, CSS, JS, the shared parts of `lib/`, the fonts (base64) and the grain texture (base64). Only the photos are external (`assets/img/`). Served by GitHub Pages from the `main` branch root. Portuguese (pt-PT) only.
 
 ## Branch, board and check
 
@@ -61,6 +61,7 @@ python tools/inline-assets.py        # the shared parts from lib/ go into the pa
 
 ```
 index.html                 The site. Sections in order: nav, hero, ticker, Produtos (tiles → inline .sheet with the four .product panels), Compromisso (panel, "Ler mais"), statement strip, Atletas (roster), footer band with Contacto, then the gallery <dialog>, then the <script>.
+privacy.html               The promise on data and AI. Words approved by Pedro on 27 December 2026: tools/check.py holds them, the link in each foot and the tdm-reservation mark in each head. Its fonts are the files in assets/fonts/, no script
 lib/                       Shared parts of apcanario/toolkit (tiles, gallery, choice, sheet), by its ui/take.py, with contract, guide and lock.json. Never edited here
 assets/fonts/              Tomorrow-Light/Regular/Black.woff2, GeistMono-Regular/Bold.woff2 (+ OFL licences). Source for inline-assets.py.
 assets/img/grain.png       200×200 greyscale noise. Source for inline-assets.py.
@@ -73,6 +74,7 @@ docs/explorations/phase-4/ The three skeleton variants (_build.py + _base.css/_b
 docs/screenshots/phase-4/  Phase 4 review screenshots (390 + 1280, closed and with the sheet / reveals open) + explorations/
 docs/screenshots/phase-5/  Phase 5 screenshots (390 + 1280)
 docs/screenshots/sport-2/  Before and after of each repair of docs/plans/sport-1/faults.md (360, 390, 768, 1440)
+docs/screenshots/pv-11/    The privacy page and the foot (390, 1024, 1440)
 docs/screenshots/sport-3/  A picture on a slow line, old and new (360, 1366 by 657)
 docs/scrape/*.json         Raw JSON of the old Squarespace site
 docs/PR-phase-4.md         PR description (variants, heights, motion inventory, veto list, tone-down candidates)

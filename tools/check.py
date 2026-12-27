@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""The check of the gate: files parse, links of the page resolve, the page loads clean, behaviour holds,
-and the page is what its record says (tools/front.py).
+"""The check of the gate: files parse, links of the pages resolve, the pages load clean and ask no other server, the privacy
+promise stands word for word, behaviour holds, and index.html is what its record says (tools/front.py).
 
     python3 tools/check.py        # starts its own server on a free port and stops it; writes no file
 
@@ -9,6 +9,7 @@ Exit 1 on any failure.
 """
 import functools
 import http.server
+import itertools
 import json
 import os
 import pathlib
@@ -22,7 +23,22 @@ from html.parser import HTMLParser
 from playwright.sync_api import Error, sync_playwright
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-PAGE = "index.html"  # the one page of the site; docs/explorations/ is a frozen record
+PAGE = "index.html"
+PRIVACY = "privacy.html"
+PAGES = (PAGE, PRIVACY)  # the pages of the site; docs/explorations/ is a frozen record
+# Approved by Pedro on 27 December 2026, word for word and in this order. Change it only with his yes
+PROMISE = [
+    "Privacy",
+    "27 December 2026",
+    "What I collect",
+    "Nothing. There is no account, and no ads, analytics or tracking. I will never gather your data. I will never use this site, or anything that you do on it, to train AI or large language models. This holds for everything that I publish.",
+    "What the host sees",
+    "The site is on GitHub. Like any host, GitHub gets the address of your connection when you open a page. I don't get it.",
+    "Changes",
+    "That promise does not change. If another part of this page changes, the new text comes to this address with a new date.",
+    "Copyright",
+    "All rights reserved. You may not use my work, or any part of it, to train, test or improve AI or machine learning models, and you may not mine it for text and data. This reserves my rights under Article 4(3) of Directive (EU) 2019/790. Parts that come with their own licence keep it.",
+]
 URL_ATTRS = ("href", "src", "data-src", "data-full", "poster")
 
 
@@ -30,9 +46,17 @@ class Refs(HTMLParser):
     def __init__(self):
         super().__init__()
         self.ids, self.urls, self.canonical = set(), [], ""
+        self.marks, self.foot_links, self.main_text = [], [], []
+        self.open = {"head": 0, "main": 0, "footer": 0}
 
     def handle_starttag(self, tag, attrs):
         a = {k: v or "" for k, v in attrs}
+        if tag in self.open:
+            self.open[tag] += 1
+        if tag == "meta" and a.get("name") == "tdm-reservation" and self.open["head"]:
+            self.marks.append(a.get("content"))
+        if tag == "a" and self.open["footer"]:
+            self.foot_links.append(a.get("href"))
         if "id" in a:
             self.ids.add(a["id"])
         if a.get("rel") == "canonical":
@@ -42,6 +66,14 @@ class Refs(HTMLParser):
             self.urls.append(a["value"])
         if "srcset" in a:
             self.urls += [part.split()[0] for part in a["srcset"].split(",") if part.split()]
+
+    def handle_endtag(self, tag):
+        if tag in self.open:
+            self.open[tag] -= 1
+
+    def handle_data(self, data):
+        if self.open["main"] and data.strip():
+            self.main_text.append(" ".join(data.split()))
 
 
 def tracked(suffix):
@@ -61,27 +93,37 @@ def static():
                 parse(path.read_text(encoding="utf-8-sig"))
             except (ValueError, SyntaxError, xml.etree.ElementTree.ParseError) as e:
                 bad.append(f"{path.relative_to(ROOT)}: does not parse: {e}")
-    html = (ROOT / PAGE).read_text(encoding="utf-8")
-    refs = Refs()
-    refs.feed(html)
-    for url in sorted(set(refs.urls)):
-        parts = urllib.parse.urlsplit(url)
-        if parts.scheme or parts.netloc:
-            continue
-        if parts.path:
-            if not (ROOT / urllib.parse.unquote(parts.path).lstrip("/")).is_file():
-                bad.append(f"{PAGE}: no such file: {url}")
-        elif parts.fragment and parts.fragment not in refs.ids:
-            bad.append(f"{PAGE}: no element with id: {url}")
-    if 'url("assets/' in html:
-        bad.append(f'{PAGE}: url("assets/...) left: run tools/inline-assets.py')
     domain = (ROOT / "CNAME").read_text(encoding="utf-8").strip()
-    if urllib.parse.urlsplit(refs.canonical).netloc not in (domain, f"www.{domain}"):
-        bad.append(f"CNAME ({domain}) does not match the canonical address of {PAGE} ({refs.canonical})")
+    pages, count = {}, 0
+    for name in PAGES:
+        pages[name] = Refs()
+        pages[name].feed((ROOT / name).read_text(encoding="utf-8"))
+    for name, refs in pages.items():
+        count += len(set(refs.urls))
+        for url in sorted(set(refs.urls)):
+            parts = urllib.parse.urlsplit(url)
+            if parts.scheme or parts.netloc:
+                continue
+            path = urllib.parse.unquote(parts.path).removeprefix("./").lstrip("/")
+            target = (path or PAGE) if parts.path else name  # "./" is index.html
+            if not (ROOT / target).is_file():
+                bad.append(f"{name}: no such file: {url}")
+            elif parts.fragment and target in pages and parts.fragment not in pages[target].ids:
+                bad.append(f"{name}: no element with id: {url}")
+        if urllib.parse.urlsplit(refs.canonical).netloc not in (domain, f"www.{domain}"):
+            bad.append(f"CNAME ({domain}) does not match the canonical address of {name} ({refs.canonical})")
+        if refs.marks != ["1"]:
+            bad.append(f'{name}: one <meta name="tdm-reservation" content="1"> must stand in the head')
+        if refs.foot_links.count(PRIVACY) != 1:
+            bad.append(f"{name}: one link to {PRIVACY} must stand in the foot")
+    if pages[PRIVACY].main_text != PROMISE:
+        bad.append(f"{PRIVACY}: not the approved words: {[t for t in pages[PRIVACY].main_text if t not in PROMISE] or 'one is missing, or the order is another'}")
+    if 'url("assets/' in (ROOT / PAGE).read_text(encoding="utf-8"):
+        bad.append(f'{PAGE}: url("assets/...) left: run tools/inline-assets.py')
     made = subprocess.run([sys.executable, str(ROOT / "tools/inline-assets.py"), "--check"], capture_output=True, text=True)
     if made.returncode:
         bad += (made.stdout + made.stderr).strip().split("\n")
-    print(f"static: {len(set(refs.urls))} references of {PAGE}, {len(bad)} failure(s)")
+    print(f"static: {count} references of {len(PAGES)} pages, {len(bad)} failure(s)")
     return bad
 
 
@@ -96,28 +138,35 @@ def launch(p):
 
 
 def loads(base):
-    """The page at phone and desktop width: no script or console error, no failed request, no overflow."""
+    """Each page from phone to desktop width: no script or console error, no failed request, no other server asked, no overflow."""
     bad = []
     with sync_playwright() as p:
         browser = launch(p)
-        for width, height in ((390, 844), (1280, 800)):
+        for name, (width, height) in itertools.product(PAGES, ((320, 568), (390, 844), (1024, 768), (1280, 800), (1440, 900))):
             page = browser.new_page(viewport={"width": width, "height": height}, reduced_motion="reduce")
             found = []
             page.on("pageerror", lambda e: found.append(f"script error: {e}"))
             page.on("console", lambda m: found.append(f"console: {m.text}") if m.type == "error" else None)
+            page.on("request", lambda r: found.append(f"asks another server: {r.url[:120]}") if not r.url.startswith((f"{base}/", "data:")) else None)
             page.on("requestfailed", lambda r: found.append(f"request failed: {r.url[:120]}"))
             page.on("response", lambda r: found.append(f"{r.status}: {r.url[:120]}") if r.status >= 400 else None)
-            page.goto(f"{base}/{PAGE}", wait_until="networkidle")
+            page.goto(f"{base}/{name}", wait_until="networkidle")
             page.evaluate("document.querySelectorAll('img[loading=lazy]').forEach(i => i.loading = 'eager')")
             page.wait_for_load_state("networkidle")
             page.wait_for_timeout(300)
             over = page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
+            if name == PRIVACY:
+                seen = " ".join(page.locator("main").inner_text().split()).lower()  # the headings are drawn in capitals
+                if seen != " ".join(PROMISE).lower() or not page.locator("main").is_visible():
+                    found.append("the promise is not all on the screen")
+            if not page.locator(f'footer a[href="{PRIVACY}"]').is_visible():
+                found.append(f"the link to {PRIVACY} is not on the screen")
             if over:
                 found.append(f"horizontal overflow: {over}px")
-            bad += [f"{PAGE} at {width}px: {line}" for line in found]
+            bad += [f"{name} at {width}px: {line}" for line in found]
             page.close()
         browser.close()
-    print(f"load: {PAGE} at 390px and 1280px, {len(bad)} failure(s)")
+    print(f"load: {', '.join(PAGES)} at 320, 390, 1024, 1280 and 1440px, {len(bad)} failure(s)")
     return bad
 
 
