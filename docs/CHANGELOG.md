@@ -4,7 +4,7 @@ Newest first. One entry for each session or change: what was done and why.
 
 ## 2026-12-27 · the promise on data and AI (row PV-11)
 
-PV-11 · 2026-12-27 · 21:03 to READY UTC · MINUTES min
+PV-11 · 2026-12-27 · 21:03 to 21:23 UTC · 20 min
 
 Pedro, 27 December 2026: "add the privacy promise to the sites too".
 
