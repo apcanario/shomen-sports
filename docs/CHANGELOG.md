@@ -2,6 +2,14 @@
 
 Newest first. One entry for each session or change: what was done and why.
 
+## 2026-12-27 · the privacy page in Portuguese (board item 15)
+
+Pedro, 27 December 2026: "Approve the Portuguese text with the email sentence".
+
+- `privacy.html` stands in the Portuguese words of item 15, with the sentence that says what an email brings. The page is now in one language, that of the site.
+- `tools/check.py` holds the new words in place of the English ones.
+- Below 380 px the title is smaller: "Privacidade" was 36 px too wide for a phone of 320 px.
+
 ## 2026-12-27 · the promise on data and AI (row PV-11)
 
 PV-11 · 2026-12-27 · 21:03 to 21:23 UTC · 20 min

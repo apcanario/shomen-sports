@@ -2,7 +2,7 @@
 id: 15-the-privacy-page-in-portuguese
 type: text
 size: S
-state: waiting
+state: done
 blocked_by: []
 touches: privacy.html, tools/check.py
 needs_pedro: May the Portuguese text of the privacy page take the place of the English one?
@@ -10,6 +10,7 @@ place: C-cloud
 model: any
 done_when: privacy.html stands in the words that Pedro approved, and tools/check.py holds them
 claim:
+closed: 2026-12-27
 ---
 
 # The privacy page in Portuguese

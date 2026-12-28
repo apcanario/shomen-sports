@@ -28,16 +28,16 @@ PRIVACY = "privacy.html"
 PAGES = (PAGE, PRIVACY)  # the pages of the site; docs/explorations/ is a frozen record
 # Approved by Pedro on 27 December 2026, word for word and in this order. Change it only with his yes
 PROMISE = [
-    "Privacy",
-    "27 December 2026",
-    "What I collect",
-    "Nothing. There is no account, and no ads, analytics or tracking. I will never gather your data. I will never use this site, or anything that you do on it, to train AI or large language models. This holds for everything that I publish.",
-    "What the host sees",
-    "The site is on GitHub. Like any host, GitHub gets the address of your connection when you open a page. I don't get it.",
-    "Changes",
-    "That promise does not change. If another part of this page changes, the new text comes to this address with a new date.",
-    "Copyright",
-    "All rights reserved. You may not use my work, or any part of it, to train, test or improve AI or machine learning models, and you may not mine it for text and data. This reserves my rights under Article 4(3) of Directive (EU) 2019/790. Parts that come with their own licence keep it.",
+    "Privacidade",
+    "27 de dezembro de 2026",
+    "O que recolho",
+    "Nada. Não há contas, nem anúncios, estatísticas ou rastreio. Se me escreveres, recebo o teu endereço de email e o que escreves, e uso-os só para te responder e tratar da tua encomenda. Nunca vou recolher os teus dados. Nunca vou usar este site, nem nada do que faças nele, para treinar IA ou grandes modelos de linguagem. Isto vale para tudo o que publico.",
+    "O que o alojamento vê",
+    "O site está no GitHub. Como qualquer alojamento, o GitHub recebe o endereço da tua ligação quando abres uma página. Eu não o recebo.",
+    "Alterações",
+    "Essa promessa não muda. Se outra parte desta página mudar, o novo texto aparece neste endereço com uma nova data.",
+    "Direitos de autor",
+    "Todos os direitos reservados. Não podes usar o meu trabalho, nem qualquer parte dele, para treinar, testar ou melhorar modelos de IA ou de aprendizagem automática, nem fazer prospeção de textos e dados. Isto reserva os meus direitos ao abrigo do artigo 4.º, n.º 3, da Diretiva (UE) 2019/790. As partes que têm licença própria mantêm-na.",
 ]
 URL_ATTRS = ("href", "src", "data-src", "data-full", "poster")
 
